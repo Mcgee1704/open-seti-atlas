@@ -45,6 +45,10 @@ class Compute:
         launcher = Path(__file__).resolve().with_name("seti-atlas")
         if not launcher.is_file():
             raise ValueError("The adjacent seti-atlas launcher is needed for optional analysis.")
+        if a.compute_profile:
+            task = "score" if a.task == "ml-score" else a.task
+            return [str(launcher), "workflow", str(a.queue.resolve()), "--task", task,
+                    "--profile", str(a.compute_profile.resolve())]
         command = [str(launcher), a.task, str(a.queue.resolve())]
         if a.task == "run":
             command += ["--jobs", str(a.jobs), "--duty", str(a.duty)]
@@ -549,7 +553,8 @@ class HUD:
 
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--settings", type=Path, help="Optional JSON profile with CLI option names")
+    parser.add_argument("--settings", type=Path, help="Optional visualizer JSON with CLI option names")
+    parser.add_argument("--compute-profile", type=Path, help="Use the same compute profile as the native app")
     parser.add_argument("--screensaver", action="store_true", help="Start in full screen")
     parser.add_argument("--fps", type=int, default=24)
     parser.add_argument("--mesh", type=int, default=72)
@@ -599,7 +604,9 @@ def parse_args():
     if args.compute!="off":
         if not args.queue or not (args.queue/"manifest.json").is_file():
             parser.error("An existing Atlas --queue is required when computation is enabled.")
-        if args.task=="ml-score" and not (args.rfi or args.anomaly):
+        if args.compute_profile and not args.compute_profile.is_file():
+            parser.error("The compute profile file does not exist.")
+        if args.task=="ml-score" and not (args.compute_profile or args.rfi or args.anomaly):
             parser.error("ml-score requires --rfi, --anomaly, or both.")
     return args
 

@@ -2,33 +2,38 @@
 
 import argparse
 import json
+import os
+import subprocess
 import sys
+from contextlib import nullcontext
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 from . import RELEASE_NAME, __version__, pipeline
 from .review import DEFAULT_MODEL
-from .compute import ComputeBudget
+from .compute import ComputeBudget, queue_operation
+from .profile import Profile, TASKS
 
 DEMO = Path("work/demo")
 
 
 def run(queue, jobs, limit, duty=100):
-    completed, pending = pipeline.queue_status(queue)
-    selected = pending[:limit]
-    if jobs == 1:
-        for index, entry in enumerate(selected, 1):
-            name = pipeline.run_job(queue, entry, duty)
-            print(f"Completed {index}/{len(selected)}: {name}", flush=True)
-    elif selected:
-        with ProcessPoolExecutor(max_workers=min(jobs, len(selected))) as executor:
-            futures = [executor.submit(pipeline.run_job, queue, entry, duty) for entry in selected]
-            for index, future in enumerate(as_completed(futures), 1):
-                print(f"Completed {index}/{len(selected)}: {future.result()}", flush=True)
-    completed, pending = pipeline.queue_status(queue)
-    report = pipeline.summary(completed, pending)
-    pipeline.write_json(queue / "summary.json", report)
-    print(f'{report["complete"]} complete · {report["queued"]} queued · {report["flagged"]} flagged channels', flush=True)
+    with queue_operation(queue, "run"):
+        completed, pending = pipeline.queue_status(queue)
+        selected = pending[:limit]
+        if jobs == 1:
+            for index, entry in enumerate(selected, 1):
+                name = pipeline.run_job(queue, entry, duty)
+                print(f"Completed {index}/{len(selected)}: {name}", flush=True)
+        elif selected:
+            with ProcessPoolExecutor(max_workers=min(jobs, len(selected))) as executor:
+                futures = [executor.submit(pipeline.run_job, queue, entry, duty) for entry in selected]
+                for index, future in enumerate(as_completed(futures), 1):
+                    print(f"Completed {index}/{len(selected)}: {future.result()}", flush=True)
+        completed, pending = pipeline.queue_status(queue)
+        report = pipeline.summary(completed, pending)
+        pipeline.write_json(queue / "summary.json", report)
+        print(f'{report["complete"]} complete · {report["queued"]} queued · {report["flagged"]} flagged channels', flush=True)
 
 
 def positive(value):
@@ -58,6 +63,7 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
 
     fetch = commands.add_parser("fetch", help="Download the paired public Green Bank observations")
+    fetch.add_argument("--controls", action="store_true", help="Also download the two pinned OFF comparison scans")
     fetch.add_argument("directory", type=Path, nargs="?", default=DEMO / "source")
     prepare = commands.add_parser("prepare", help="Partition a paired HDF5 observation")
     prepare.add_argument("--on", type=Path, required=True)
@@ -73,6 +79,7 @@ def main():
     demo = commands.add_parser("demo", help="Download, prepare and analyze the public pilot")
     demo.add_argument("--directory", type=Path, default=DEMO)
     demo.add_argument("--jobs", type=positive, default=1)
+    demo.add_argument("--duty", type=duty_percent, default=100)
     demo.add_argument("--model", type=Path, help="Use this neural model and a separate queue for its weights")
 
     queue_run = commands.add_parser("run", help="Process or resume a local queue")
@@ -142,10 +149,38 @@ def main():
     display_source.add_argument("--queue", type=Path, help="Open an existing custom queue")
     display_source.add_argument("--model", type=Path, help="Use a local neural model for the pilot")
 
+    gui.add_argument("--profile", type=Path, help="Local compute profile JSON")
+
+    workflow = commands.add_parser("workflow", help="Run a validated action using a local compute profile")
+    workflow.add_argument("queue", type=Path)
+    action = workflow.add_mutually_exclusive_group(required=True)
+    action.add_argument("--task", choices=TASKS)
+    action.add_argument("--apply", type=Path, help="Explicitly apply a validated assistant proposal JSON")
+    workflow.add_argument("--profile", type=Path)
+
+    assist = commands.add_parser("assist", help="Export an aggregate summary or ask for an action proposal")
+    assist.add_argument("queue", type=Path)
+    assist.add_argument("--provider", choices=("export", "local", "codex", "gemini"), default="export")
+    assist.add_argument("--profile", type=Path)
+    assist.add_argument("--model")
+    assist.add_argument("--output", type=Path)
+
+    idle = commands.add_parser("idle", help="Run a local task when the Linux screen saver is active")
+    idle.add_argument("queue", type=Path, nargs="?")
+    idle.add_argument("--probe", action="store_true", help="Check support without starting a worker")
+    idle.add_argument("--task", choices=("run", "score", "review"), default="run")
+    idle.add_argument("--profile", type=Path)
+    idle.add_argument("--interval", type=positive, default=3, help="Poll every N seconds")
+
     args = parser.parse_args()
     try:
         if args.command == "fetch":
             pipeline.fetch(args.directory, print)
+            if args.controls:
+                from .review import fetch_controls
+
+                on, off = ({"sha256": checksum} for checksum in pipeline.PILOT_SHA256)
+                fetch_controls(args.directory, on, off, print)
         elif args.command == "prepare":
             model = pipeline.read_json(args.model) if args.model else None
             pipeline.prepare(args.on, args.off, args.queue, args.channels, print, model)
@@ -160,8 +195,9 @@ def main():
             from .local_ai import LocalAI
             directory = args.source_dir or args.queue.parent / "source"
             connector = LocalAI(args.provider, args.endpoint, args.llm_threads, args.llm_device)
-            result = review_candidates(args.queue, directory, args.control, args.pilot_controls, args.model,
-                                       lambda message: print(message, flush=True), connector, args.prompt)
+            with queue_operation(args.queue, "review"):
+                result = review_candidates(args.queue, directory, args.control, args.pilot_controls, args.model,
+                                           lambda message: print(message, flush=True), connector, args.prompt)
             counts = " · ".join(f"{count} {label}" for label, count in sorted(result["counts"].items()))
             print(f'Review report: {args.queue / "review.json"} ({counts or "no candidates"})')
             if any(not item["model_output_valid"] for item in result["candidates"]):
@@ -180,8 +216,10 @@ def main():
             checkpoints = {name: path for name, path in (("rfi", args.rfi), ("anomaly", args.anomaly)) if path}
             if not checkpoints:
                 parser.error("ml-score needs --rfi, --anomaly, or both")
-            result = infer(args.input, args.output, checkpoints, args.device, args.stride,
-                           ComputeBudget(args.threads, args.batch_size, args.duty))
+            operation = queue_operation(args.input, "score") if args.input.is_dir() else nullcontext()
+            with operation:
+                result = infer(args.input, args.output, checkpoints, args.device, args.stride,
+                               ComputeBudget(args.threads, args.batch_size, args.duty))
             print(f'{len(result["units"])} units scored on {result["device"]}: {args.output}')
         elif args.command in ("archive-import", "archive-match"):
             import sqlite3
@@ -205,10 +243,39 @@ def main():
             if not (queue / "manifest.json").exists():
                 on, off = pipeline.fetch(args.directory / "source", lambda msg: print(msg, flush=True))
                 pipeline.prepare(on, off, queue, 2048, lambda msg: print(msg, flush=True), model)
-            run(queue, args.jobs, None)
+            run(queue, args.jobs, None, args.duty)
         elif args.command == "gui":
             from .desktop import launch
-            launch(args.directory, args.queue, args.model)
+            launch(args.directory, args.queue, args.model, args.profile)
+        elif args.command == "workflow":
+            from .advisor import proposal
+
+            profile = Profile.load(args.profile)
+            task = proposal(pipeline.read_json(args.apply))["action"] if args.apply else args.task
+            thread_limit = str(profile.threads)
+            env = dict(os.environ, OPENBLAS_NUM_THREADS=thread_limit, OMP_NUM_THREADS=thread_limit,
+                       MKL_NUM_THREADS=thread_limit)
+            return subprocess.call([sys.executable, "-m", "atlas", *profile.command(task, args.queue.resolve())], env=env)
+        elif args.command == "idle":
+            from .idle import locate, run as run_when_idle
+
+            if args.probe:
+                service, _, active = locate()
+                print(json.dumps({"service": service, "active": active}))
+            else:
+                if args.queue is None:
+                    parser.error("idle requires a queue unless --probe is used.")
+                profile = Profile.load(args.profile)
+                run_when_idle(profile.command(args.task, args.queue.resolve()), profile.threads, args.interval)
+        elif args.command == "assist":
+            from .advisor import context, suggest
+
+            profile = Profile.load(args.profile)
+            result = (context(args.queue, profile) if args.provider == "export"
+                      else suggest(args.queue, profile, args.provider, args.model))
+            if args.output:
+                pipeline.write_json(args.output, result)
+            print(json.dumps(result, indent=2))
     except KeyboardInterrupt:
         return 130
     except (OSError, ValueError, KeyError, RuntimeError, ImportError) as error:

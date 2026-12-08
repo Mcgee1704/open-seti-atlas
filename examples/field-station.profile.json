@@ -1,0 +1,10 @@
+{
+  "jobs": 1,
+  "threads": 2,
+  "batch_size": 32,
+  "duty": 50,
+  "stride": 4,
+  "device": "cpu",
+  "provider": "ollama",
+  "llm_model": "qwen3.5:0.8b"
+}

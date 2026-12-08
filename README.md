@@ -1,10 +1,13 @@
-# Open SETI Atlas · Pulse (0.4.1)
+# Open SETI Atlas · Field Station (0.5.0)
 
 ![Open SETI Atlas — AI-2027 Edition](brand/open-seti-atlas-lockup.svg)
 
 Native Linux dashboard and command-line prototype for volunteer radio-data analysis.
 The dashboard shows measured on-target and off-target waterfalls, work-unit progress
 and flagged frequency channels. Both interfaces use the same local queue and worker.
+
+Start with the [volunteer computing guide](VOLUNTEER.md) to process one real
+3I/ATLAS work unit and share a reproducible result.
 
 ## Run on Linux
 
@@ -138,3 +141,61 @@ a job only while in full screen. [Controls and runtime profiles](science/ai-2027
 Use the [candidate-review master prompt](atlas/prompts/candidate-review-v1.md) and
 [model card](science/model-card-template.md) to submit and evaluate compatible
 local models. [Contribution workflow](CONTRIBUTING.md).
+
+## Field Station
+
+The desktop dashboard plots measured work-unit overviews in 3D. Switch between
+target and reference, select a work unit, or select a flagged frequency to locate
+it in the current overview. Frequency and time profiles use the same stored bins.
+The separate Pygame display still supports its interactive telemetry simulation.
+
+Open **Compute profile** to choose your neural model, RFI CNN, autoencoder, local
+language model, device, thread count and compute duty. When the dashboard is
+opened on the pilot, changing its primary model selects a separate queue. An
+existing custom queue keeps the primary weights embedded in its work units.
+The **Score ML** and **Local AI review** actions store independent reports.
+PyTorch-only flags are shown in the table and are separate from the primary
+candidates reviewed against reference scans.
+
+```bash
+./seti-atlas gui --profile examples/field-station.profile.json
+./seti-atlas workflow work/demo/queue --task status --profile examples/field-station.profile.json
+./seti-atlas assist work/demo/queue --provider export
+./seti-atlas assist work/demo/queue --provider local --output work/proposal.json
+./seti-atlas workflow work/demo/queue --apply work/proposal.json
+```
+
+The example profile uses two CPU threads and a 50 percent compute duty. Add local
+checkpoint paths before running `--task score`. Relative paths are resolved
+against the profile file. The default profile for the pilot is
+`work/demo/compute-profile.json`. The Pygame display accepts that same file via
+`--compute-profile` when running a worker:
+
+```bash
+python seti_screensaver.py --screensaver --compute screensaver --task ml-score \
+  --queue work/demo/queue --compute-profile examples/field-station.profile.json
+```
+
+The [operating prompt](atlas/prompts/field-station-v1.md) defines the assistant
+contract. Use `--provider codex` or `--provider gemini` with the corresponding
+CLI installed and authenticated. [Codex CLI](https://learn.chatgpt.com/docs/non-interactive-mode) · [Gemini CLI](https://geminicli.com/docs/cli/headless/)
+
+A hosted assistant is given aggregate counts
+and stage availability. Its structured response is a proposal, and the chosen
+action runs through Atlas using the operator's local settings. Use
+`--provider export` to supply the summary to another assistant manually.
+
+See [Field Station training and verification](science/field-station.md) for
+local model training, observations, and the limits of the evaluation.
+
+You can use the screen saver's actual desktop state independently of the 3D
+visualizer. Check support with `./seti-atlas idle --probe`, then run:
+
+```bash
+./seti-atlas idle work/demo/queue --task score --profile examples/field-station.profile.json
+```
+
+The scheduler runs in the logged-in Linux session and uses a compatible D-Bus
+screen saver service. It pauses its worker when that service deactivates and
+resumes it at the next activation. Press Ctrl-C to stop the scheduler. KDE's
+freedesktop service was probed on the development machine.

@@ -2,6 +2,7 @@
 
 Open SETI Atlas develops reproducible radio candidate ranking and distributed
 execution. Issues and pull requests are welcome.
+Start with the [volunteer computing guide](VOLUNTEER.md) to reproduce an analysis.
 
 For a method change, state the input files and digests, calibration and evaluation
 splits, injection range, model revision, and the results for both controls and
