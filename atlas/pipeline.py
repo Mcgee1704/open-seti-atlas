@@ -288,9 +288,12 @@ def queue_status(queue):
     return completed, pending
 
 
-def run_job(queue, entry):
+def run_job(queue, entry, duty=100):
+    from .compute import ComputeBudget
+
     name = entry["id"]
-    return analyze(queue / "units" / f"{name}.npz", queue / "results" / f"{name}.json", entry)
+    with ComputeBudget(duty_percent=duty).batch():
+        return analyze(queue / "units" / f"{name}.npz", queue / "results" / f"{name}.json", entry)
 
 
 def summary(completed, pending):

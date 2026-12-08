@@ -12,3 +12,19 @@ against held-out channels of the same observation.
 For a BOINC change, include the app version and a sanitized report showing the input
 digest, confirmation from distinct hosts, and the server's validation decision.
 See [data and privacy](science/data-and-privacy.md) before uploading artifacts.
+
+## AI-2027 Edition contributions
+
+Start from the [candidate-review master prompt](atlas/prompts/candidate-review-v1.md)
+and [model card template](science/model-card-template.md). The CLI accepts local
+prompt variants via `review --prompt`; the result schema and evidence checks still
+apply. Another implementation can also provide an Ollama or local
+OpenAI-compatible model endpoint, or a separately trained Atlas PyTorch
+checkpoint for `ml-score`.
+
+Submit a pull request with the model card and reproducible evidence. The
+maintainer checks the diff, licensing and provenance, and tries the reproduction
+against held-out examples before considering integration. CI checks public
+fixtures without credentials. A model's claims about signal origin still need
+scientific review. Maintainers can inspect pending submissions with
+`gh pr list --state open`.

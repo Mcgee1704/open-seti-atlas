@@ -1,0 +1,11 @@
+{
+  "screensaver": false,
+  "compute": "off",
+  "task": "ml-score",
+  "threads": 2,
+  "batch_size": 16,
+  "duty": 40,
+  "device": "cpu",
+  "fps": 24,
+  "mesh": 48
+}

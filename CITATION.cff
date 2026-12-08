@@ -4,7 +4,7 @@ title: "Open SETI Atlas"
 type: software
 authors:
   - name: "Open SETI Atlas contributors"
-version: 0.3.0
+version: 0.4.0
 date-released: 2026-12-08
 license: MIT
 repository-code: "https://github.com/Mcgee1704/open-seti-atlas"

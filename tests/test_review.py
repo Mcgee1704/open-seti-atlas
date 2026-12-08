@@ -1,6 +1,6 @@
 import json
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock
 
 import numpy as np
 
@@ -17,9 +17,9 @@ class CandidateReviewTest(unittest.TestCase):
 
     def verdict(self, label, focus, **candidate_fields):
         row = dict(self.candidate, **candidate_fields)
-        model_reply = {"message": {"content": json.dumps({"label": label, "focus": focus})}}
-        with patch.object(review, "ollama", return_value=model_reply):
-            return review.review_group([row], self.model, 4, ["target", "reference"], ["gbt_paper"])
+        connector = Mock()
+        connector.chat.return_value = json.dumps({"label": label, "focus": focus})
+        return review.review_group([row], self.model, 4, ["target", "reference"], ["gbt_paper"], connector)
 
     def test_strong_rfi_label_requires_measured_off_target_recurrence(self):
         accepted = self.verdict("likely_rfi_or_instrumental", "off_recurrence",

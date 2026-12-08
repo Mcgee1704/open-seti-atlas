@@ -6,15 +6,14 @@ from collections import Counter, defaultdict
 from contextlib import ExitStack
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.error import HTTPError, URLError
-from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_opener
 
 import numpy as np
 
 from . import pipeline
+from .local_ai import LocalAI
 
 DEFAULT_MODEL = "qwen3.5:0.8b"
-OLLAMA = "http://127.0.0.1:11434"
+DEFAULT_PROMPT = Path(__file__).with_name("prompts") / "candidate-review-v1.md"
 ARCHIVE = "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/"
 PILOT_CONTROLS = {
     "blc21_guppi_61027_18179_DIAG_3I_ATLAS_OFF_0016.rawspec.0002.h5": "946447065fe97665f783cc7794a4caf2cc8d462413e03b052272b1f05da49931",
@@ -45,33 +44,6 @@ FOCUS = {
     "paired_model_match": "The first-stage detector also flagged this channel in the paired off-target scan.",
     "limited_evidence": "The available comparison does not establish the origin of the feature.",
 }
-
-
-class LocalOnlyRedirect(HTTPRedirectHandler):
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        raise ValueError("The local Ollama endpoint redirected the request.")
-
-
-def ollama(path, data=None):
-    body = json.dumps(data).encode() if data is not None else None
-    request = Request(OLLAMA + path, data=body, headers={"Content-Type": "application/json"})
-    try:
-        with build_opener(ProxyHandler({}), LocalOnlyRedirect()).open(request, timeout=90) as response:
-            return json.load(response)
-    except HTTPError as error:
-        raise RuntimeError(f"Ollama returned HTTP {error.code} for {path}.") from error
-    except URLError as error:
-        raise RuntimeError("Cannot reach local Ollama at 127.0.0.1:11434.") from error
-
-
-def installed_model(name):
-    for model in ollama("/api/tags")["models"]:
-        if model.get("name") == name or model.get("model") == name:
-            if "cloud" in name.lower() or model.get("remote_host") or not model.get("digest"):
-                break
-            if model.get("size", 0) > 0:
-                return {"name": name, "digest": model["digest"]}
-    raise ValueError(f"Ollama model {name!r} is not available locally. Install a local model or choose one from ollama list.")
 
 
 def fetch_controls(directory, on, off, report):
@@ -207,7 +179,7 @@ def valid_focus(label, focus, match_count, paired_flag):
     return focus == "paired_model_match" and paired_flag
 
 
-def review_group(rows, model, observation_count, provenance_ids, method_sources):
+def review_group(rows, model, observation_count, provenance_ids, method_sources, connector, prompt=None):
     match_count = len(rows[0]["off_target_matches"])
     paired_flag = rows[0]["also_in_reference"]
     allowed = allowed_labels(match_count, paired_flag)
@@ -226,26 +198,16 @@ def review_group(rows, model, observation_count, provenance_ids, method_sources)
     schema = {"type": "object", "additionalProperties": False, "required": ["label", "focus"],
               "properties": {"label": {"type": "string", "enum": allowed},
                              "focus": {"type": "string", "enum": focuses}}}
-    instructions = (
-        "You triage radio candidates against measured off-target observations. "
-        "Choose the strongest supported screening label and the focus that supports it. "
-        "Two or more persistent off-target matches: likely_rfi_or_instrumental and off_recurrence. "
-        "One persistent off-target match: possible_rfi and single_off_match. "
-        "Only a paired detector flag: possible_rfi and paired_model_match. "
-        "Neither kind of match: unresolved and limited_evidence. "
-        "If the supplied measurements conflict, use unresolved. "
-        "The sources explain the method; they do not identify a transmitter or establish an origin."
-    )
-    reply = ollama("/api/chat", {"model": model["name"], "stream": False, "think": False,
-                   "options": {"temperature": 0, "num_predict": 128}, "format": schema,
-                   "messages": [{"role": "system", "content": instructions},
-                                {"role": "user", "content": json.dumps(evidence)}]})
+    instructions = prompt if prompt is not None else DEFAULT_PROMPT.read_text(encoding="utf-8")
+    messages = [{"role": "system", "content": instructions},
+                {"role": "user", "content": json.dumps(evidence)}]
     accepted = False
     try:
-        answer = json.loads(reply["message"]["content"])
+        reply = connector.chat(model["name"], messages, schema)
+        answer = json.loads(reply)
         label, focus = answer["label"], answer["focus"]
         accepted = label in allowed and valid_focus(label, focus, match_count, paired_flag)
-    except (ValueError, KeyError, TypeError):
+    except (ValueError, KeyError, TypeError, IndexError):
         pass
     if not accepted:
         label, focus = "unresolved", "limited_evidence"
@@ -253,8 +215,13 @@ def review_group(rows, model, observation_count, provenance_ids, method_sources)
             "source_ids": list(dict.fromkeys([*provenance_ids, *method_sources]))}
 
 
-def review(queue, directory, controls, pilot_controls, model_name, report):
-    model = installed_model(model_name)
+def review(queue, directory, controls, pilot_controls, model_name, report, connector=None, prompt_path=None):
+    connector = connector or LocalAI()
+    model = connector.model_info(model_name)
+    prompt_path = prompt_path or DEFAULT_PROMPT
+    prompt = prompt_path.read_text(encoding="utf-8")
+    if not prompt.strip() or len(prompt) > 16000:
+        raise ValueError("The review prompt must be nonempty and at most 16000 characters.")
     completed, pending, candidates, observations = collect(queue, directory, controls, pilot_controls, report)
     method_sources = list(SOURCES) if all(observations[k]["sha256"] == sha
                                         for k, sha in zip(("target", "reference"), pipeline.PILOT_SHA256)) else []
@@ -263,10 +230,11 @@ def review(queue, directory, controls, pilot_controls, model_name, report):
         groups[(tuple(candidate["off_target_matches"]), candidate["also_in_reference"])].append(candidate)
     for number, (key, rows) in enumerate(sorted(groups.items()), 1):
         report(f"Reviewing evidence group {number}/{len(groups)} ({len(rows)} candidates)")
-        verdict = review_group(rows, model, len(observations), ["target", "reference", *key[0]], method_sources)
+        verdict = review_group(rows, model, len(observations), ["target", "reference", *key[0]], method_sources, connector, prompt)
         for row in rows:
             row.update(verdict)
     output = {"schema": 1, "model": model, "created_utc": datetime.now(timezone.utc).isoformat(),
+              "prompt": {"file": prompt_path.name, "sha256": pipeline.digest(prompt_path)},
               "completed_units": len(completed), "pending_units": len(pending), "groups": len(groups),
               "observations": observations, "sources": {key: SOURCES[key] for key in method_sources},
               "counts": dict(Counter(row["label"] for row in candidates)),

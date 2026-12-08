@@ -1,4 +1,4 @@
-# Open SETI Atlas · Second Look (0.3.0)
+# Open SETI Atlas · Quiet Compute (0.4.0)
 
 Native Linux dashboard and command-line prototype for volunteer radio-data analysis.
 The dashboard shows measured on-target and off-target waterfalls, work-unit progress
@@ -118,3 +118,21 @@ measured contrasts, comparison scans and sources behind its label. The review
 runs on the local coordinator after BOINC work completes. See the
 [review method](science/candidate-review.md) and
 [pilot review results](science/candidate-review-results.json).
+
+## Optional PyTorch analysis and historical correlation
+
+[Quiet Compute](science/ml-and-archive.md) adds an RFI CNN, an unlabeled
+background autoencoder, and indexed recurrence matching. CPU is the default.
+Configure the threads, batch size, duty target and optional CUDA device from
+the CLI. See the [BOINC architecture](boinc/compute-architecture.md) for client
+GPU deployment and weights-only federated training.
+
+## AI-2027 Edition visualizer and contributions
+
+`seti_screensaver.py` is a standalone procedural Pygame/NumPy display. It can
+run without computation, supervise a real Atlas job in the background or start
+a job only while in full screen. [Controls and runtime profiles](science/ai-2027-visualizer.md).
+
+Use the [candidate-review master prompt](atlas/prompts/candidate-review-v1.md) and
+[model card](science/model-card-template.md) to submit and evaluate compatible
+local models. [Contribution workflow](CONTRIBUTING.md).
