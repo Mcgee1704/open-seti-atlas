@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Stage a verified Atlas NPZ and submit one replicated BOINC workunit."""
+
+import argparse
+import hashlib
+import json
+import re
+import shlex
+import subprocess
+from pathlib import Path
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("queue", type=Path)
+    parser.add_argument("unit_id")
+    parser.add_argument("run_name", help="Unique BOINC workunit name")
+    args = parser.parse_args()
+    if not re.fullmatch(r"[a-f0-9]{20}", args.unit_id):
+        parser.error("unit_id must be a 20-digit hexadecimal Atlas ID")
+    if not re.fullmatch(r"[a-z][a-z0-9_]{0,62}", args.run_name):
+        parser.error("run_name must be a lowercase identifier of at most 63 characters")
+
+    manifest = json.loads((args.queue / "manifest.json").read_text())
+    entry = next((unit for unit in manifest["units"] if unit["id"] == args.unit_id), None)
+    if entry is None:
+        parser.error("unit_id is absent from the queue manifest")
+    package = args.queue / "units" / f"{args.unit_id}.npz"
+    with package.open("rb") as stream:
+        checksum = hashlib.file_digest(stream, "sha256").hexdigest()
+    if checksum != entry["sha256"]:
+        parser.error("package SHA-256 disagrees with the Atlas manifest")
+
+    vm = Path(__file__).resolve().with_name("local-vm")
+    subprocess.run([vm, "push", package], check=True)
+    name = shlex.quote(package.name)
+    expected = shlex.quote(checksum + "  " + package.name)
+    remote = (
+        f"set -eu; cd ~/incoming; printf '%s\\n' {expected} | sha256sum -c; "
+        f"cd /srv/atlas-boinc; staged=\"$(bin/dir_hier_path {name})\"; "
+        f"if test -e \"$staged\"; then cmp ~/incoming/{name} \"$staged\"; "
+        f"else install -m 0640 ~/incoming/{name} \"$staged.part\"; "
+        "mv -T \"$staged.part\" \"$staged\"; fi; "
+        f"bin/create_work --appname atlas_radio --wu_name {shlex.quote(args.run_name)} {name}"
+    )
+    subprocess.run([vm, "ssh", remote], check=True)
+
+
+if __name__ == "__main__":
+    main()

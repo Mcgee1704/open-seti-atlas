@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+"""Check that the server left the first successful upload unvalidated."""
+
+import json
+import sys
+from pathlib import Path
+
+
+def main():
+    report = json.loads(Path(sys.argv[1]).read_text())
+    successes = [
+        item for item in report["results"]
+        if item["server_state"] == 5 and item["outcome"] == 1
+    ]
+    if not (
+        report["min_quorum"] == 2 and report["canonical_result_id"] == 0
+        and len(successes) == 1 and successes[0]["validate_state"] == 0
+    ):
+        raise SystemExit("Expected one successful upload, awaiting the second replica.")
+    print("First upload received. No canonical result before quorum.")
+
+
+if __name__ == "__main__":
+    main()

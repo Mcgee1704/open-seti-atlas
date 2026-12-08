@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+out="${1:-"$root/work/boinc-worker"}"
+version="${ATLAS_BOINC_VERSION:-100}"
+[[ "$version" =~ ^[1-9][0-9]{2}$ ]]
+python="${PYTHON:-"$root/.venv/bin/python"}"
+mkdir -p "$out"
+out="$(realpath -- "$out")"
+
+"$python" -m PyInstaller --noconfirm --clean --onefile \
+    --name "atlas_worker_$version" --paths "$root" \
+    --exclude-module h5py --exclude-module hdf5plugin --exclude-module tkinter \
+    --distpath "$out" --workpath "$out/build" --specpath "$out/build" \
+    "$root/boinc/worker_entry.py"

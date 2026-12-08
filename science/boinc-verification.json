@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-08",
+  "server_version": "BOINC 8.2.15",
+  "worker_app_version": "1.01",
+  "validator": "sample_bitwise_validator",
+  "min_quorum": 2,
+  "atlas_unit": "b60b7ee9de8c63d9d9f3",
+  "input_sha256": "7d66d147440d653c4ed583d2b4f5222555e66127a562ea34d963efe235e43515",
+  "model": "neural-waterfall-1",
+  "model_sha256": "8f1504876f1c4a12777bc721161dae47fe310d8d711bb09fc9010f56c74a44ee",
+  "same_physical_x86_64_machine": true,
+  "successful_results_after_first_report": 1,
+  "canonical_result_after_first_report": false,
+  "distinct_boinc_hosts_after_second_report": 2,
+  "canonical_result_after_second_report": true,
+  "replicas": [
+    {
+      "platform": "CachyOS Linux host",
+      "client_version": "8.2.15",
+      "valid": true,
+      "canonical": true,
+      "output_sha256": "8de7451c890d5da85059f8a512e5eeb528a8984a9bd1e15fd8b10cedaf304867",
+      "flagged_channels": 14
+    },
+    {
+      "platform": "Debian Linux guest",
+      "client_version": "8.0.4",
+      "valid": true,
+      "canonical": false,
+      "output_sha256": "8de7451c890d5da85059f8a512e5eeb528a8984a9bd1e15fd8b10cedaf304867",
+      "flagged_channels": 14
+    }
+  ]
+}

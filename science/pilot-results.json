@@ -1,0 +1,23 @@
+{
+  "model": "neural-waterfall-1",
+  "seed": 42,
+  "threshold": 0.22644755399343114,
+  "training_examples": 10240,
+  "calibration_examples": 1536,
+  "evaluation_examples_per_class": 1536,
+  "evaluation_negative_flag_rate": 0.008463541666666666,
+  "evaluation_injection_recall": 0.99609375,
+  "model_sha256": "8f1504876f1c4a12777bc721161dae47fe310d8d711bb09fc9010f56c74a44ee",
+  "evaluated_utc_date": "2026-12-08",
+  "target_run": {
+    "complete": 32,
+    "queued": 0,
+    "scored": 32,
+    "flagged": 401,
+    "also_flagged_in_reference": 358
+  },
+  "boinc_test_package": {
+    "id": "b60b7ee9de8c63d9d9f3",
+    "input_sha256": "7d66d147440d653c4ed583d2b4f5222555e66127a562ea34d963efe235e43515"
+  }
+}

@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# Launch one isolated BOINC client using a dedicated directory and RPC port.
+set -euo pipefail
+
+data="${1:?BOINC data directory required}"
+port="${2:?GUI RPC port required}"
+shift 2
+mkdir -p "$data"
+cd "$data"
+umask 077
+if [[ ! -s gui_rpc_auth.cfg ]]; then
+    openssl rand -hex 24 >gui_rpc_auth.cfg
+fi
+password="$(<gui_rpc_auth.cfg)"
+rpc=(boinccmd --host "127.0.0.1:$port" --passwd "$password")
+
+if [[ "${1:-}" == start ]]; then
+    boinc --dir "$PWD" --gui_rpc_port "$port" --daemon --redirectio --no_gpus --skip_cpu_benchmarks
+    for attempt in {1..30}; do
+        if "${rpc[@]}" --get_host_info >/dev/null 2>&1; then
+            "${rpc[@]}" --set_run_mode always 0
+            "${rpc[@]}" --set_network_mode always 0
+            exit 0
+        fi
+        sleep 1
+    done
+    printf 'Client RPC did not come up on port %s\n' "$port" >&2
+    exit 1
+fi
+
+if [[ "${1:-}" == attach-stdin ]]; then
+    url="${2:?Project URL required}"
+    IFS= read -r key
+    exec "${rpc[@]}" --project_attach "$url" "$key"
+fi
+exec "${rpc[@]}" "$@"

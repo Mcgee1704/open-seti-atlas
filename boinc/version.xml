@@ -1,0 +1,19 @@
+<version>
+    <file>
+        <physical_name>atlas_wrapper_100</physical_name>
+        <main_program/>
+    </file>
+    <file>
+        <physical_name>atlas_job_100.xml</physical_name>
+        <logical_name>job.xml</logical_name>
+        <copy_file/>
+    </file>
+    <file>
+        <physical_name>atlas_worker_100</physical_name>
+        <logical_name>atlas_worker</logical_name>
+        <copy_file/>
+        <executable/>
+    </file>
+    <is_wrapper/>
+    <api_version>8.2.0</api_version>
+</version>

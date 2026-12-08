@@ -1,0 +1,66 @@
+#!/usr/bin/env bash
+# Submit one workunit and observe the two Linux BOINC clients reaching quorum.
+set -euo pipefail
+
+root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+run="${1:?Unique BOINC workunit name required}"
+unit="${2:?Atlas package ID required}"
+[[ "$run" =~ ^[a-z][a-z0-9_]{0,62}$ && "$unit" =~ ^[a-f0-9]{20}$ ]]
+queue="${3:-"$root/work/demo/queue"}"
+url=http://127.0.0.1:18640/atlas/
+state="$root/work/boinc-test/clients/$run"
+evidence="$root/work/boinc-test/evidence/$run"
+vm="$root/boinc/local-vm"
+client="$root/boinc/client-instance"
+
+umask 077
+mkdir -p "$state" "$evidence"
+checksum="$(sha256sum -- "$queue/units/$unit.npz" | cut -d ' ' -f1)"
+host() { "$client" "$state/host" 18641 "$@"; }
+guest() { "$vm" ssh "~/incoming/client-instance ~/atlas-test-clients/$run 18642 $*"; }
+cleanup() {
+    host --quit >/dev/null 2>&1 || true
+    guest --quit >/dev/null 2>&1 || true
+}
+trap cleanup EXIT
+
+"$vm" push "$root/boinc/client-instance" "$root/boinc/inspect-run.py"
+host start
+guest start
+"$root/boinc/submit-package" "$queue" "$unit" "$run"
+
+echo "Attaching CachyOS client"
+credentials="$(host --create_account "$url" "$run@example.invalid" "$(openssl rand -hex 24)" "$run" 2>&1)" || {
+    printf '%s\n' "$credentials" | sed '/account key/d' >&2
+    exit 1
+}
+key="$(awk '/^account key: / {print $3}' <<<"$credentials")"
+if [[ ! "$key" =~ ^[a-f0-9]{32}$ ]]; then
+    printf '%s\n' 'BOINC did not return a local test account key.' >&2
+    printf '%s\n' "$credentials" | sed '/account key/d' >&2
+    exit 1
+fi
+printf '%s\n' "$key" | host attach-stdin "$url"
+
+for attempt in {1..60}; do
+    "$vm" ssh "python3 ~/incoming/inspect-run.py '$run' --input-sha256 '$checksum'" >"$evidence/first.json"
+    if "$root/boinc/check-quorum" "$evidence/first.json" 2>/dev/null; then break; fi
+    if (( attempt % 5 == 0 )); then host --project "$url" update || true; fi
+    sleep 2
+done
+"$root/boinc/check-quorum" "$evidence/first.json" >/dev/null
+host --project "$url" nomorework
+echo "Attaching Debian client"
+printf '%s\n' "$key" | guest attach-stdin "$url"
+unset key credentials
+
+for attempt in {1..60}; do
+    if "$vm" ssh "python3 ~/incoming/inspect-run.py '$run' --input-sha256 '$checksum' --require-valid" >"$evidence/final.json"; then
+        cat "$evidence/final.json"
+        exit 0
+    fi
+    if (( attempt % 5 == 0 )); then guest --project "$url" update || true; fi
+    sleep 2
+done
+printf 'Two-client validation timed out. Inspect %s and client logs.\n' "$evidence" >&2
+exit 1

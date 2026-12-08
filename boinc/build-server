@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+src="${1:?BOINC source directory required}"
+cd "$src"
+./_autosetup
+CFLAGS="-O1 -g0" CXXFLAGS="-O1 -g0" ./configure --disable-client --disable-manager --enable-boinczip
+make -j "${ATLAS_BUILD_JOBS:-6}"
+make -C samples/wrapper

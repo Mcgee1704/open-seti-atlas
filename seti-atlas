@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -eu
+root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+if [[ -x "$root/.venv/bin/python" ]]; then
+    python="$root/.venv/bin/python"
+else
+    python=python3
+fi
+if [[ "${1:-}" == gui && -d "$root/.venv/native-tk/tk8.6" ]]; then
+    export TK_LIBRARY="$root/.venv/native-tk/tk8.6"
+    export LD_LIBRARY_PATH="$root/.venv/native-tk${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+fi
+export PYTHONPATH="$root${PYTHONPATH:+:$PYTHONPATH}"
+exec "$python" -m atlas "$@"

@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+# Register a new immutable worker version in the existing BOINC project.
+set -euo pipefail
+
+version="${1:?Three-digit BOINC version required}"
+worker="${2:?Path to the frozen worker executable required}"
+[[ "$version" =~ ^[1-9][0-9]{2}$ && "$version" != 100 && -x "$worker" ]]
+worker="$(realpath -- "$worker")"
+cd /srv/atlas-boinc
+base=apps/atlas_radio/1.00/x86_64-pc-linux-gnu
+dest="apps/atlas_radio/${version:0:1}.${version:1:2}/x86_64-pc-linux-gnu"
+mkdir -p "$(dirname "$dest")"
+mkdir "$dest"
+install -m 0755 "$base/atlas_wrapper_100" "$dest/"
+install -m 0755 "$worker" "$dest/atlas_worker_$version"
+install -m 0644 "$base/atlas_job_100.xml" "$dest/"
+sed "s/atlas_worker_100/atlas_worker_$version/" "$base/version.xml" >"$dest/version.xml"
+bin/update_versions --noconfirm

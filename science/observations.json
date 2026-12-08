@@ -1,0 +1,26 @@
+{
+  "provider": "Breakthrough Listen / Berkeley SETI Research Center",
+  "release": "https://seti.berkeley.edu/atlas/",
+  "observation_utc_date": "2025-12-18",
+  "telescope": "Green Bank Telescope",
+  "bank": "blc21",
+  "time_integrations_per_scan": 279,
+  "channels_per_scan": 65536,
+  "first_mhz": 2063.96484375,
+  "channel_step_hz": -2861.02294921875,
+  "integration_s": 1.073741823999999,
+  "sources": {
+    "on": {
+      "file": "blc21_guppi_61027_17226_DIAG_3I_ATLAS_0013.rawspec.0002.h5",
+      "sha256": "04d52bdca1b6870f25af01531bd0ec96cbef65196bf6711da3a42bbcc637eec5",
+      "mjd": 61027.199375,
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc21_guppi_61027_17226_DIAG_3I_ATLAS_0013.rawspec.0002.h5"
+    },
+    "off": {
+      "file": "blc21_guppi_61027_17543_DIAG_3I_ATLAS_OFF_0014.rawspec.0002.h5",
+      "sha256": "cf5969af38d6842c5f20ffbd6e73b41b5acd34c4a80e46ce58933249b3aef7bf",
+      "mjd": 61027.203043981484,
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc21_guppi_61027_17543_DIAG_3I_ATLAS_OFF_0014.rawspec.0002.h5"
+    }
+  }
+}

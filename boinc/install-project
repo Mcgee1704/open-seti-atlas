@@ -1,0 +1,97 @@
+#!/usr/bin/env bash
+# Run as the atlas user in the dedicated Debian guest.
+set -euo pipefail
+
+src="${1:?BOINC source directory required}"
+incoming="${2:?Input bundle directory required}"
+project=/srv/atlas-boinc
+
+if [[ -e "$project" ]]; then
+    printf 'Project already exists at %s\n' "$project" >&2
+    exit 1
+fi
+umask 027
+sudo systemctl enable --now mariadb
+sudo usermod -aG "$(id -gn)" www-data
+password="$(openssl rand -hex 24)"
+sudo mariadb <<SQL
+CREATE USER 'atlas_boinc'@'localhost' IDENTIFIED BY '$password';
+GRANT ALL ON atlas_boinc.* TO 'atlas_boinc'@'localhost';
+SQL
+sudo install -d -o "$(id -un)" -g "$(id -gn)" -m 0750 /srv/boinc-projects
+cd "$src/tools"
+PYTHONUNBUFFERED=1 ./make_project --srcdir "$src" --no_query \
+    --project_host "$(hostname -s)" --project_root /srv/boinc-projects/atlas \
+    --url_base http://127.0.0.1:18640/ --db_name atlas_boinc --db_user atlas_boinc \
+    --db_passwd "$password" atlas 'SETI Atlas Local' >"$HOME/atlas-create.log" 2>&1
+unset password
+
+# Use a single stable path for SSH automation and the BOINC service.
+sudo ln -s /srv/boinc-projects/atlas "$project"
+cd "$project"
+chmod 0750 .
+chmod 0640 config.xml
+chmod -R go-rwx keys
+chmod 0750 keys
+chmod 0640 keys/code_sign_public keys/upload_public
+chmod 2770 upload "log_$(hostname -s)"
+chmod 0750 download
+sudo sed -i '/^Listen 80$/a Listen 127.0.0.1:18640' /etc/apache2/ports.conf
+sudo a2enmod cgi
+sudo install -m 0644 atlas.httpd.conf /etc/apache2/conf-available/atlas-boinc.conf
+sudo a2enconf atlas-boinc
+
+python3 - <<'PY'
+from xml.etree import ElementTree as ET
+
+project = ET.parse("project.xml")
+app = ET.SubElement(project.getroot(), "app")
+ET.SubElement(app, "name").text = "atlas_radio"
+ET.SubElement(app, "user_friendly_name").text = "3I/ATLAS signal analysis"
+project.write("project.xml")
+
+tree = ET.parse("config.xml")
+root = tree.getroot()
+config = root.find("config")
+config.find("min_sendwork_interval").text = "0"
+config.find("max_wus_to_send").text = "1"
+ET.SubElement(config, "one_result_per_host_per_wu").text = "1"
+daemons = root.find("daemons")
+for daemon in list(daemons):
+    if daemon.findtext("cmd", "").startswith("file_deleter"):
+        daemons.remove(daemon)
+validator = ET.SubElement(daemons, "daemon")
+ET.SubElement(validator, "cmd").text = "sample_bitwise_validator --app atlas_radio --sleep_interval 2 -d 3"
+tree.write("config.xml")
+PY
+
+install -m 0644 "$incoming/input.xml" templates/atlas_radio_in
+install -m 0644 "$incoming/output.xml" templates/atlas_radio_out
+dest=apps/atlas_radio/1.00/x86_64-pc-linux-gnu
+mkdir -p "$dest"
+install -m 0755 "$incoming/atlas_wrapper_100" "$incoming/atlas_worker_100" "$dest/"
+install -m 0644 "$incoming/job.xml" "$dest/atlas_job_100.xml"
+install -m 0644 "$incoming/version.xml" "$dest/version.xml"
+bin/xadd
+bin/update_versions --noconfirm
+
+sudo tee /etc/systemd/system/atlas-boinc.service >/dev/null <<UNIT
+[Unit]
+Description=SETI Atlas local BOINC project
+After=mariadb.service
+Requires=mariadb.service
+
+[Service]
+Type=oneshot
+User=$(id -un)
+WorkingDirectory=$project
+ExecStart=$project/bin/start
+ExecStop=$project/bin/stop
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
+UNIT
+sudo apache2ctl configtest
+sudo systemctl restart apache2
+sudo systemctl enable --now atlas-boinc

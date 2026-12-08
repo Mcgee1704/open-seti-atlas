@@ -1,0 +1,8 @@
+<job_desc>
+    <task>
+        <application>atlas_worker</application>
+        <command_line>unit.npz result.json</command_line>
+        <setenv>OPENBLAS_NUM_THREADS=1</setenv>
+        <setenv>OMP_NUM_THREADS=1</setenv>
+    </task>
+</job_desc>

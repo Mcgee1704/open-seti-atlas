@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+state="${ATLAS_BOINC_STATE:-"$root/work/boinc-test/infra"}"
+ssh_args=(-i "$state/id_ed25519" -o BatchMode=yes -o "UserKnownHostsFile=$state/known_hosts")
+guest=atlas@127.0.0.1
+running() {
+    [[ -s "$state/qemu.pid" ]] && kill -0 "$(<"$state/qemu.pid")" 2>/dev/null
+}
+
+case "${1:-}" in
+    start)
+        if running; then exit 0; fi
+        for file in server.qcow2 seed.iso; do
+            if [[ ! -f "$state/$file" ]]; then
+                printf 'VM storage is missing: %s\n' "$state/$file" >&2
+                exit 1
+            fi
+        done
+        qemu-system-x86_64 -accel kvm -machine q35 -cpu host -smp 6 -m 4096 \
+            -display none -daemonize -pidfile "$state/qemu.pid" -serial "file:$state/serial.log" \
+            -drive "file=$state/server.qcow2,if=virtio,format=qcow2" \
+            -drive "file=$state/seed.iso,format=raw,media=cdrom,readonly=on" \
+            -nic 'user,model=virtio-net-pci,hostfwd=tcp:127.0.0.1:22261-:22,hostfwd=tcp:127.0.0.1:18640-:80'
+        ;;
+    ssh)
+        shift
+        exec ssh "${ssh_args[@]}" -p 22261 "$guest" "$@"
+        ;;
+    push)
+        shift
+        exec scp "${ssh_args[@]}" -P 22261 "$@" "$guest:incoming/"
+        ;;
+    pull)
+        if [[ $# != 3 ]]; then exit 2; fi
+        exec scp "${ssh_args[@]}" -P 22261 "$guest:$2" "$3"
+        ;;
+    stop)
+        if running; then ssh "${ssh_args[@]}" -p 22261 "$guest" sudo systemctl poweroff; fi
+        ;;
+    status)
+        if running; then
+            printf '%s\n' 'VM running · http://127.0.0.1:18640/atlas/'
+        else
+            printf '%s\n' 'VM stopped'
+            exit 1
+        fi
+        ;;
+    *)
+        printf '%s\n' 'Usage: local-vm {start|status|stop|ssh [command]|push files...|pull remote local}' >&2
+        exit 2
+        ;;
+esac
