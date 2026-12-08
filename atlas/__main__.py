@@ -7,6 +7,7 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 
 from . import RELEASE_NAME, __version__, pipeline
+from .review import DEFAULT_MODEL
 
 DEMO = Path("work/demo")
 
@@ -64,6 +65,13 @@ def main():
     queue_run.add_argument("--jobs", type=positive, default=1)
     queue_run.add_argument("--limit", type=positive, help="Process at most this many pending packages")
 
+    review = commands.add_parser("review", help="Review flagged candidates using a local Ollama model")
+    review.add_argument("queue", type=Path)
+    review.add_argument("--source-dir", type=Path, help="Original HDF5 directory (default: source beside the queue)")
+    review.add_argument("--control", type=Path, action="append", default=[], help="Additional off-target HDF5 scan; repeat to add more")
+    review.add_argument("--pilot-controls", action="store_true", help="Use the two extra pinned 3I/ATLAS off-target scans")
+    review.add_argument("--model", default=DEFAULT_MODEL, help="Installed local Ollama model")
+
     worker = commands.add_parser("worker", help="Analyze one self-contained package")
     worker.add_argument("input", type=Path)
     worker.add_argument("output", type=Path)
@@ -90,6 +98,15 @@ def main():
             run(args.queue, args.jobs, args.limit)
         elif args.command == "worker":
             print(pipeline.analyze(args.input, args.output))
+        elif args.command == "review":
+            from .review import review as review_candidates
+            directory = args.source_dir or args.queue.parent / "source"
+            result = review_candidates(args.queue, directory, args.control, args.pilot_controls, args.model,
+                                       lambda message: print(message, flush=True))
+            counts = " · ".join(f"{count} {label}" for label, count in sorted(result["counts"].items()))
+            print(f'Review report: {args.queue / "review.json"} ({counts or "no candidates"})')
+            if any(not item["model_output_valid"] for item in result["candidates"]):
+                print("Some model responses failed validation. Those candidates remain unresolved.", file=sys.stderr)
         elif args.command == "status":
             print(json.dumps(pipeline.summary(*pipeline.queue_status(args.queue)), indent=2))
         elif args.command == "demo":

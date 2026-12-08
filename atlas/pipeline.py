@@ -48,8 +48,12 @@ def write_json(path, value):
 
 
 def fetch(directory, report):
+    return fetch_products(directory, tuple(zip(PRODUCTS, URLS, PILOT_SHA256)), report)
+
+
+def fetch_products(directory, products, report):
     directory.mkdir(parents=True, exist_ok=True)
-    for name, url, expected in zip(PRODUCTS, URLS, PILOT_SHA256):
+    for name, url, expected in products:
         path = directory / name
         if path.exists():
             if digest(path) != expected:
@@ -68,7 +72,7 @@ def fetch(directory, report):
                 temp.replace(path)
             finally:
                 temp.unlink(missing_ok=True)
-    return tuple(directory / name for name in PRODUCTS)
+    return tuple(directory / name for name, _, _ in products)
 
 
 def axis(data):

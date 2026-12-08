@@ -1,4 +1,4 @@
-# Open SETI Atlas · Twin Signal (0.2.0)
+# Open SETI Atlas · Second Look (0.3.0)
 
 Native Linux dashboard and command-line prototype for volunteer radio-data analysis.
 The dashboard shows measured on-target and off-target waterfalls, work-unit progress
@@ -96,3 +96,25 @@ with identical input scans and replay each result.
 - [Aggregate pilot results](science/pilot-results.json)
 - [Contributing](CONTRIBUTING.md)
 - [Two-client BOINC verification](science/boinc-verification.json)
+
+
+## Review candidates with a local model
+
+Start Ollama locally with an installed model. Open a completed queue in the GUI
+and select **Review candidates**, or run:
+
+```bash
+./seti-atlas review work/demo/queue-38a3e83622c8 --pilot-controls --model qwen3.5:0.8b
+```
+
+Replace the queue path with your analysis queue. `--pilot-controls` fetches two
+additional public Green Bank off-target scans on demand and verifies their
+checksums. For a different observation pair, use `--control PATH` for each
+additional off-target file and `--source-dir PATH` if the original HDF5 files are
+outside the default `source` directory beside the queue.
+
+The review writes `review.json` in the queue. Open a candidate row to see the
+measured contrasts, comparison scans and sources behind its label. The review
+runs on the local coordinator after BOINC work completes. See the
+[review method](science/candidate-review.md) and
+[pilot review results](science/candidate-review-results.json).

@@ -12,6 +12,7 @@ from tkinter import ttk
 import numpy as np
 
 from . import RELEASE_NAME, __version__, pipeline
+from .review import LABELS
 
 BG = "#0A101C"
 PANEL = "#111B2B"
@@ -37,6 +38,8 @@ class Dashboard:
         self.fullscreen = False
         self.messages = queue.SimpleQueue()
         self.completed = {}
+        self.review_rows = {}
+        self.review_report = {}
         self.ids = []
         self.selected = None
         self.snapshot = None
@@ -123,6 +126,8 @@ class Dashboard:
         actions.pack(side="right", pady=(9, 0))
         self.start_button = self.button(actions, "Run analysis", self.start, True)
         self.start_button.pack(side="left", padx=(0, 7))
+        self.review_button = self.button(actions, "Review candidates", self.start_review)
+        self.review_button.pack(side="left", padx=(0, 7))
         self.pause_button = self.button(actions, "Pause", self.toggle_pause)
         self.pause_button.pack(side="left", padx=(0, 7))
         self.stop_button = self.button(actions, "Stop", self.stop)
@@ -163,15 +168,17 @@ class Dashboard:
         self.unit_detail.pack(side="right")
         table = tk.Frame(main, bg=PANEL, highlightbackground=BORDER, highlightthickness=1)
         table.pack(fill="x", pady=(6, 0))
-        columns = ("frequency", "score", "reference", "match")
+        columns = ("frequency", "score", "reference", "match", "review")
         self.table = ttk.Treeview(table, style="Atlas.Treeview", columns=columns, show="headings", height=4)
-        for column, heading, width in zip(columns, ("Frequency (MHz)", "Anomaly score", "Reference score", "Reference flag"),
-                                          (140, 110, 125, 140)):
+        for column, heading, width in zip(columns, ("Frequency (MHz)", "Anomaly score", "Reference score", "Reference flag", "Review"),
+                                          (140, 105, 115, 115, 235)):
             self.table.heading(column, text=heading, anchor="w")
             self.table.column(column, width=width, minwidth=75, anchor="w")
         scroll = ttk.Scrollbar(table, style="Atlas.Vertical.TScrollbar", orient="vertical", command=self.table.yview)
         self.table.configure(yscrollcommand=scroll.set)
         self.table.pack(side="left", fill="x", expand=True)
+        self.table.bind("<Double-1>", self.review_detail)
+        self.table.bind("<Return>", self.review_detail)
         scroll.pack(side="right", fill="y")
         self.log = self.label(main, "Ready", color=MUTED, size=9, anchor="w")
         self.log.pack(fill="x", pady=(7, 0))
@@ -184,14 +191,27 @@ class Dashboard:
         self.set_fullscreen(not self.fullscreen)
 
     def start(self):
-        if self.process is not None:
-            return
         command = ["run", str(self.queue)] if self.custom else ["demo", "--directory", str(self.directory)]
         if self.model:
             command.extend(("--model", str(self.model)))
+        self.start_command([*command, "--jobs", str(min(4, os.cpu_count() or 1))])
+
+    def start_review(self):
+        command = ["review", str(self.queue)]
+        result = next(iter(self.completed.values()), None)
+        if result is None:
+            return
+        sources = result["sources"]
+        if tuple(sources[key]["sha256"] for key in ("on", "off")) == pipeline.PILOT_SHA256:
+            command.append("--pilot-controls")
+        self.start_command(command)
+
+    def start_command(self, command):
+        if self.process is not None:
+            return
         try:
             self.process = subprocess.Popen(
-                [sys.executable, "-u", "-m", "atlas", *command, "--jobs", str(min(4, os.cpu_count() or 1))],
+                [sys.executable, "-u", "-m", "atlas", *command],
                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, start_new_session=True,
             )
         except OSError as error:
@@ -234,6 +254,7 @@ class Dashboard:
     def buttons(self):
         working = self.process is not None
         self.start_button.configure(state="disabled" if working else "normal")
+        self.review_button.configure(state="normal" if self.completed and not working else "disabled")
         self.pause_button.configure(state="normal" if working else "disabled",
                                     text="Resume" if self.paused else "Pause")
         self.stop_button.configure(state="normal" if working else "disabled")
@@ -261,11 +282,17 @@ class Dashboard:
         if manifest.is_file():
             try:
                 results_dir = self.queue / "results"
+                review = self.queue / "review.json"
                 snapshot = (manifest.stat().st_mtime_ns,
-                            results_dir.stat().st_mtime_ns if results_dir.exists() else None)
+                            results_dir.stat().st_mtime_ns if results_dir.exists() else None,
+                            review.stat().st_mtime_ns if review.is_file() else None)
                 if snapshot != self.snapshot:
                     completed, pending = pipeline.queue_status(self.queue)
+                    self.review_report = pipeline.read_json(review) if snapshot[2] else {}
+                    self.review_rows = {(row["unit"], row["input_sha256"], row["channel"]): row
+                                        for row in self.review_report.get("candidates", [])}
                     self.update_queue(completed, pending)
+                    self.buttons()
                     self.snapshot = snapshot
             except (OSError, ValueError, KeyError) as error:
                 self.log.configure(text=str(error))
@@ -309,12 +336,49 @@ class Dashboard:
         if result:
             precision = 4 if result["model"] != pipeline.MODEL else 2
             for candidate in result["candidates"]:
-                self.table.insert("", "end", values=(
+                row = self.review_rows.get((result["id"], result["input_sha256"], candidate["channel"]))
+                review = LABELS[row["label"]] if row else "—"
+                self.table.insert("", "end", iid=str(candidate["channel"]), values=(
                     f'{candidate["frequency_mhz"]:.6f}', f'{candidate["score"]:.{precision}f}',
-                    f'{candidate["reference_score"]:.{precision}f}', "Yes" if candidate["also_in_reference"] else "—",
+                    f'{candidate["reference_score"]:.{precision}f}', "Yes" if candidate["also_in_reference"] else "—", review,
                 ))
         for key in self.canvases:
             self.draw(key)
+
+    def review_detail(self, _event):
+        import webbrowser
+
+        selection = self.table.selection()
+        unit = self.completed.get(self.selected)
+        if not selection or unit is None:
+            return
+        row = self.review_rows.get((unit["id"], unit["input_sha256"], int(selection[0])))
+        if row is None:
+            self.log.configure(text="Run Review candidates to see the observations and sources.")
+            return
+        window = tk.Toplevel(self.root)
+        window.title(f'{row["frequency_mhz"]:.6f} MHz · Candidate review')
+        window.transient(self.root)
+        panel = tk.Frame(window, bg=PANEL, padx=19, pady=17)
+        panel.pack(fill="both", expand=True)
+        self.label(panel, LABELS[row["label"]], size=15, bg=PANEL, bold=True).pack(anchor="w")
+        self.label(panel, row["explanation"], color=MUTED, bg=PANEL, wraplength=570,
+                   justify="left").pack(anchor="w", pady=(4, 12))
+        for key, evidence in row["measurements"].items():
+            observation = self.review_report["observations"][key]
+            detail = "insufficient valid samples" if evidence is None else (
+                f'{evidence["median_robust_contrast"]:.2f} median contrast  ·  '
+                f'{evidence["fraction_above_6"]:.0%} of samples above threshold'
+            )
+            name = observation["file"].split(".rawspec.", 1)[0].split("_")[-1]
+            role = "Target" if key == "target" else "Off target"
+            self.label(panel, f"{role} {name}   {detail}", bg=PANEL).pack(anchor="w", pady=2)
+        for key in row["source_ids"]:
+            source = self.review_report["sources"].get(key)
+            if source:
+                self.button(panel, source["title"], lambda url=source["url"]: webbrowser.open(url)).pack(
+                    anchor="w", pady=(8, 0)
+                )
 
     def draw(self, key):
         canvas = self.canvases[key]
