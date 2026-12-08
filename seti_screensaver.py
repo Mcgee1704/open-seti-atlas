@@ -163,6 +163,13 @@ class HUD:
         self.f = np.linspace(-1, 1, args.mesh)[None, :]
         self.z = np.linspace(0, 1, max(17, args.mesh // 2))[:, None]
         self.star_data = self.rng.random((95, 4))
+        sky_x, sky_y = np.meshgrid(np.linspace(-1, 1, 209), np.linspace(-1, 1, 82), indexing="ij")
+        cloud = 0.55*np.exp(-((sky_x-0.18)/0.38)**2-((sky_y+0.12)/0.62)**2)
+        cloud += 0.42*np.exp(-((sky_x+0.27)/0.5)**2-((sky_y-0.2)/0.34)**2)
+        cloud *= 0.8 + 0.2*np.sin(23*sky_x + 19*sky_y)
+        self.nebula = pygame.surfarray.make_surface(np.stack(
+            [np.clip(base + cloud*gain, 0, 255) for base, gain in ((10, 25), (20, 42), (35, 83))], axis=2
+        ).astype(np.uint8))
         self.heat = self.rng.random((12, 21)) * 0.13
         self.signals = [Signal(-4.2, -0.41, "rfi"), Signal(-1.6, 0.34, "anomaly")]
         self.elapsed = 0.0
@@ -317,6 +324,7 @@ class HUD:
             pygame.draw.line(self.canvas, GRID, (x,y+i*11+3),(x+w,y+i*11+3),5)
             pygame.draw.line(self.canvas, CYAN if i!=4 else GOLD, (x,y+i*11+3),(x+length,y+i*11+3),5)
         x,y,w,h = self.panel_area(37, 578, "03  KEPLER-186 SKY FIELD")
+        self.canvas.blit(self.nebula, (x, y))
         for sx,sy,light,size in self.star_data:
             intensity = int(55 + light*175)
             pygame.draw.circle(self.canvas, (intensity//2,intensity*3//4,intensity),
@@ -335,12 +343,14 @@ class HUD:
         x,y,w,h = self.panel_area(1332, 578, "06  AI LATENT SPACE")
         rr,cc=np.indices(self.heat.shape)
         pulse = np.exp(-((rr-7)**2+(cc-(13+math.sin(t)))**2)/10)
-        values=np.clip(self.heat+pulse,0,1)
+        second = 0.6*np.exp(-((rr-3)**2+(cc-5)**2)/5)
+        values=np.clip(self.heat+pulse+second,0,1)
         for i,j in np.ndindex(values.shape):
             val=float(values[i,j])
             color=tuple(COLORS[min(len(COLORS)-1,int(val*6))])
             pygame.draw.rect(self.canvas,color,(x+j*9,y+i*6,8,5))
-        self.cross(x+121,y+43,GOLD)
+        self.cross(x+int(9*(13+math.sin(t)))+4,y+43,GOLD)
+        self.cross(x+49,y+21,CYAN)
 
     def cross(self,x,y,color):
         pygame.draw.line(self.canvas,color,(x-8,y),(x+8,y))
