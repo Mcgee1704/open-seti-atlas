@@ -1,6 +1,7 @@
 """Native Tk dashboard for the same queue and worker used by the CLI."""
 
 import os
+from pathlib import Path
 import queue
 import signal
 import subprocess
@@ -44,7 +45,7 @@ class Dashboard:
         self.selected = None
         self.snapshot = None
         self.images = {}
-        root.title(f"SETI Atlas · {RELEASE_NAME}")
+        root.title(f"Open SETI Atlas · {RELEASE_NAME}")
         root.geometry("1220x780")
         root.minsize(940, 690)
         root.configure(bg=BG)
@@ -89,13 +90,13 @@ class Dashboard:
         sidebar.pack(side="left", fill="y")
         sidebar.pack_propagate(False)
 
-        mark = tk.Canvas(sidebar, width=44, height=39, bg=SIDEBAR, highlightthickness=0)
-        mark.pack(anchor="w")
-        mark.create_arc(7, 4, 33, 30, start=205, extent=127, style="arc", outline=ACCENT, width=3)
-        mark.create_line(16, 25, 30, 11, fill=ACCENT, width=2)
-        mark.create_line(18, 30, 18, 35, 29, 35, fill=ACCENT, width=2)
-        mark.create_oval(33, 6, 37, 10, fill=GOLD, outline=GOLD)
-        self.label(sidebar, "SETI Atlas", bg=SIDEBAR, bold=True, size=21).pack(anchor="w")
+        icon_path = Path(__file__).resolve().parents[1] / "brand" / "open-seti-atlas-icon.png"
+        if icon_path.is_file():
+            self.brand_icon = tk.PhotoImage(file=icon_path)
+            self.root.iconphoto(True, self.brand_icon)
+            self.brand_thumb = self.brand_icon.subsample(8, 8)
+            tk.Label(sidebar, image=self.brand_thumb, bg=SIDEBAR, bd=0).pack(anchor="w", pady=(0, 5))
+        self.label(sidebar, "Open SETI Atlas", bg=SIDEBAR, bold=True, size=16).pack(anchor="w")
         self.label(sidebar, f"{RELEASE_NAME}  /  {__version__}", bg=SIDEBAR, color=MUTED).pack(anchor="w", pady=(1, 24))
         self.state = self.label(sidebar, "●  Local worker", color=ACCENT, bg=SIDEBAR, bold=True)
         self.state.pack(anchor="w")

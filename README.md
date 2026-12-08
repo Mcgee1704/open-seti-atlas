@@ -1,4 +1,6 @@
-# Open SETI Atlas · Quiet Compute (0.4.0)
+# Open SETI Atlas · Pulse (0.4.1)
+
+![Open SETI Atlas — AI-2027 Edition](brand/open-seti-atlas-lockup.svg)
 
 Native Linux dashboard and command-line prototype for volunteer radio-data analysis.
 The dashboard shows measured on-target and off-target waterfalls, work-unit progress

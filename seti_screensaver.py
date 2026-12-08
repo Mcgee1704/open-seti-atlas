@@ -14,11 +14,11 @@ from pathlib import Path
 import numpy as np
 import pygame
 
-SIZE = (1600, 900)
+SIZE = (1344, 756)
 BG, GRID, CYAN = "#070B14", "#122238", "#00E5FF"
 TEXT, DIM, GOLD, RED, GREEN = "#D8E6F3", "#658BA6", "#F5C542", "#FF3B30", "#48E597"
-COLORS = np.array([(12, 31, 74), (13, 118, 190), (0, 226, 243), (30, 218, 112),
-                   (236, 234, 63), (255, 110, 30), (255, 51, 42)])
+COLORS = np.array([(19, 40, 105), (32, 113, 172), (40, 178, 185), (92, 207, 142),
+                   (227, 216, 84), (251, 143, 59), (255, 79, 56)])
 SPAN = 11.0
 TOTAL = 5264
 
@@ -148,6 +148,26 @@ def make_fonts(sizes):
 
     return {size: FreeTypeFont(size) for size in sizes}
 
+def brand_mark(canvas, x, y, size):
+    """Draw the Pulse mark without requiring an external image."""
+    samples = (
+        (4, 5), (5, 3), (5, 4), (6, 1), (6, 2), (6, 3), (6, 4), (6, 5),
+        (7, 4), (7, 5), (7, 6), (8, 5), (8, 6), (9, 6), (9, 7), (10, 5),
+    )
+    trace = (
+        (0, 5), (1, 5), (2, 5), (3, 5), (4, 4), (5, 2), (6, 0), (7, 3),
+        (8, 7), (9, 8), (10, 6), (11, 5), (12, 5),
+    )
+    scale = size / 230
+    tile_size = max(1, round(12 * scale))
+    radius = round(2.2 * scale)
+    for tiles, color in ((samples, "#FFE9DE"), (trace, "#FF9A83")):
+        for column, row in tiles:
+            left = round(x + (13 + 16 * column) * scale)
+            top = round(y + (29 + 16 * row) * scale)
+            pygame.draw.rect(canvas, color, (left, top, tile_size, tile_size), border_radius=radius)
+
+
 class HUD:
     def __init__(self, args):
         self.args = args
@@ -157,21 +177,33 @@ class HUD:
         self.canvas = pygame.Surface(SIZE).convert()
         self.base = self.canvas.copy()
         self.base.fill(BG)
-        self.fonts = make_fonts((10, 11, 12, 13, 14, 16, 20, 42))
+        self.fonts = make_fonts((9, 10, 11, 13, 19, 34))
         self.text_cache = {}
         self.rng = np.random.default_rng(2027)
         self.f = np.linspace(-1, 1, args.mesh)[None, :]
         self.z = np.linspace(0, 1, max(17, args.mesh // 2))[:, None]
         self.star_data = self.rng.random((95, 4))
-        sky_x, sky_y = np.meshgrid(np.linspace(-1, 1, 209), np.linspace(-1, 1, 82), indexing="ij")
+        sky_x, sky_y = np.meshgrid(np.linspace(-1, 1, 129), np.linspace(-1, 1, 129), indexing="ij")
         cloud = 0.55*np.exp(-((sky_x-0.18)/0.38)**2-((sky_y+0.12)/0.62)**2)
         cloud += 0.42*np.exp(-((sky_x+0.27)/0.5)**2-((sky_y-0.2)/0.34)**2)
         cloud *= 0.8 + 0.2*np.sin(23*sky_x + 19*sky_y)
         self.nebula = pygame.surfarray.make_surface(np.stack(
             [np.clip(base + cloud*gain, 0, 255) for base, gain in ((10, 25), (20, 42), (35, 83))], axis=2
         ).astype(np.uint8))
-        self.heat = self.rng.random((12, 21)) * 0.13
-        self.signals = [Signal(-4.2, -0.41, "rfi"), Signal(-1.6, 0.34, "anomaly")]
+        self.heat = self.rng.random((16, 22)) * 0.12
+        self.heat_palette = np.stack([np.interp(np.linspace(0, 1, 256), np.linspace(0, 1, 6),
+                                                (np.array([[11, 24, 45], [26, 52, 124], [30, 117, 153],
+                                                           [62, 187, 122], [223, 201, 60], [242, 113, 45]]))[:, i])
+                                      for i in range(3)], axis=1).astype(np.uint8)
+        colors = np.array([[42, 111, 187], [57, 193, 223], [97, 234, 159]])
+        gradient = np.stack([np.interp(np.linspace(0, 1, 1270), (0, 0.5, 1), colors[:, i])
+                             for i in range(3)], axis=1).astype(np.uint8)
+        self.progress_gradient = pygame.surfarray.make_surface(np.repeat(gradient[:, None], 10, axis=1))
+        self.spectral_ridges = [(center, strength, phase) for center, strength, phase in
+                                zip((-0.88, -0.72, -0.52, -0.31, -0.11, 0.10, 0.55, 0.84),
+                                    (0.91, 1.13, 1.01, 1.11, 0.76, 0.58, 0.50, 0.33),
+                                    self.rng.uniform(0, math.tau, 8))]
+        self.signals = [Signal(-4.2, -0.19, "rfi"), Signal(-2.2, 0.61, "anomaly")]
         self.elapsed = 0.0
         self.unit_start = 0.0
         self.anomalies = 1
@@ -197,189 +229,263 @@ class HUD:
             x -= image.get_width()
         self.canvas.blit(image, (x, y))
 
-    def frame(self, rect, caption=None, color=CYAN):
-        x, y, w, h = rect
-        d = 9
-        corners = [(x+d,y), (x+w-d,y), (x+w,y+d), (x+w,y+h-d),
-                   (x+w-d,y+h), (x+d,y+h), (x,y+h-d), (x,y+d)]
-        pygame.draw.polygon(self.canvas, "#0A1423", corners)
-        pygame.draw.lines(self.canvas, color, True, corners, 1)
+    def frame(self, rect, caption=None, color="#34536a"):
+        box = pygame.Rect(rect)
+        pygame.draw.rect(self.canvas, "#0b1725", box, border_radius=5)
+        pygame.draw.rect(self.canvas, color, box, 1, border_radius=5)
         if caption:
-            self.text(caption, x+12, y+7, 11, color)
-            pygame.draw.line(self.canvas, GRID, (x+10, y+24), (x+w-10, y+24))
+            self.text(caption, box.x + 8, box.y + 6, 10, color)
 
     def draw_base(self):
-        for x in range(-800, 2500, 90):
-            pygame.draw.line(self.base, GRID, (800, 180), (x, 900))
-        for ratio in np.linspace(0, 1, 20) ** 2:
-            y = int(180 + 720 * ratio)
-            pygame.draw.line(self.base, GRID, (0, y), (1600, y))
-        points = self.rng.integers((10, 20), (1590, 780), size=(220, 2))
-        for x,y in points:
-            pygame.draw.circle(self.base, "#152D43", (int(x),int(y)), 1)
+        x, y = np.meshgrid(np.linspace(-1, 1, SIZE[0]), np.linspace(-1, 1, SIZE[1]), indexing="ij")
+        light = np.exp(-2.6*x*x - 3.0*y*y)
+        noise = self.rng.normal(0, 0.65, x.shape)
+        gradient = np.stack([np.clip(base + gain*light + noise, 0, 255)
+                             for base, gain in ((6, 4), (10, 7), (17, 12))], axis=2)
+        self.base.blit(pygame.surfarray.make_surface(gradient.astype(np.uint8)), (0, 0))
+        for column in range(0, SIZE[0], 38):
+            pygame.draw.line(self.base, GRID, (column, 0), (column, SIZE[1]))
+        for row in range(0, SIZE[1], 38):
+            pygame.draw.line(self.base, GRID, (0, row), (SIZE[0], row))
 
     def header(self, t):
-        pygame.draw.arc(self.canvas, GOLD, (40, 35, 57, 55), 3.55, 5.85, 3)
-        pygame.draw.line(self.canvas, CYAN, (65, 81), (88, 42), 2)
-        pygame.draw.circle(self.canvas, GOLD, (92, 37), 3)
-        pygame.draw.lines(self.canvas, CYAN, False, [(66,81), (66,94), (99,94)], 2)
-        self.text("SETI@home", 109, 23, 42)
-        self.text("AI-2027 Edition", 112, 77, 20, GOLD)
-        self.text("OPEN SETI ATLAS  ·  SIMULATION", 502, 53, 12, CYAN)
-        self.frame((37, 112, 538, 130))
+        self.frame((35, 35, 300, 196))
+        brand_mark(self.canvas, 45, 50, 64)
+        self.text("Open SETI Atlas", 120, 55, 19, "#FFE9DE")
+        self.text("AI-2027 Edition", 120, 86, 13, "#FF9A83")
+        pygame.draw.line(self.canvas, "#325064", (47, 120), (323, 120))
         telemetry = (
-            "TELESCOPE: FAST 500m (Guizhou)", "TARGET: Kepler-186 Region",
-            "RA: 19h 50m 47.3s | DEC: +08° 52' 06\"",
-            "FREQ: 1420.40575 MHz (Hydrogen Line)", "BASEBAND: 2.5 MHz | POLARIZATION: DUAL",
+            ("TELESCOPE:", "FAST 500m (Guizhou)"),
+            ("TARGET:", "Kepler-186 Region"),
+            ("RA:", '19h 50m 47.3s | DEC: +08° 52\' 06"'),
+            ("FREQ:", "1420.40575 MHz (Hydrogen Line)"),
+            ("BASEBAND:", "2.5 MHz | POLARIZATION: DUAL"),
         )
-        for i, line in enumerate(telemetry):
-            self.text(line, 54, 124+i*20, 14)
-        self.frame((990, 37, 572, 155))
+        for i, (name, value) in enumerate(telemetry):
+            y = 131 + i*18
+            self.text(name, 47, y, 11, "#89b2c5")
+            self.text(value, 53 + self.fonts[11].size(name)[0], y, 11)
+        self.frame((973, 35, 336, 131))
         engine = (
-            "AI ENGINE: CNN-RFI v4.2 + AUTOENCODER v3",
-            f"INFERENCE HARDWARE: GPU / NPU-0 [{84+round(2*math.sin(t/2))}% LOAD]",
-            f"PROCESSING RATE: {42.8+0.6*math.sin(t):.1f} TFLOPS",
-            f"BATCH SIZE: 512 | LATENCY: {2.4+0.2*math.sin(t/2):.1f} ms",
-            "FEDERATED LEARNING: LOCAL GRADIENTS SYNCED",
-            "FALSE ALARM REJECTION (RFI): 99.98%",
+            ("AI ENGINE:", "CNN-RFI v4.2 + AUTOENCODER v3"),
+            ("INFERENCE HARDWARE:", f"GPU / NPU-0 [{84+round(2*math.sin(t/2))}% LOAD]"),
+            ("PROCESSING RATE:", f"{42.8+0.6*math.sin(t):.1f} TFLOPS"),
+            ("BATCH SIZE:", f"512 | LATENCY: {2.4+0.2*math.sin(t/2):.1f} ms"),
+            ("FEDERATED LEARNING:", "LOCAL GRADIENTS SYNCED"),
+            ("FALSE ALARM REJECTION (RFI):", "99.98%"),
         )
-        for i, line in enumerate(engine):
-            self.text(line, 1008, 49+i*21, 14, CYAN if i == 0 else TEXT)
+        for i, (name, value) in enumerate(engine):
+            y = 46 + i*18
+            self.text(name, 985, y, 11, "#89b2c5")
+            self.text(value, 992 + self.fonts[11].size(name)[0], y, 11)
+        self.text("OPEN SETI ATLAS  ·  TELEMETRY SIMULATION", 364, 47, 10, "#7596aa")
 
     def amplitudes(self, t):
         times = t - SPAN * (1 - self.z)
-        a = 0.14 + 0.23 * np.square(np.sin(28*self.f + times*4) * np.cos(14*self.f-times*3))
-        a += 0.28 * np.exp(-((self.f-0.64)/0.07)**2) * np.square(np.cos(times*2))
-        a += 0.18 * np.square(np.sin(self.f*106 + times*18))
+        fine_noise = np.square(np.sin(103*self.f + times*9)) * 0.035
+        surface = 0.04 + fine_noise + 0.08*np.square(np.sin(20*self.f - times*3))
+        for center, strength, phase in self.spectral_ridges:
+            ridge = center + 0.035 * np.sin(times*1.6 + phase)
+            shape = np.exp(-((self.f-ridge)/0.063)**2)
+            pulse = np.square(np.sin(times*2.7 + phase))**3
+            surface += shape * (strength*0.52 + strength*1.05*pulse)
         for event in self.signals:
             age = times - event.time
             if event.kind == "rfi":
-                a += 2.2 * np.exp(-(age/2.0)**2 - ((self.f-event.frequency-0.12*age)/0.039)**2)
+                surface += 1.86*np.exp(-(age/2.0)**2 - ((self.f-event.frequency-0.18*age)/0.054)**2)
             else:
-                a += 2.95 * np.exp(-(age/0.55)**2 - ((self.f-event.frequency)/0.058)**2)
-        return a
+                surface += 2.85*np.exp(-(age/0.55)**2 - ((self.f-event.frequency)/0.065)**2)
+        return surface
 
     @staticmethod
     def project(f, z, value=0):
-        return 800 + f*(271 + 232*z) + 32*(1-z), 276 + 463*(z**1.25) - value*(32+24*z)
+        """Map the frequency/time plane to a skewed, oblique projection."""
+        u = (f + 1) / 2
+        x = (552 - 335*z) + u*(586 + 55*z) - value*2
+        y = (265 + 206*z) + u*(85 + 89*z) - value*(35 + 18*z)
+        return x, y
+
+    def cage(self):
+        ink = "#2b495d"
+        for level in np.linspace(0, 2.9, 6):
+            points = [self.project(-1, 1, level), self.project(-1, 0, level), self.project(1, 0, level)]
+            pygame.draw.aalines(self.canvas, ink, False, points)
+        for f, z in [*((f, 0) for f in np.linspace(-1, 1, 13)),
+                     *((-1, z) for z in np.linspace(0, 1, 10))]:
+            pygame.draw.aaline(self.canvas, ink, self.project(f, z), self.project(f, z, 2.9))
+        for f in np.linspace(-1, 1, 16):
+            x, y = self.project(f, 1)
+            pygame.draw.aaline(self.canvas, "#56788b", (x-6, y+5), (x+5, y-4))
+        for depth in np.linspace(0, 1, 12):
+            x, y = self.project(1, depth)
+            pygame.draw.aaline(self.canvas, "#56788b", (x-6, y-2), (x+6, y+3))
 
     def mesh(self, t):
+        self.cage()
         amplitude = self.amplitudes(t)
         x, y = self.project(self.f, self.z, amplitude)
-        vertices = np.stack(np.broadcast_arrays(x, y), axis=-1).astype(int).tolist()
-        tone = np.clip(amplitude / 2.7 * (len(COLORS)-1),0,len(COLORS)-1)
-        rgb = np.stack([np.interp(tone, np.arange(len(COLORS)), COLORS[:,i]) for i in range(3)],axis=-1).astype(int).tolist()
-        for row in range(len(vertices)-1):
-            back, front = vertices[row], vertices[row+1]
-            for col in range(len(front)-1):
+        vertices = np.stack((x, y), axis=-1).astype(int).tolist()
+        tone = np.clip(amplitude / 2.45 * (len(COLORS) - 1), 0, len(COLORS) - 1)
+        rgb = np.stack([np.interp(tone, np.arange(len(COLORS)), COLORS[:, i]) for i in range(3)], axis=-1)
+        averaged = (rgb[1:, :-1] + rgb[:-1, 1:]) * 0.5
+        fills = (averaged*0.37).astype(np.uint8).tolist()
+        wires = np.clip(averaged*0.68 + (11, 25, 30), 0, 255).astype(np.uint8).tolist()
+        for row, (back, front) in enumerate(zip(vertices, vertices[1:])):
+            for col in range(len(front) - 1):
                 poly = (back[col], back[col+1], front[col+1], front[col])
-                color = rgb[row+1][col]
-                pygame.draw.polygon(self.canvas, tuple(int(c*0.23) for c in color), poly)
-                pygame.draw.line(self.canvas, color, front[col], front[col+1])
-                pygame.draw.line(self.canvas, color, back[col], front[col])
-        pygame.draw.lines(self.canvas, CYAN, False, [(560, 263), (842, 263), (1080, 263)])
-        self.text("TIME  /  OLDER", 563, 244, 11, DIM)
-        self.text("1420.40575 MHz  ·  FREQUENCY", 660, 760, 12, CYAN)
-        for f in np.linspace(-1, 1, 9):
-            px, py = self.project(f, 1)
-            pygame.draw.line(self.canvas, DIM, (px,py), (px,py+7))
+                pygame.draw.polygon(self.canvas, fills[row][col], poly)
+                pygame.draw.line(self.canvas, wires[row][col], front[col], front[col+1])
+                pygame.draw.line(self.canvas, wires[row][col], back[col], front[col])
+        self.text("TIME", 225, 490, 10, DIM)
+        self.text("FREQUENCY  ·  1420.40575 MHz", 721, 648, 10, DIM)
+
+    def reticle(self, center, size, color, rings=False):
+        px, py = center
+        pulse = 0.84 + 0.16 * math.sin(4 * self.elapsed)
+        tint = pygame.Surface((size, size), pygame.SRCALPHA)
+        tint.fill((*pygame.Color(color)[:3], int(27*pulse)))
+        self.canvas.blit(tint, (px-size//2, py-size//2))
+        rect = pygame.Rect(px-size//2, py-size//2, size, size)
+        pygame.draw.rect(self.canvas, color, rect, 1)
+        for dx in (-1, 1):
+            for dy in (-1, 1):
+                corner = (px + dx*(size//2+4), py + dy*(size//2+4))
+                pygame.draw.lines(self.canvas, color, False, [
+                    (corner[0]-dx*22, corner[1]), corner, (corner[0], corner[1]-dy*22),
+                ], 2)
+        if rings:
+            for radius in (13, 26, 34):
+                pygame.draw.circle(self.canvas, color, center, radius, 1)
+            for dx, dy in ((0, 1), (0, -1), (1, 0), (-1, 0)):
+                pygame.draw.line(self.canvas, color, (px+dx*38, py+dy*38), (px+dx*48, py+dy*48))
 
     def callouts(self, t):
         for kind, color in (("rfi", RED), ("anomaly", GOLD)):
             event = next((e for e in reversed(self.signals) if e.kind == kind and 0 <= t-e.time < SPAN), None)
             if event is None:
                 continue
-            depth = 1-(t-event.time)/SPAN
-            at = self.project(event.frequency, depth, 2.4 if kind=="anomaly" else 1.8)
-            px, py = map(int, at)
-            box = pygame.Rect(px-34, py-31, 68, 64)
-            pygame.draw.rect(self.canvas, color, box, 2)
-            if kind == "anomaly":
-                pygame.draw.line(self.canvas, color, (px-19,py), (px+19,py))
-                pygame.draw.line(self.canvas, color, (px,py-19), (px,py+19))
-                message = "[ANOMALY CANDIDATE - SCORE: 0.962 - LOGGED & BUFFERED]"
-                label = (825, 693)
-            else:
+            depth = 1 - (t-event.time)/SPAN
+            baseline = 2.36 if kind == "anomaly" else 2.55
+            center = tuple(map(int, self.project(event.frequency, depth, baseline)))
+            if kind == "rfi":
+                # Follow the same drift law as the rendered signal.
+                samples = np.linspace(-2.15, 2.15, 24)
+                track = [self.project(event.frequency + 0.18*a, depth + a/SPAN,
+                                      2.12*np.exp(-(a/2.0)**2))
+                         for a in samples if 0 <= depth + a/SPAN <= 1]
+                for a, b in zip(track[::2], track[1::2]):
+                    pygame.draw.aaline(self.canvas, color, a, b)
                 message = "[RFI: STARLINK SATELLITE - 99.4% CONFIDENCE - IGNORED]"
-                label = (325, 471)
-            w = self.fonts[11].size(message)[0]+18
-            lead = (label[0]+w//3, label[1]+13)
-            pygame.draw.lines(self.canvas,color,False,[(px,py),(lead[0],py),lead])
-            self.frame((*label,w,27), color=color)
-            self.text(message,label[0]+9,label[1]+7,11,color)
+                label = (570, 198)
+                self.reticle(center, 108, color)
+            else:
+                message = "[ANOMALY CANDIDATE - SCORE: 0.962 - LOGGED & BUFFERED]"
+                label = (760, 313)
+                self.reticle(center, 126, color, rings=True)
+            w = self.fonts[11].size(message)[0] + 14
+            lead = (label[0] + 96, label[1] + 27)
+            px, py = center
+            tip = (px, py - (57 if kind == "rfi" else 66))
+            pygame.draw.aalines(self.canvas, color, False, [tip, (lead[0]-22, lead[1]+13), lead])
+            self.frame((*label, w, 24), color=color)
+            self.text(message, label[0]+7, label[1]+5, 11, color)
 
-    def panel_area(self, x, y, name):
-        self.frame((x,y,231,127),name,color="#317893")
-        return x+11,y+34,209,82
+    def panel_area(self, x, y, height, guides=True):
+        self.frame((x, y, 133, height))
+        x, y, w, h = x+2, y+2, 129, height-4
+        if guides:
+            for i in range(1, 5):
+                yy = y + i*h//5
+                pygame.draw.line(self.canvas, GRID, (x, yy), (x+w, yy))
+            for i in range(1, 6):
+                xx = x + i*w//6
+                pygame.draw.line(self.canvas, GRID, (xx, y), (xx, y+h))
+        return x, y, w, h
 
     def diagnostics(self, t):
-        x,y,w,h = self.panel_area(37, 288, "01  SIGNAL WAVEFORM")
-        s = np.linspace(0, 1, 140)
-        data = np.sin(s*86+t*5) * (0.32+0.4*np.square(np.sin(s*21+t*2))) * h/2.4
-        pygame.draw.line(self.canvas,GRID,(x,y+h//2),(x+w,y+h//2))
-        pygame.draw.lines(self.canvas,CYAN,False,np.c_[x+s*w,y+h/2+data].astype(int).tolist())
-        x,y,w,h = self.panel_area(37, 433, "02  BAND OCCUPANCY")
-        for i in range(7):
-            length = int(w*(0.25+0.65*np.square(np.sin(i*1.6+t*0.24))))
-            pygame.draw.line(self.canvas, GRID, (x,y+i*11+3),(x+w,y+i*11+3),5)
-            pygame.draw.line(self.canvas, CYAN if i!=4 else GOLD, (x,y+i*11+3),(x+length,y+i*11+3),5)
-        x,y,w,h = self.panel_area(37, 578, "03  KEPLER-186 SKY FIELD")
+        x, y, w, h = self.panel_area(35, 345, 76)
+        s = np.linspace(0, 1, 180)
+        pulse = np.exp(-((s-0.53 - 0.025*np.sin(t))/0.015)**2)
+        wave = np.sin(s*220+t*10)*0.07 + np.cos(s*371-t*7)*0.07 + pulse*0.50
+        points = np.c_[x+s*w, y+h*0.65-wave*h].tolist()
+        pygame.draw.aalines(self.canvas, "#68c5d8", False, points)
+
+        x, y, w, h = self.panel_area(35, 431, 76)
+        self.histogram(x, y, w, h, t, "#69a9ca", 0.26)
+        x, y, w, h = self.panel_area(35, 517, 133, guides=False)
         self.canvas.blit(self.nebula, (x, y))
-        for sx,sy,light,size in self.star_data:
+        for sx, sy, light, size in self.star_data:
             intensity = int(55 + light*175)
-            pygame.draw.circle(self.canvas, (intensity//2,intensity*3//4,intensity),
-                               (x+int(sx*w),y+int(sy*h)), 1+int(size>0.95))
-        for radius in (13,23,32):
-            pygame.draw.circle(self.canvas,"#17374B",(x+w//2,y+h//2),radius,1)
-        self.cross(x+w//2,y+h//2,GOLD)
-        x,y,w,h = self.panel_area(1332, 288, "04  FFT POWER SPECTRUM")
-        power = self.amplitudes(t)[-1]
-        points = np.c_[x+np.linspace(0,w,len(power)),y+h-np.minimum(power,3)*h/3].astype(int)
-        pygame.draw.lines(self.canvas,CYAN,False,points.tolist(),2)
-        x,y,w,h = self.panel_area(1332, 433, "05  FREQUENCY HISTOGRAM")
-        for i,value in enumerate(np.array_split(power,24)):
-            bar = int(np.minimum(1,np.mean(value)/2.5)*h)
-            pygame.draw.rect(self.canvas,GOLD if bar>35 else CYAN,(x+i*8,y+h-bar,5,bar))
-        x,y,w,h = self.panel_area(1332, 578, "06  AI LATENT SPACE")
-        rr,cc=np.indices(self.heat.shape)
-        pulse = np.exp(-((rr-7)**2+(cc-(13+math.sin(t)))**2)/10)
-        second = 0.6*np.exp(-((rr-3)**2+(cc-5)**2)/5)
-        values=np.clip(self.heat+pulse+second,0,1)
-        for i,j in np.ndindex(values.shape):
-            val=float(values[i,j])
-            color=tuple(COLORS[min(len(COLORS)-1,int(val*6))])
-            pygame.draw.rect(self.canvas,color,(x+j*9,y+i*6,8,5))
-        self.cross(x+int(9*(13+math.sin(t)))+4,y+43,GOLD)
-        self.cross(x+49,y+21,CYAN)
+            pygame.draw.circle(self.canvas, (intensity//2, intensity*3//4, intensity),
+                               (x+int(sx*w), y+int(sy*h)), 1+int(size>0.97))
+        for i in (1, 2):
+            pygame.draw.line(self.canvas, "#254a60", (x+i*w//3, y), (x+i*w//3, y+h))
+            pygame.draw.line(self.canvas, "#254a60", (x, y+i*h//3), (x+w, y+i*h//3))
+        self.cross(x+w//2, y+h//2, GOLD)
 
-    def cross(self,x,y,color):
-        pygame.draw.line(self.canvas,color,(x-8,y),(x+8,y))
-        pygame.draw.line(self.canvas,color,(x,y-8),(x,y+8))
-        pygame.draw.circle(self.canvas,color,(x,y),4,1)
+        x, y, w, h = self.panel_area(1176, 345, 76)
+        fft = 0.14 + 0.04*np.sin(s*235-t*9) + 0.03*np.cos(s*377)
+        for center, strength in ((0.34, 0.47), (0.66, 0.35), (0.85, 0.46)):
+            fft += strength*np.exp(-((s-center)/0.011)**2)
+        pygame.draw.aalines(self.canvas, "#68c5d8", False, np.c_[x+s*w, y+h-fft*h].tolist())
 
-    def footer(self,t):
-        count=4128+int((t-self.unit_start)*40)
-        if count>TOTAL:
-            self.unit_start=t
-            self.anomalies=1
-            count=4128
-        self.frame((36,788,1528,52))
-        self.text(f"WORKUNIT PROGRESS: {100*count/TOTAL:.1f}% [{count:,} of {TOTAL:,} TENSORS]",53,795,14,CYAN)
-        pygame.draw.rect(self.canvas,GRID,(54,818,1490,9))
-        pygame.draw.rect(self.canvas,CYAN,(54,818,int(1490*count/TOTAL),9))
-        pygame.draw.circle(self.canvas,GREEN,(49,863),4)
-        self.text("FEDERATED LEARNING SYNC: ACTIVE [WAITING UPLINK]",61,856,11)
-        pygame.draw.circle(self.canvas,RED,(438,863),4)
-        self.text(f"ANOMALIES DETECTED THIS UNIT: {self.anomalies}",450,856,11)
-        self.text("USER: Cosmos_Volunteer_99 | RANK: #1,248 GLOBAL",1551,856,11,align="right")
+        x, y, w, h = self.panel_area(1176, 431, 76)
+        self.histogram(x, y, w, h, t, "#78cdb0", 0.30)
+        x, y, w, h = self.panel_area(1176, 517, 133, guides=False)
+        heat_y, heat_x = np.indices(self.heat.shape)
+        pulse = np.exp(-((heat_y-6.1)**2+(heat_x-(14+0.6*np.sin(t)))**2)/4.3)
+        second = 0.68*np.exp(-((heat_y-10)**2+(heat_x-9)**2)/5.5)
+        third = 0.70*np.exp(-((heat_y-2.0)**2+(heat_x-17)**2)/6.7)
+        indices = np.rint(np.clip(self.heat+pulse+second+third, 0, 1.0)*255).astype(np.int32)
+        pixels = pygame.surfarray.make_surface(self.heat_palette[indices].transpose(1, 0, 2))
+        self.canvas.blit(pygame.transform.smoothscale(pixels, (w,h)), (x,y))
+        self.cross(x+87, y+52, GOLD, 6)
+        self.cross(x+43, y+102, GOLD, 6)
+        self.cross(x+112, y+110, CYAN, 5)
+
+    def histogram(self, x, y, w, h, t, color, center):
+        positions = np.linspace(0, 1, 56)
+        core = np.exp(-((positions-center)/0.09)**2)
+        tail = 0.31*np.exp(-np.maximum(0, positions-center)*4)
+        heights = h * np.clip((core+tail) * (0.73+0.1*np.cos(positions*135+t*3)), 0, 1)
+        for i, height in enumerate(heights):
+            bar = int(height)
+            pygame.draw.line(self.canvas, color, (x+i*w//56, y+h-1), (x+i*w//56, y+h-1-bar))
+
+    def cross(self, x, y, color, radius=8):
+        pygame.draw.aaline(self.canvas, color, (x-radius,y), (x+radius,y))
+        pygame.draw.aaline(self.canvas, color, (x,y-radius), (x,y+radius))
+        pygame.draw.circle(self.canvas, color, (x,y), max(2, radius//2), 1)
+
+    def footer(self, t):
+        count = 4128 + int((t-self.unit_start)*40)
+        if count > TOTAL:
+            self.unit_start = t
+            self.anomalies = 1
+            count = 4128
+        pygame.draw.rect(self.canvas, "#0c1826", (0, 670, 1344, 86))
+        pygame.draw.line(self.canvas, "#36566c", (0,670), (1344,670))
+        self.text(f"WORKUNIT PROGRESS: {100*count/TOTAL:.1f}% [{count:,} of {TOTAL:,} TENSORS]", 35, 677, 11)
+        bar = pygame.Rect(35, 699, 1274, 14)
+        pygame.draw.rect(self.canvas, "#152b3f", bar, border_radius=3)
+        pygame.draw.rect(self.canvas, "#658eaa", bar, 1, border_radius=3)
+        filled = int((bar.w-4)*count/TOTAL)
+        self.canvas.blit(self.progress_gradient, (bar.x+2, bar.y+2), (0, 0, filled, 10))
+        pygame.draw.circle(self.canvas, GREEN, (40, 738), 4)
+        self.text("FEDERATED LEARNING SYNC:", 51, 731, 11, "#89b2c5")
+        self.text("ACTIVE [WAITING UPLINK]", 218, 731, 11, GREEN)
+        pygame.draw.circle(self.canvas, RED, (414, 738), 4)
+        self.text(f"ANOMALIES DETECTED THIS UNIT: {self.anomalies}", 425, 731, 11)
+        self.text("USER: Cosmos_Volunteer_99 | RANK: #1,248 GLOBAL", 1308, 731, 11, align="right")
         state = self.compute
         queue_status = f" · QUEUE {state.done}/{state.total} COMPLETE" if state.total else ""
-        self.text(f"ACTUAL ATLAS WORKER: {state.status}{queue_status}"[:105], 38, 879, 10, GOLD)
-        self.text("SPACE  ANOMALY    R  SWEEP    F11  FULLSCREEN    C  WORKER    ESC  EXIT",1561,879,10,DIM,align="right")
+        self.text(f"ACTUAL ATLAS WORKER: {state.status}{queue_status}"[:80], 740, 678, 10, GOLD)
+        self.text("SPACE ANOMALY  ·  R SWEEP  ·  F11 FULLSCREEN  ·  C WORKER  ·  ESC EXIT",
+                  1309, 716, 9, DIM, align="right")
 
     def add_signal(self, kind, manual=False):
         age = 1.4 if kind=="anomaly" else 3.3
-        f = float(self.rng.uniform(-0.20,0.64) if kind=="anomaly" else self.rng.uniform(-0.64,-0.23))
+        f = float(self.rng.uniform(0.35,0.73) if kind=="anomaly" else self.rng.uniform(-0.49,-0.20))
         self.signals.append(Signal(self.elapsed-age, f, kind))
         if manual and kind=="anomaly":
             self.anomalies+=1
@@ -446,7 +552,7 @@ def parse_args():
     parser.add_argument("--settings", type=Path, help="Optional JSON profile with CLI option names")
     parser.add_argument("--screensaver", action="store_true", help="Start in full screen")
     parser.add_argument("--fps", type=int, default=24)
-    parser.add_argument("--mesh", type=int, default=48)
+    parser.add_argument("--mesh", type=int, default=72)
     parser.add_argument("--width", type=int, default=1280)
     parser.add_argument("--height", type=int, default=720)
     parser.add_argument("--duration", type=float, default=0, help="Exit after N seconds, useful for a smoke test")
@@ -502,6 +608,10 @@ def main():
     args=parse_args()
     pygame.init()
     pygame.display.set_caption("Open SETI Atlas · AI-2027 Edition")
+    icon = pygame.Surface((96, 96), pygame.SRCALPHA)
+    pygame.draw.rect(icon, "#401A2C", (2, 2, 92, 92), border_radius=20)
+    brand_mark(icon, 8, 8, 80)
+    pygame.display.set_icon(icon)
     try:
         HUD(args).run()
     finally:
