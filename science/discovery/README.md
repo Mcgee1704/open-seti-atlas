@@ -1,0 +1,27 @@
+# Discovery register
+
+Use this register to search for previously unrecognized features and revisit unexplained observations with new methods. Each record links to the telescope data and retains the original model assessment. Add dated follow-ups under the same candidate ID so others can see which hypotheses have been tested.
+
+## Green Bank 3I/ATLAS · 2025-12-18
+
+The [machine-readable register](gbt-0013.json) contains all 45 channels left unresolved by the [Field Station pilot](../field-station.md). The detector flagged 319 channels in target scan 0013. Its review classified 274 as possible interference. Each ID identifies one frequency channel in one data product. Adjacent channels can share a physical cause. Scores describe detector output and carry no calibrated probability of astronomical origin.
+
+**Six-scan follow-up, 2026-12-12.** We tested each of the 45 channels in all three target pointings (0013, 0015, 0017) and all three reference pointings (0014, 0016, 0018). In **0 of 45 channels** did any scan meet the fixed-frequency persistence threshold. We reproduced the original four scans' recorded measurements and added 90 measurements from the two other target pointings. The six-scan check yielded no persistent exact-channel candidate. Transient features and tracks moving between channels remain open questions.
+
+The test compares each channel's log power to neighboring channels 3–16 bins away in each time sample. Persistence requires robust contrast of at least six in at least 60% of valid samples. Channel spacing is about 2.86 kHz. The JSON includes per-scan measurements, archive URLs, SHA-256 digests, start times (MJD), original detector scores and the model identifiers. The detector field is its model SHA-256. The review label records the original assessment.
+
+Breakthrough Listen reports no artificial emission localized to 3I/ATLAS. That published result provides the observing context. The 45 channel labels and the follow-up measurements are Open SETI Atlas results. [Observatory release and Green Bank study](https://seti.berkeley.edu/atlas/)
+
+### Reproduce the check
+
+From the repository root, install the base requirements and download the six original HDF5 files listed under `scans` in the register into one directory. The command checks each file digest and verifies every stored measurement.
+
+```bash
+PYTHONPATH=. .venv/bin/python science/discovery/recheck.py /path/to/observations
+```
+
+### Investigate a possible discovery
+
+Pick a candidate ID and test a specific open question. For example, use the higher-frequency-resolution product to look for a drifting track near that channel, compare all target and reference pointings, and measure recovery on injected tracks. Record the frequency and time window searched, sensitivity, and plausible interference or instrumental explanations. Link the original data and relevant literature, and state precisely which conclusion each source supports.
+
+Publish a dated follow-up through an issue or pull request with the ID, data digests, code or model revision, reproduction command, results and remaining uncertainty. Preserve negative results and earlier assessments. For a discovery claim, document the search for prior reports and seek independent reproduction and observational confirmation.

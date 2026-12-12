@@ -9,6 +9,8 @@ and flagged frequency channels. Both interfaces use the same local queue and wor
 Start with the [volunteer computing guide](VOLUNTEER.md) to process one real
 3I/ATLAS work unit and share a reproducible result.
 
+Explore the [discovery register](science/discovery/README.md) for source-checked results, unresolved candidates and reproducible follow-up analyses.
+
 ## Run on Linux
 
 From the project directory, create the environment and run the pilot as shown below.
