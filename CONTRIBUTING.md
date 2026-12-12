@@ -4,6 +4,16 @@ Open SETI Atlas develops reproducible radio candidate ranking and distributed
 execution. Issues and pull requests are welcome.
 Start with the [volunteer computing guide](VOLUNTEER.md) to reproduce an analysis.
 
+Anyone can use an AI assistant to investigate an observation or improve a method.
+For a first contribution, pick a work unit from the volunteer guide. Ask your
+assistant to compare the same frequency range in the target and reference scans
+and report where a flagged feature appears. Open a GitHub issue with the archive
+link, file digest, frequency range, command and a compact result so another
+person can check it. Link large telescope files at their source archive.
+
+If you propose a change to the ranking, run the original and modified methods on
+the same inputs and include both results in your pull request.
+
 For a method change, state the input files and digests, calibration and evaluation
 splits, injection range, model revision, and the results for both controls and
 injected signals. Include a plain command to reproduce the experiment. Keep tests
