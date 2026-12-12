@@ -25,6 +25,7 @@ def main():
     turbo = read("turboseti.json")["candidates"]
     intermittent = read("intermittent.json")["candidates"]
     parkes = read("parkes-summary.json")
+    september = read("parkes-september-summary.json")
     threshold = coarse["threshold"]
     rows = []
     for ident, c in coarse["channels"].items():
@@ -80,6 +81,12 @@ def main():
                 ],
                 parkes_fixed_pass=bool(parkes[ident]["fixed"]["passing_offsets"]),
                 parkes_comet_pass=bool(parkes[ident]["comet"]["passing_offsets"]),
+                parkes_september_fixed_pass=bool(
+                    september[ident]["fixed"]["passing_offsets"]
+                ),
+                parkes_september_comet_pass=bool(
+                    september[ident]["comet"]["passing_offsets"]
+                ),
                 final_pair_prediction_pass=prediction[ident]["target"]["passes"],
                 periodic_modulation_pass=periods[ident]["target"]["passed"],
                 strongest_short_on_score=max(bursts[::2]),

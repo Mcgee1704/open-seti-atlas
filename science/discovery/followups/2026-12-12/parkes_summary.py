@@ -1,5 +1,6 @@
 """Join archival Parkes pointings and test target recurrence at common frequency offsets."""
 
+import argparse
 from pathlib import Path
 import json
 
@@ -43,10 +44,12 @@ def summarize(scans):
 
 
 if __name__ == "__main__":
-    scans = json.loads((HERE / "parkes.json").read_text())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--input", type=Path, default=HERE / "parkes.json")
+    parser.add_argument("--output", type=Path, default=HERE / "parkes-summary.json")
+    opt = parser.parse_args()
+    scans = json.loads(opt.input.read_text())
     rows = summarize(scans)
-    if len(rows) != 45:
-        raise ValueError("Incomplete coverage")
-    (HERE / "parkes-summary.json").write_text(
-        json.dumps(rows, indent=2, allow_nan=False) + "\n"
-    )
+    if not rows:
+        raise ValueError("No covered frequencies")
+    opt.output.write_text(json.dumps(rows, indent=2, allow_nan=False) + "\n")

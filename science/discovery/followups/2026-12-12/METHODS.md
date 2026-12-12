@@ -141,3 +141,5 @@ uv pip install --python "$out/turbo-env/bin/python" turbo-seti==2.3.2 blimpy==2.
 "$out/turbo-env/bin/python" "$run/turbo_baseline.py" --headers "$data" --scratch "$out/turbo-work" --output "$out/turboseti.json"
 "$out/turbo-env/bin/python" "$run/turbo_challenge.py" --headers "$data" --scratch "$out/turbo-work" --output "$out/turboseti-injections.json"
 ```
+
+For either epoch, run `parkes_summary.py --input INPUT.json --output SUMMARY.json` on the per-pointing output. The October image and summary use all 300 one-second samples. September has a separate source list and candidate table. The `rows` field in every measurement records its actual sampling.
