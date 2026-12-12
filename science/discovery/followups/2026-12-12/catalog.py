@@ -40,6 +40,11 @@ def main():
         rows.append(
             dict(
                 candidate_id=ident,
+                followup_status=(
+                    "classifier_response_depends_on_subband_center"
+                    if c["channel"] == 514
+                    else "revisit_with_other_signal_models"
+                ),
                 channel=c["channel"],
                 frequency_mhz=c["frequency_mhz"],
                 receiver_phase=c["channel"] % 1024,

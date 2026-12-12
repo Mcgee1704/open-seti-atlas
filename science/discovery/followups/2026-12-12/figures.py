@@ -356,7 +356,7 @@ def observatory_figure():
         xlabel="Green Bank frequency (MHz)",
         ylim=(-3, 68),
     )
-    b.set_title("B   Strongest of three Parkes pointings at each center")
+    b.set_title("B   Strongest of three October pointings at each center")
     b.legend(fontsize=8, frameon=False, ncol=3, loc="center")
     maxima = read("comet-track.json")["global_maxima"]
     labels = sorted(maxima, key=lambda key: maxima[key]["contrast"], reverse=True)

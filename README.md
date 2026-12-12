@@ -9,7 +9,7 @@ and flagged frequency channels. Both interfaces use the same local queue and wor
 Start with the [volunteer computing guide](VOLUNTEER.md) to process one real
 3I/ATLAS work unit and share a reproducible result.
 
-Explore the [discovery register](science/discovery/README.md) for source-checked results, unresolved candidates and reproducible follow-up analyses.
+Explore the [discovery register](science/discovery/README.md) for source-checked results, unresolved candidates and reproducible follow-up analyses. The first illustrated follow-up tracks 45 candidate frequencies across Green Bank and Murriyang. [English report](science/discovery/followups/2026-12-12/README.md) · [Deutscher Bericht](science/discovery/followups/2026-12-12/DE.md)
 
 ## Run on Linux
 

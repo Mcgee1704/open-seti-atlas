@@ -2,7 +2,7 @@
 
 [Deutsch · Bericht und Anleitung](DE.md)
 
-**12 December 2026 · Green Bank Telescope · 3I/ATLAS.** We followed all 45 channels from the [original candidate register](../../gbt-0013.json). No candidate met the recurring narrow-line test. The strongest lead from the original classifier, channel 514 at 2062.494278 MHz, has a measurable instrumental explanation. These are Open SETI Atlas measurements of public Breakthrough Listen observations from 18 December 2025. All 45 IDs remain available for future searches. [Results for each candidate (CSV)](candidate-summary.csv) · [Observatory release](https://seti.berkeley.edu/atlas/)
+**12 December 2026 · Green Bank Telescope · 3I/ATLAS.** We followed all 45 channels from the [original candidate register](../../gbt-0013.json). No candidate met the recurring narrow-line test. The strongest lead from the original classifier, channel 514 at 2062.494278 MHz, has a measurable instrumental explanation. These are Open SETI Atlas measurements of public Breakthrough Listen observations from 18 December 2025. All 45 IDs remain available for future searches. The CSV records channel 514’s model dependence and keeps the remaining channels open for other signal hypotheses. [Results for each candidate (CSV)](candidate-summary.csv) · [Observatory release](https://seti.berkeley.edu/atlas/)
 
 ## A line that moves with the receiver grid
 
@@ -49,13 +49,13 @@ The example below illustrates how a moving line adds up when aligned along the c
 
 ## Would a second observatory see the same line?
 
-Australia's Murriyang telescope observed 3I/ATLAS on 5 October 2025, 74 days before Green Bank. All 45 frequencies are covered by six alternating pointings. We compared two predictions: the original telescope-frame frequency and the frequency expected for a source moving with 3I/ATLAS at constant emitted frequency. The latter uses JPL Horizons range rates at the two sites. Neither hypothesis produced a recurring target-only excess, including a one-channel offset on either side. The first screen used three 16-second blocks per pointing. [Parkes source files](parkes-sources.json) · [Per-ID results](parkes-summary.json) · [Ephemeris and exact NASA queries](ephemeris.json)
+Australia's Murriyang telescope observed 3I/ATLAS on 5 October 2025, 74 days before Green Bank. All 45 frequencies are covered by six alternating pointings. We compared two predictions: the original telescope-frame frequency and the frequency expected for a source moving with 3I/ATLAS at constant emitted frequency. The latter uses JPL Horizons range rates at the two sites. Neither hypothesis produced a recurring target-only excess, including a one-channel offset on either side. An initial 48-second sample was followed by all 300 one-second integrations in each pointing. At the central bin the largest fraction above threshold in any October pointing was 3% at the original frequencies and 1% at the comet-frame predictions. Persistence required 60%. [Parkes source files](parkes-sources.json) · [Per-ID results](parkes-summary.json) · [Ephemeris and exact NASA queries](ephemeris.json)
 
 In the fine Green Bank spectra we also stacked power along this specific predicted comet drift. The strongest true target-minus-reference contrast across all 45 windows ranked **11th among 20** ways to label three of the six pointings as targets. The real assignment showed no exceptional contrast in this comparison. [All 20 assignments and their strongest frequencies](comet-track.json)
 
 ![Predicted frequency shifts, measured Parkes persistence, and Green Bank pointing-assignment controls](observatory-comparison.png)
 
-A separate Murriyang session on **12 September** also covered all 45 frequencies. Three 16-second blocks per pointing gave zero recurring candidate under either frequency hypothesis. The largest original-frequency excess was in a reference pointing for channel 514 (19 of 48 integrations). [September measurements](parkes-september.json) · [September per-ID comparisons](parkes-september-summary.json)
+A separate Murriyang session on **12 September** also covered all 45 frequencies. Three 16-second blocks per pointing gave zero recurring candidate under either frequency hypothesis. The largest original-frequency excess was in a reference pointing for channel 514 (19 of 48 integrations). Using all 300 integrations of each September pointing for this channel gave fractions of 0%, 4.3%, 14.7%, 33.3%, 2% and 0% in time order. The strongest feature was again in the fourth pointing, a reference. [Channel 514, full September scans](parkes-september-514.json) [September measurements](parkes-september.json) · [September per-ID comparisons](parkes-september-summary.json)
 
 ## What the simulations tell us
 

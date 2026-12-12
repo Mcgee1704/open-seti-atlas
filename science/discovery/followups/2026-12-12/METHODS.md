@@ -132,3 +132,12 @@ PYTHONPATH=. .venv/bin/python "$run/parkes.py" --workers 3 --all-rows --output "
 For the 12 September Murriyang session pass `--sources "$run/parkes-september-sources.json"`. We selected the six consecutive alternating target/reference pointings ending at scan start MJD 60930 + 20594/86400. Earlier setup exposures are outside this comparison. [September input list](parkes-september-sources.json)
 
 For input verification we independently retrieved all 45 wide Green Bank spectral windows and decoded the relevant samples using the standard HDF5 filter. All 45 matched both the wide and narrow SHA-256 values from the initial extraction. Across the nine published modes of `verify_lines.py` a rerun matched 300 candidate/experiment outputs. [Verification record](verification.json)
+
+For the independent software check, create a Python 3.11 environment with turboSETI 2.3.2 and blimpy 2.1.4. The example uses the `uv` package manager. Both scripts fetch the candidate windows from the Berkeley archive. An existing verified 4609-bin NPY cache can be passed via `--cube-dir`.
+
+```bash
+uv venv --python 3.11 "$out/turbo-env"
+uv pip install --python "$out/turbo-env/bin/python" turbo-seti==2.3.2 blimpy==2.1.4 numpy==1.26.4 scipy==1.13.1 'pandas<3' 'setuptools<81' hdf5plugin
+"$out/turbo-env/bin/python" "$run/turbo_baseline.py" --headers "$data" --scratch "$out/turbo-work" --output "$out/turboseti.json"
+"$out/turbo-env/bin/python" "$run/turbo_challenge.py" --headers "$data" --scratch "$out/turbo-work" --output "$out/turboseti-injections.json"
+```

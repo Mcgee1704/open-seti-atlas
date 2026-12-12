@@ -20,10 +20,16 @@ Im Green-Bank-Archiv prüften wir 147.502.080 Kombinationen aus Startfrequenz un
 
 ## Kontrolle an einem anderen Teleskop
 
-Das australische Murriyang-Teleskop in Parkes beobachtete 3I/ATLAS schon vor Green Bank. Für alle 45 Kandidaten verglichen wir die bei Green Bank gemessene Frequenz mit einer zweiten Vorhersage. Diese berücksichtigt mithilfe der Entfernungsänderung aus der JPL-Ephemeride, welche Frequenz ein mit dem Kometen bewegter Sender bei unveränderter Eigenfrequenz in Parkes gehabt hätte. In den ausgewerteten September- und Oktoberbeobachtungen ergab sich bei beiden Annahmen keinen wiederkehrenden, auf das Ziel begrenzten Überschuss. [Oktober im Detail](parkes-summary.json) · [September im Detail](parkes-september-summary.json)
+Im Oktober gingen alle 300 Sekunden jeder der sechs Beobachtungen in den Vergleich ein. Das australische Murriyang-Teleskop in Parkes beobachtete 3I/ATLAS schon vor Green Bank. Für alle 45 Kandidaten verglichen wir die bei Green Bank gemessene Frequenz mit einer zweiten Vorhersage. Diese berücksichtigt mithilfe der Entfernungsänderung aus der JPL-Ephemeride, welche Frequenz ein mit dem Kometen bewegter Sender bei unveränderter Eigenfrequenz in Parkes gehabt hätte. In den ausgewerteten September- und Oktoberbeobachtungen ergab sich bei beiden Annahmen keinen wiederkehrenden, auf das Ziel begrenzten Überschuss. [Oktober im Detail](parkes-summary.json) · [September im Detail](parkes-september-summary.json)
 
 ![Oben die vorhergesagte Frequenzverschiebung, in der Mitte die Parkes-Messwerte und unten der Vergleich der Green-Bank-Zielzuordnung mit 19 Kontrollzuordnungen.](observatory-comparison.png)
 
 ## Mit der eigenen KI weiterarbeiten
 
 Jede Zeile der CSV trägt die ursprüngliche Kandidaten-ID. Ein guter Einstieg ist Kanal 514. Lass deine KI die dokumentierte Auswertung reproduzieren und anschließend eine konkrete neue Hypothese prüfen, etwa eine kürzere Sendedauer. Veröffentliche den Befund unter derselben ID mit Archivlink, Prüfsummen, Suchbereich, Vergleichsmessungen und einem Test mit künstlich eingesetztem Signal. So können spätere Verfahren direkt mit den heutigen Ergebnissen verglichen werden. [Ausführlicher Bericht](README.md) · [Projektanleitung](../../../../CONTRIBUTING.md)
+
+Eine direkt verwendbare Aufgabe für deine KI lautet:
+
+> Lies die Verfahrensbeschreibung und reproduziere für die ID GBT-61027-blc21-0013-0002-ch514 den langsamen Drifttest. Vergleiche die Prüfsumme des Frequenzfensters und die Ziel- und Referenzwerte mit dem veröffentlichten Ergebnis. Prüfe danach, welche verkürzte Sendedauer der Test noch erkennt. Verwende identische Messhintergründe für den Vergleich, kennzeichne eingesetzte Signale und dokumentiere die Anzahl der Suchversuche.
+
+Die Originalarchive und die zugehörigen Downloadbefehle stehen in der [Verfahrensbeschreibung](METHODS.md). Für ein neues Ergebnis eignet sich ein Pull Request mit der Kandidaten-ID im Titel.
