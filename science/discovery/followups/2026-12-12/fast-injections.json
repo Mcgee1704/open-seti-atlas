@@ -1,0 +1,98 @@
+{
+  "GBT-61027-blc21-0013-0002-ch514": [
+    {
+      "amplitude": 4.0,
+      "rate_hz_s": -1.1162921590250887,
+      "offset_bin": -200.69,
+      "width_adapted": true,
+      "single_bin": true
+    },
+    {
+      "amplitude": 12.0,
+      "rate_hz_s": -1.1162921590250887,
+      "offset_bin": -200.69,
+      "width_adapted": true,
+      "single_bin": true
+    }
+  ],
+  "GBT-61027-blc21-0013-0002-ch15423": [
+    {
+      "amplitude": 4.0,
+      "rate_hz_s": 2.6574073094633217,
+      "offset_bin": 155.31,
+      "width_adapted": true,
+      "single_bin": false
+    },
+    {
+      "amplitude": 12.0,
+      "rate_hz_s": 2.6574073094633217,
+      "offset_bin": 155.31,
+      "width_adapted": true,
+      "single_bin": false
+    }
+  ],
+  "GBT-61027-blc21-0013-0002-ch25663": [
+    {
+      "amplitude": 4.0,
+      "rate_hz_s": 2.4630168181775733,
+      "offset_bin": 214.31,
+      "width_adapted": true,
+      "single_bin": false
+    },
+    {
+      "amplitude": 12.0,
+      "rate_hz_s": 2.4630168181775733,
+      "offset_bin": 214.31,
+      "width_adapted": true,
+      "single_bin": true
+    }
+  ],
+  "GBT-61027-blc21-0013-0002-ch35870": [
+    {
+      "amplitude": 4.0,
+      "rate_hz_s": 2.423671511727911,
+      "offset_bin": -146.69,
+      "width_adapted": true,
+      "single_bin": false
+    },
+    {
+      "amplitude": 12.0,
+      "rate_hz_s": 2.423671511727911,
+      "offset_bin": -146.69,
+      "width_adapted": true,
+      "single_bin": true
+    }
+  ],
+  "GBT-61027-blc21-0013-0002-ch47135": [
+    {
+      "amplitude": 4.0,
+      "rate_hz_s": 3.459775771552581,
+      "offset_bin": 224.31,
+      "width_adapted": true,
+      "single_bin": false
+    },
+    {
+      "amplitude": 12.0,
+      "rate_hz_s": 3.459775771552581,
+      "offset_bin": 224.31,
+      "width_adapted": true,
+      "single_bin": false
+    }
+  ],
+  "GBT-61027-blc21-0013-0002-ch57407": [
+    {
+      "amplitude": 4.0,
+      "rate_hz_s": -3.439638970700512,
+      "offset_bin": 118.31,
+      "width_adapted": true,
+      "single_bin": false
+    },
+    {
+      "amplitude": 12.0,
+      "rate_hz_s": -3.439638970700512,
+      "offset_bin": 118.31,
+      "width_adapted": true,
+      "single_bin": true
+    }
+  ]
+}

@@ -1,0 +1,1379 @@
+{
+  "frequency_start_hz": 0.013333333333333334,
+  "frequency_end_hz": 0.33323787998476817,
+  "step_hz": 0.0001325205247106195,
+  "trial_frequencies": 2415,
+  "candidates": {
+    "GBT-61027-blc21-0013-0002-ch514": {
+      "target": {
+        "frequency_hz": 0.3285996616198965,
+        "period_s": 3.043216767388937,
+        "phase_rad": 1.9833080237162888,
+        "train_target_min": 1.7743706717935888,
+        "train_reference_max": 0.6576455122319228,
+        "validation_target": 1.629982045293922,
+        "validation_reference": 1.4991029130518922,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.2831451216441541,
+        "period_s": 3.5317578286118647,
+        "phase_rad": -1.9303896182384424,
+        "train_target_min": 2.4904002946700405,
+        "train_reference_max": 0.7159566900602401,
+        "validation_target": -0.9639980355618366,
+        "validation_reference": 1.622115006377762,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch3586": {
+      "target": {
+        "frequency_hz": 0.21927022873363566,
+        "period_s": 4.560582646241395,
+        "phase_rad": 0.42398349321300965,
+        "train_target_min": 1.8008835317224683,
+        "train_reference_max": 0.6485712230478105,
+        "validation_target": 0.17983867883086668,
+        "validation_reference": 1.6466270111896633,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.13260180557289067,
+        "period_s": 7.541375441153432,
+        "phase_rad": 2.406632049202373,
+        "train_target_min": 1.6642822538423223,
+        "train_reference_max": 0.6840247498933497,
+        "validation_target": 1.2803608951047274,
+        "validation_reference": 0.3997399754419352,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch6207": {
+      "target": {
+        "frequency_hz": 0.07535293889790315,
+        "period_s": 13.270882524634047,
+        "phase_rad": 0.2546848058808007,
+        "train_target_min": 2.5493405919760357,
+        "train_reference_max": 1.1317035971297595,
+        "validation_target": -0.7820354774377968,
+        "validation_reference": 3.008839649634536,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.15937095156443576,
+        "period_s": 6.274669192746126,
+        "phase_rad": 0.4964761204730466,
+        "train_target_min": 2.0906695468184635,
+        "train_reference_max": 1.1145480341403213,
+        "validation_target": 1.582979550114168,
+        "validation_reference": 0.7287078532754232,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch8255": {
+      "target": {
+        "frequency_hz": 0.19647669848340915,
+        "period_s": 5.089662070458914,
+        "phase_rad": 0.4136966852393427,
+        "train_target_min": 1.958564444700711,
+        "train_reference_max": 0.4247479317717868,
+        "validation_target": -0.5437980302419585,
+        "validation_reference": 3.2222975724211866,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.02897075524918641,
+        "period_s": 34.51756750553071,
+        "phase_rad": 1.7523277907537902,
+        "train_target_min": 1.7437662439044297,
+        "train_reference_max": 0.2985315723326703,
+        "validation_target": -0.38177878557579453,
+        "validation_reference": 0.7235987201177646,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch12318": {
+      "target": {
+        "frequency_hz": 0.2644597276599568,
+        "period_s": 3.781294070172391,
+        "phase_rad": -0.2144154927010488,
+        "train_target_min": 2.188678938881366,
+        "train_reference_max": 0.5474813322906836,
+        "validation_target": -0.5077247310290138,
+        "validation_reference": 1.521575435582232,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.08025619831219606,
+        "period_s": 12.460096802866326,
+        "phase_rad": 0.27097381891933225,
+        "train_target_min": 2.345823239924526,
+        "train_reference_max": 0.9105887236833148,
+        "validation_target": 0.18064098212160348,
+        "validation_reference": 2.177523377144201,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch12802": {
+      "target": {
+        "frequency_hz": 0.15764818474319772,
+        "period_s": 6.343238278505763,
+        "phase_rad": 2.181636974388,
+        "train_target_min": 2.373082296934277,
+        "train_reference_max": 0.44129800126266067,
+        "validation_target": 0.1359672712090762,
+        "validation_reference": 1.1359067988742118,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.10344729013655443,
+        "period_s": 9.666758778117448,
+        "phase_rad": -1.759344204514373,
+        "train_target_min": 2.569801955212181,
+        "train_reference_max": 0.5785751930656406,
+        "validation_target": 0.40411008658248804,
+        "validation_reference": 1.15161763090552,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch13342": {
+      "target": {
+        "frequency_hz": 0.14267336545089773,
+        "period_s": 7.00901669235635,
+        "phase_rad": 0.6700132837604942,
+        "train_target_min": 1.7586424393950788,
+        "train_reference_max": 0.7187753806570917,
+        "validation_target": 0.8562897427236811,
+        "validation_reference": 1.0155853274260118,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.09854403072226152,
+        "period_s": 10.147748094640255,
+        "phase_rad": -1.059478313633286,
+        "train_target_min": 2.3448678546705697,
+        "train_reference_max": 0.5639034007084104,
+        "validation_target": -1.8798328084017413,
+        "validation_reference": 0.5524715652907347,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch14366": {
+      "target": {
+        "frequency_hz": 0.10994079584737478,
+        "period_s": 9.095804630960187,
+        "phase_rad": -2.059062750484663,
+        "train_target_min": 2.7307263552142707,
+        "train_reference_max": 0.6414482275431147,
+        "validation_target": 0.9953605501849995,
+        "validation_reference": 1.3170234781834733,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.27996462905109926,
+        "period_s": 3.571879788490994,
+        "phase_rad": 0.831596211369891,
+        "train_target_min": 2.1134975517638903,
+        "train_reference_max": 0.6366634302429552,
+        "validation_target": -1.0835888801072537,
+        "validation_reference": 1.112998660227643,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch15423": {
+      "target": {
+        "frequency_hz": 0.13114407980107384,
+        "period_s": 7.625201240626737,
+        "phase_rad": -1.570857687810951,
+        "train_target_min": 1.7626288942745556,
+        "train_reference_max": 0.4410508527147039,
+        "validation_target": -0.5047899914308999,
+        "validation_reference": 0.944483892855173,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.10490501590837124,
+        "period_s": 9.532432661498712,
+        "phase_rad": -2.2046714401068317,
+        "train_target_min": 1.209697655868259,
+        "train_reference_max": 0.26393113491835,
+        "validation_target": -1.2632173459781164,
+        "validation_reference": 0.219731137527785,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch17470": {
+      "target": {
+        "frequency_hz": 0.13617985974007737,
+        "period_s": 7.343229769135257,
+        "phase_rad": 0.5477629990106058,
+        "train_target_min": 2.4601759286395324,
+        "train_reference_max": 1.0699234965028523,
+        "validation_target": -0.6268709985628148,
+        "validation_reference": 0.8661044636063238,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.22125803660429497,
+        "period_s": 4.519609842640122,
+        "phase_rad": 0.2917356904731287,
+        "train_target_min": 2.4879278317719615,
+        "train_reference_max": 0.8269412074970993,
+        "validation_target": 0.3878305758015722,
+        "validation_reference": 0.4340081900378499,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch18462": {
+      "target": {
+        "frequency_hz": 0.09933915387052523,
+        "period_s": 10.066524235784824,
+        "phase_rad": -0.4144791869351924,
+        "train_target_min": 1.4639523664410927,
+        "train_reference_max": 0.5234848461270384,
+        "validation_target": -0.6095187115311875,
+        "validation_reference": 2.667934521300283,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.1699725935412853,
+        "period_s": 5.883301414454832,
+        "phase_rad": -0.945500921606882,
+        "train_target_min": 1.8708922539073223,
+        "train_reference_max": 0.31984918433975007,
+        "validation_target": 0.2766772361482374,
+        "validation_reference": 1.659465035636345,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch19487": {
+      "target": {
+        "frequency_hz": 0.3092516650121461,
+        "period_s": 3.2336123395187673,
+        "phase_rad": -1.1273247697435815,
+        "train_target_min": 2.302862553012346,
+        "train_reference_max": 0.8940689686100384,
+        "validation_target": -0.3453363189277961,
+        "validation_reference": 2.170849490067669,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.09231556606086241,
+        "period_s": 10.832409339728398,
+        "phase_rad": -2.3803490215654133,
+        "train_target_min": 2.018379228569407,
+        "train_reference_max": 0.6344617163923417,
+        "validation_target": -0.9381152613012538,
+        "validation_reference": 1.7631198165884971,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch20511": {
+      "target": {
+        "frequency_hz": 0.027645550002080216,
+        "period_s": 36.17218684109211,
+        "phase_rad": -1.641757869424919,
+        "train_target_min": 1.8710357286962445,
+        "train_reference_max": 0.8817998751783459,
+        "validation_target": -2.9224192795163244,
+        "validation_reference": 1.9505920371972376,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.2209929955548737,
+        "period_s": 4.525030295594572,
+        "phase_rad": 0.8251993069322344,
+        "train_target_min": 2.117886078015355,
+        "train_reference_max": 0.6303373365835638,
+        "validation_target": -0.24454881643549503,
+        "validation_reference": 0.9639476166155452,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch20543": {
+      "target": {
+        "frequency_hz": 0.033211412039926225,
+        "period_s": 30.110131987095762,
+        "phase_rad": -0.3708999698817108,
+        "train_target_min": 1.7200058500335997,
+        "train_reference_max": 0.35495267613944065,
+        "validation_target": 0.4297592952245826,
+        "validation_reference": 1.2008544630580815,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.2114515177757091,
+        "period_s": 4.729216467770736,
+        "phase_rad": 2.0662421553637107,
+        "train_target_min": 2.447759080371556,
+        "train_reference_max": 0.6391792706299549,
+        "validation_target": 1.6741064804411436,
+        "validation_reference": 1.2599128467917353,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch21535": {
+      "target": {
+        "frequency_hz": 0.11802454785472255,
+        "period_s": 8.472813649164822,
+        "phase_rad": -1.6983973262831082,
+        "train_target_min": 1.2652032715666388,
+        "train_reference_max": 0.31375892495926594,
+        "validation_target": -0.9386738015275217,
+        "validation_reference": 0.3653920403869633,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.03215124784224127,
+        "period_s": 31.10299186229936,
+        "phase_rad": -0.4502839179305483,
+        "train_target_min": 2.3526373803759952,
+        "train_reference_max": 1.0585392602293973,
+        "validation_target": -0.557095170934862,
+        "validation_reference": 1.9563638748512613,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch24544": {
+      "target": {
+        "frequency_hz": 0.15592541792195966,
+        "period_s": 6.413322557201661,
+        "phase_rad": 0.15857766729773376,
+        "train_target_min": 2.304289268706602,
+        "train_reference_max": 0.825218821862406,
+        "validation_target": 0.8744690134193247,
+        "validation_reference": 1.2054323171521695,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.17156283983781273,
+        "period_s": 5.828768053416183,
+        "phase_rad": 0.9785995287749887,
+        "train_target_min": 1.598786171031508,
+        "train_reference_max": 0.500012385114064,
+        "validation_target": -2.5459236013006277,
+        "validation_reference": 0.8111192231917854,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch25663": {
+      "target": {
+        "frequency_hz": 0.18998319277258882,
+        "period_s": 5.263623510091268,
+        "phase_rad": 1.2463710119512967,
+        "train_target_min": 2.097054750269591,
+        "train_reference_max": 0.7411261570328544,
+        "validation_target": 1.037395083278043,
+        "validation_reference": 1.5033167930783369,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.05335453179594035,
+        "period_s": 18.74255037650032,
+        "phase_rad": 0.8683502162199804,
+        "train_target_min": 2.394515512428823,
+        "train_reference_max": 0.9490891945324146,
+        "validation_target": -1.4416035314788138,
+        "validation_reference": 0.3960331417201305,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch27679": {
+      "target": {
+        "frequency_hz": 0.15526281529840655,
+        "period_s": 6.440692177827996,
+        "phase_rad": -2.65594695349232,
+        "train_target_min": 1.4436487391677078,
+        "train_reference_max": 0.21250955854493406,
+        "validation_target": 0.2304458744085598,
+        "validation_reference": 0.36381850875841415,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.2111864767262879,
+        "period_s": 4.735151679698072,
+        "phase_rad": 2.2803184353788484,
+        "train_target_min": 2.437232582717206,
+        "train_reference_max": 1.327860236050231,
+        "validation_target": -0.25281829443969567,
+        "validation_reference": 2.0448270292689887,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch28162": {
+      "target": {
+        "frequency_hz": 0.20880110728149673,
+        "period_s": 4.789246632930173,
+        "phase_rad": 3.1404589987657054,
+        "train_target_min": 2.2364402404594435,
+        "train_reference_max": 0.8499955329351837,
+        "validation_target": 0.9441825661143189,
+        "validation_reference": 1.9988769374872724,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.0867497040230164,
+        "period_s": 11.527416851297618,
+        "phase_rad": 1.4992531576279677,
+        "train_target_min": 2.4841204522012683,
+        "train_reference_max": 1.1956985170049463,
+        "validation_target": -0.5258646575860652,
+        "validation_reference": 0.1486613379140127,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch29186": {
+      "target": {
+        "frequency_hz": 0.14187824230263402,
+        "period_s": 7.048297073394422,
+        "phase_rad": 1.7811857544104936,
+        "train_target_min": 2.197898886919301,
+        "train_reference_max": 1.1681765332942864,
+        "validation_target": 0.28438114875096465,
+        "validation_reference": 1.9137375442534634,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.10357981066126505,
+        "period_s": 9.654391078878099,
+        "phase_rad": -2.838482937344417,
+        "train_target_min": 2.061200933892258,
+        "train_reference_max": 0.9966284150949465,
+        "validation_target": 0.2821096955175308,
+        "validation_reference": 1.766059954767883,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch30783": {
+      "target": {
+        "frequency_hz": 0.049511436579332394,
+        "period_s": 20.19735376487603,
+        "phase_rad": -0.857358664978489,
+        "train_target_min": 1.7516654097885085,
+        "train_reference_max": 0.5545311872529749,
+        "validation_target": -0.004388525044774665,
+        "validation_reference": 2.4173173797714442,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.3303224284411346,
+        "period_s": 3.0273451449216564,
+        "phase_rad": 2.4365550605723567,
+        "train_target_min": 2.0183403297082423,
+        "train_reference_max": 1.0836964870880148,
+        "validation_target": -1.5823036573417044,
+        "validation_reference": 2.5696999716664615,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch31234": {
+      "target": {
+        "frequency_hz": 0.07177488473071643,
+        "period_s": 13.932450100780795,
+        "phase_rad": -0.19195498457853352,
+        "train_target_min": 1.6250925402782659,
+        "train_reference_max": 0.8184066918578711,
+        "validation_target": -1.2187258098881182,
+        "validation_reference": 2.296518698390765,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.04447565664032886,
+        "period_s": 22.484209914806236,
+        "phase_rad": -0.3768581290683573,
+        "train_target_min": 2.371394288026126,
+        "train_reference_max": 1.3951637153144565,
+        "validation_target": 0.34568433677322424,
+        "validation_reference": 0.6940574608107779,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch32831": {
+      "target": {
+        "frequency_hz": 0.22417348814792856,
+        "period_s": 4.460830797886839,
+        "phase_rad": 2.7049740080420976,
+        "train_target_min": 2.116408450780711,
+        "train_reference_max": 0.843153823345769,
+        "validation_target": -0.6938641666150027,
+        "validation_reference": 1.1038169369239912,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.14055303705552782,
+        "period_s": 7.114751989349994,
+        "phase_rad": -1.7208522485004012,
+        "train_target_min": 1.874884178472759,
+        "train_reference_max": 0.5079439425009077,
+        "validation_target": 0.9897524710396073,
+        "validation_reference": 1.028207053068566,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch34879": {
+      "target": {
+        "frequency_hz": 0.10265216698829072,
+        "period_s": 9.74163555762118,
+        "phase_rad": -2.755449356789328,
+        "train_target_min": 2.1889911618802285,
+        "train_reference_max": 0.6195201038636855,
+        "validation_target": 1.0181409605019938,
+        "validation_reference": 1.4102465487942273,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.3092516650121461,
+        "period_s": 3.2336123395187673,
+        "phase_rad": -2.076417160954649,
+        "train_target_min": 2.102189745993414,
+        "train_reference_max": 0.46594129746438684,
+        "validation_target": 1.71793441975166,
+        "validation_reference": 0.8642490131241537,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch35870": {
+      "target": {
+        "frequency_hz": 0.04487321821446072,
+        "period_s": 22.285007400644663,
+        "phase_rad": -0.9037052001427478,
+        "train_target_min": 2.475731961165314,
+        "train_reference_max": 0.8135984644385346,
+        "validation_target": -1.5796198964410766,
+        "validation_reference": 0.24254111510660264,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.27718169803217624,
+        "period_s": 3.6077418065456706,
+        "phase_rad": -1.8808039541400323,
+        "train_target_min": 1.8831360369004,
+        "train_reference_max": 0.21227604137367284,
+        "validation_target": 0.576438597441678,
+        "validation_reference": 0.29543333508157904,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch36894": {
+      "target": {
+        "frequency_hz": 0.2679052613024329,
+        "period_s": 3.732662789593818,
+        "phase_rad": 2.3773996128987975,
+        "train_target_min": 2.5593471871335454,
+        "train_reference_max": 0.8571569394698285,
+        "validation_target": -1.024417065365334,
+        "validation_reference": 1.0563391506445008,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.1932962058903543,
+        "period_s": 5.173407286469151,
+        "phase_rad": 1.0968660063313405,
+        "train_target_min": 1.7444961277499293,
+        "train_reference_max": 0.44476341005366543,
+        "validation_target": 0.8365519566260882,
+        "validation_reference": 1.2076699322177142,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch39836": {
+      "target": {
+        "frequency_hz": 0.2732060822908577,
+        "period_s": 3.6602406198826527,
+        "phase_rad": -0.4754956074493032,
+        "train_target_min": 2.5712053198280738,
+        "train_reference_max": 0.9824013414347617,
+        "validation_target": -1.4221856883289292,
+        "validation_reference": 1.4885381611832906,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.03360897361405808,
+        "period_s": 29.753958317302388,
+        "phase_rad": 1.2985652131197762,
+        "train_target_min": 1.9132933719519825,
+        "train_reference_max": 0.48997959177499995,
+        "validation_target": -0.07653081967230539,
+        "validation_reference": 0.610339194156668,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch40991": {
+      "target": {
+        "frequency_hz": 0.31282971917933283,
+        "period_s": 3.1966272342134467,
+        "phase_rad": -1.1781933803254228,
+        "train_target_min": 2.2469480603661967,
+        "train_reference_max": 0.5823605855076731,
+        "validation_target": 1.1157949661295008,
+        "validation_reference": 0.41566220806487936,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.16771974462120479,
+        "period_s": 5.962327227831768,
+        "phase_rad": -2.681607940225113,
+        "train_target_min": 1.5124282944369836,
+        "train_reference_max": 0.4004101510826269,
+        "validation_target": -0.5438570933692969,
+        "validation_reference": 2.158084019621214,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch41023": {
+      "target": {
+        "frequency_hz": 0.20562061468844187,
+        "period_s": 4.863325603394429,
+        "phase_rad": 1.549681880988787,
+        "train_target_min": 2.448986852249776,
+        "train_reference_max": 0.7190683094504049,
+        "validation_target": -0.4358983076802586,
+        "validation_reference": 0.29958850138794757,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.08131636250988102,
+        "period_s": 12.297647965727522,
+        "phase_rad": -2.241362031538652,
+        "train_target_min": 2.7863626159747845,
+        "train_reference_max": 1.0788224306068144,
+        "validation_target": -0.8296115776288929,
+        "validation_reference": 0.9127453492558635,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch42014": {
+      "target": {
+        "frequency_hz": 0.3271419358480797,
+        "period_s": 3.0567771674016946,
+        "phase_rad": 1.565910066087607,
+        "train_target_min": 1.9213883751187386,
+        "train_reference_max": 0.8886837934041792,
+        "validation_target": -1.3289952821741347,
+        "validation_reference": 1.3347258314781627,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.06051064013031379,
+        "period_s": 16.526019190119815,
+        "phase_rad": 2.0644503974388084,
+        "train_target_min": 2.4244920746234944,
+        "train_reference_max": 0.6100692506443484,
+        "validation_target": -0.0016637205220300156,
+        "validation_reference": 1.858489335330548,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch43039": {
+      "target": {
+        "frequency_hz": 0.05322201127122973,
+        "period_s": 18.78921852283645,
+        "phase_rad": 0.4644790304589245,
+        "train_target_min": 2.158097224695007,
+        "train_reference_max": 0.36288068426194847,
+        "validation_target": 0.958856383533213,
+        "validation_reference": 1.143586319674675,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.08913507346780755,
+        "period_s": 11.218928319626782,
+        "phase_rad": -1.4092769821288647,
+        "train_target_min": 2.105755332552777,
+        "train_reference_max": 0.8367465361605558,
+        "validation_target": -0.3368868998841164,
+        "validation_reference": 0.9162876301499072,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch44062": {
+      "target": {
+        "frequency_hz": 0.26472476870937806,
+        "period_s": 3.77750825838978,
+        "phase_rad": -3.10735297901037,
+        "train_target_min": 2.5118681532485057,
+        "train_reference_max": 1.2337079492996668,
+        "validation_target": -0.9512814427472741,
+        "validation_reference": 1.1651535352266502,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.0723049668295589,
+        "period_s": 13.830308536856851,
+        "phase_rad": -0.6620135844028321,
+        "train_target_min": 2.7878028536666366,
+        "train_reference_max": 1.4590363490833516,
+        "validation_target": -2.110571944579522,
+        "validation_reference": 1.7316447029335043,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch47135": {
+      "target": {
+        "frequency_hz": 0.067401707415266,
+        "period_s": 14.836419407581763,
+        "phase_rad": -2.005268185807815,
+        "train_target_min": 1.6139451006149712,
+        "train_reference_max": 0.9107972281725827,
+        "validation_target": 0.8719188163916263,
+        "validation_reference": 1.0661066877027092,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.13326440819644375,
+        "period_s": 7.503879044177421,
+        "phase_rad": -2.2854952485415216,
+        "train_target_min": 2.413293380423278,
+        "train_reference_max": 0.922862646471695,
+        "validation_target": -0.4470989813944818,
+        "validation_reference": 0.3933810463773329,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch49215": {
+      "target": {
+        "frequency_hz": 0.29560205096695236,
+        "period_s": 3.3829264605197134,
+        "phase_rad": 1.543113559352441,
+        "train_target_min": 1.606190976608876,
+        "train_reference_max": 0.39392720026389305,
+        "validation_target": 1.5049725304369475,
+        "validation_reference": 0.46266975699233226,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.2669776176294586,
+        "period_s": 3.745632345060146,
+        "phase_rad": 2.8735609083366493,
+        "train_target_min": 2.253430837830533,
+        "train_reference_max": 0.6148423052321891,
+        "validation_target": 1.1501517022904797,
+        "validation_reference": 1.3152242088494113,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch50207": {
+      "target": {
+        "frequency_hz": 0.07720822624385182,
+        "period_s": 12.951987743399702,
+        "phase_rad": 1.7614400492293356,
+        "train_target_min": 3.0762900497902055,
+        "train_reference_max": 1.1068174226234393,
+        "validation_target": -0.9986365437031932,
+        "validation_reference": 0.4800127459695476,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.14850426853816498,
+        "period_s": 6.7338131748246965,
+        "phase_rad": -1.0286406885277979,
+        "train_target_min": 2.337311020189233,
+        "train_reference_max": 1.173001468472369,
+        "validation_target": 0.4362675649082105,
+        "validation_reference": 1.7237192727521065,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch50239": {
+      "target": {
+        "frequency_hz": 0.2402084716379135,
+        "period_s": 4.163050508507395,
+        "phase_rad": -0.8464848121480428,
+        "train_target_min": 2.0860154685503716,
+        "train_reference_max": 0.9879107323158219,
+        "validation_target": 0.7432305334043642,
+        "validation_reference": 1.766733202656428,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.05759518858668017,
+        "period_s": 17.362561431585736,
+        "phase_rad": 0.6033396635392719,
+        "train_target_min": 1.8524462124850813,
+        "train_reference_max": 0.7585597559002601,
+        "validation_target": 0.5711044886530638,
+        "validation_reference": 0.7594646316870136,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch54335": {
+      "target": {
+        "frequency_hz": 0.18892302857490387,
+        "period_s": 5.293160963717675,
+        "phase_rad": -1.3881349691768974,
+        "train_target_min": 2.223839459349533,
+        "train_reference_max": 1.161647704993568,
+        "validation_target": 2.0208698763050963,
+        "validation_reference": 0.935975336480942,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.01982683904415368,
+        "period_s": 50.436683213750555,
+        "phase_rad": 0.0878325552430851,
+        "train_target_min": 2.4692635345906537,
+        "train_reference_max": 1.3858521930444752,
+        "validation_target": -0.26313000964167343,
+        "validation_reference": 0.756264224589915,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch55326": {
+      "target": {
+        "frequency_hz": 0.21714990033826576,
+        "period_s": 4.605113787490796,
+        "phase_rad": -0.9334220513976181,
+        "train_target_min": 2.27952074300072,
+        "train_reference_max": 1.1756166746733383,
+        "validation_target": -1.495507624486319,
+        "validation_reference": 0.6255670687015333,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.32515412797742044,
+        "period_s": 3.0754645688196294,
+        "phase_rad": -2.2339150189254418,
+        "train_target_min": 2.393511802691959,
+        "train_reference_max": 1.2052939790846418,
+        "validation_target": 1.2449262909217238,
+        "validation_reference": 1.0017831205060737,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch56350": {
+      "target": {
+        "frequency_hz": 0.12160260202190927,
+        "period_s": 8.223508242198871,
+        "phase_rad": 1.3354891980537535,
+        "train_target_min": 2.043948035767743,
+        "train_reference_max": 0.4900828646812165,
+        "validation_target": -0.48077606568440673,
+        "validation_reference": 0.8207264052831049,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.02181464691481297,
+        "period_s": 45.84076028849049,
+        "phase_rad": 1.5417068599366281,
+        "train_target_min": 1.524894370545042,
+        "train_reference_max": 0.37554365382665966,
+        "validation_target": -0.2557689519802841,
+        "validation_reference": 0.7050558496896424,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch56383": {
+      "target": {
+        "frequency_hz": 0.1644067315034393,
+        "period_s": 6.0824760084661165,
+        "phase_rad": 2.292511419277407,
+        "train_target_min": 1.8837657410634314,
+        "train_reference_max": 1.1852805162661686,
+        "validation_target": -0.056694197655877666,
+        "validation_reference": 1.236377493646764,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.23981091006378166,
+        "period_s": 4.1699520665429,
+        "phase_rad": 0.5505084583207499,
+        "train_target_min": 1.9371487936959773,
+        "train_reference_max": 0.7071818323762056,
+        "validation_target": -0.05754740987096325,
+        "validation_reference": 2.301268461804754,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch57407": {
+      "target": {
+        "frequency_hz": 0.3312500721141089,
+        "period_s": 3.018867267311931,
+        "phase_rad": -2.310170822762996,
+        "train_target_min": 2.0738283333865133,
+        "train_reference_max": 1.08247557233313,
+        "validation_target": -0.5229852929467976,
+        "validation_reference": 1.1766529742295515,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.07058220000832086,
+        "period_s": 14.167878018567162,
+        "phase_rad": 2.6417780202085543,
+        "train_target_min": 2.364664589942848,
+        "train_reference_max": 0.7124582454651827,
+        "validation_target": -2.1484566601271373,
+        "validation_reference": 2.743736517132975,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch58398": {
+      "target": {
+        "frequency_hz": 0.1471790632910588,
+        "period_s": 6.794444655639758,
+        "phase_rad": 2.95550123640501,
+        "train_target_min": 1.6862716676282967,
+        "train_reference_max": 0.5256562390225886,
+        "validation_target": 1.0095532255534605,
+        "validation_reference": 1.9063246045576905,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.0695220358106359,
+        "period_s": 14.383928611121224,
+        "phase_rad": 1.5305464706483534,
+        "train_target_min": 3.2882361677507337,
+        "train_reference_max": 1.0000675792780442,
+        "validation_target": 0.643122528213859,
+        "validation_reference": 1.1971466760701974,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch58430": {
+      "target": {
+        "frequency_hz": 0.13193920294933756,
+        "period_s": 7.5792484541837295,
+        "phase_rad": 0.889874388275888,
+        "train_target_min": 2.0241628251102903,
+        "train_reference_max": 1.1929620305210815,
+        "validation_target": 0.5634834695911299,
+        "validation_reference": 1.3856141656356782,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.0867497040230164,
+        "period_s": 11.527416851297618,
+        "phase_rad": 2.4127339619073043,
+        "train_target_min": 2.3183028123028584,
+        "train_reference_max": 0.7849773608442673,
+        "validation_target": -1.5904208716808321,
+        "validation_reference": 1.5220609429725138,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch58431": {
+      "target": {
+        "frequency_hz": 0.20350028629307196,
+        "period_s": 4.913998000768633,
+        "phase_rad": 2.709749554417523,
+        "train_target_min": 1.8220808995125104,
+        "train_reference_max": 0.379339713911208,
+        "validation_target": 0.3209560996787358,
+        "validation_reference": 0.9160590297664226,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.27453128753796385,
+        "period_s": 3.6425720688091476,
+        "phase_rad": -2.540418140850844,
+        "train_target_min": 2.5752125234226635,
+        "train_reference_max": 0.6704130853987195,
+        "validation_target": -1.862789510863956,
+        "validation_reference": 0.6848114566805812,
+        "passed": false
+      }
+    },
+    "GBT-61027-blc21-0013-0002-ch59423": {
+      "target": {
+        "frequency_hz": 0.13949287285784287,
+        "period_s": 7.168825041112313,
+        "phase_rad": 2.9174644730377337,
+        "train_target_min": 1.8608418686050017,
+        "train_reference_max": 0.9147940795778084,
+        "validation_target": -1.316011922970229,
+        "validation_reference": 0.7799830297075457,
+        "passed": false
+      },
+      "swapped": {
+        "frequency_hz": 0.031488645218688174,
+        "period_s": 31.757479340727897,
+        "phase_rad": -1.0548656820878768,
+        "train_target_min": 1.7116374909131133,
+        "train_reference_max": 0.45023731939731915,
+        "validation_target": -0.7632243447796557,
+        "validation_reference": 1.4773915740872627,
+        "passed": false
+      }
+    }
+  },
+  "simulation": {
+    "ids": [
+      "GBT-61027-blc21-0013-0002-ch514",
+      "GBT-61027-blc21-0013-0002-ch3586",
+      "GBT-61027-blc21-0013-0002-ch6207",
+      "GBT-61027-blc21-0013-0002-ch8255",
+      "GBT-61027-blc21-0013-0002-ch12318",
+      "GBT-61027-blc21-0013-0002-ch12802",
+      "GBT-61027-blc21-0013-0002-ch13342",
+      "GBT-61027-blc21-0013-0002-ch14366",
+      "GBT-61027-blc21-0013-0002-ch15423",
+      "GBT-61027-blc21-0013-0002-ch17470",
+      "GBT-61027-blc21-0013-0002-ch18462",
+      "GBT-61027-blc21-0013-0002-ch19487",
+      "GBT-61027-blc21-0013-0002-ch20511",
+      "GBT-61027-blc21-0013-0002-ch20543",
+      "GBT-61027-blc21-0013-0002-ch21535",
+      "GBT-61027-blc21-0013-0002-ch24544",
+      "GBT-61027-blc21-0013-0002-ch25663",
+      "GBT-61027-blc21-0013-0002-ch27679",
+      "GBT-61027-blc21-0013-0002-ch28162",
+      "GBT-61027-blc21-0013-0002-ch29186",
+      "GBT-61027-blc21-0013-0002-ch30783",
+      "GBT-61027-blc21-0013-0002-ch31234",
+      "GBT-61027-blc21-0013-0002-ch32831",
+      "GBT-61027-blc21-0013-0002-ch34879",
+      "GBT-61027-blc21-0013-0002-ch35870",
+      "GBT-61027-blc21-0013-0002-ch36894",
+      "GBT-61027-blc21-0013-0002-ch39836",
+      "GBT-61027-blc21-0013-0002-ch40991",
+      "GBT-61027-blc21-0013-0002-ch41023",
+      "GBT-61027-blc21-0013-0002-ch42014",
+      "GBT-61027-blc21-0013-0002-ch43039",
+      "GBT-61027-blc21-0013-0002-ch44062",
+      "GBT-61027-blc21-0013-0002-ch47135",
+      "GBT-61027-blc21-0013-0002-ch49215",
+      "GBT-61027-blc21-0013-0002-ch50207",
+      "GBT-61027-blc21-0013-0002-ch50239",
+      "GBT-61027-blc21-0013-0002-ch54335",
+      "GBT-61027-blc21-0013-0002-ch55326",
+      "GBT-61027-blc21-0013-0002-ch56350",
+      "GBT-61027-blc21-0013-0002-ch56383",
+      "GBT-61027-blc21-0013-0002-ch57407",
+      "GBT-61027-blc21-0013-0002-ch58398",
+      "GBT-61027-blc21-0013-0002-ch58430",
+      "GBT-61027-blc21-0013-0002-ch58431",
+      "GBT-61027-blc21-0013-0002-ch59423"
+    ],
+    "frequencies_hz": [
+      0.08662232919785814,
+      0.03897091749243043,
+      0.06476759026007686,
+      0.027273723964610995,
+      0.028311991421047376,
+      0.016945512122993885,
+      0.19574010983309834,
+      0.06363971532645295,
+      0.025067343921772293,
+      0.04027839659699188,
+      0.02654257837675134,
+      0.18322724499131948,
+      0.0874740232493107,
+      0.07081171306996847,
+      0.02767570620649255,
+      0.11574035781112609,
+      0.15689090667008898,
+      0.05588667513394544,
+      0.01805683647332614,
+      0.04256195560341402,
+      0.022994626775243807,
+      0.07197891748455615,
+      0.03997090431740915,
+      0.09692332996293053,
+      0.1745395495672603,
+      0.0309590323002456,
+      0.1778795577329933,
+      0.09816804708607077,
+      0.037600255755417464,
+      0.09636701680858832,
+      0.049500022316114695,
+      0.015784301604888522,
+      0.02881261734186651,
+      0.07226790627423721,
+      0.0653994704224981,
+      0.12351904768153478,
+      0.13039520051237646,
+      0.08552427420679613,
+      0.17892077013229782,
+      0.16019096798308163,
+      0.08631794581397166,
+      0.04903147768183419,
+      0.019900909043019614,
+      0.03193954552605375,
+      0.053151013430579076
+    ],
+    "phases_rad": [
+      -0.7367327513441975,
+      2.943219892613752,
+      2.5083008023981384,
+      0.6704525490098234,
+      0.07724802019797661,
+      1.318590894602087,
+      -2.598742269246544,
+      1.5034364686221702,
+      0.4339604455693875,
+      0.2897068772117293,
+      -2.7744517789913137,
+      1.9176617136299408,
+      -2.93252604349779,
+      -2.365591754961564,
+      0.9799876104967407,
+      -0.9670234501318964,
+      0.6207342671632987,
+      -0.43552617868523935,
+      -0.46267168648790413,
+      -2.5790370741009934,
+      -2.1108909904451765,
+      1.490542403944148,
+      -1.0796106415984728,
+      0.6627156346336007,
+      -0.04753725135614584,
+      -1.8751697418947488,
+      -0.3738479776246657,
+      1.6669895537563564,
+      -0.006113163217384088,
+      -0.31937908287175887,
+      -2.4559042146463654,
+      1.065225010082794,
+      0.9681815276950472,
+      -3.0716847988947653,
+      0.4899925477329621,
+      2.011600646179332,
+      -0.8663915746150388,
+      0.8885786223677705,
+      2.496491390734967,
+      -1.368768746782812,
+      -2.49889180841273,
+      -0.20572072527960872,
+      -1.9198495667237008,
+      -0.5838996465421316,
+      -2.065986982256838
+    ],
+    "recovered_by_amplitude": {
+      "0.005": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "0.01": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "0.02": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "0.04": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "0.08": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "all_pointings_recovered": 0
+  }
+}

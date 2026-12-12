@@ -12,6 +12,8 @@ The test compares each channel's log power to neighboring channels 3–16 bins a
 
 Breakthrough Listen reports no artificial emission localized to 3I/ATLAS. That published result provides the observing context. The 45 channel labels and the follow-up measurements are Open SETI Atlas results. [Observatory release and Green Bank study](https://seti.berkeley.edu/atlas/)
 
+**One-hour discovery run, 2026-12-12.** Fine-resolution drift searches and a second receiver covered all 45 channels. The strongest original classifier response depends on a nearby receiver subband center. The report includes measured spectra, a visual guide to drift alignment, injection tests and a table with all 45 IDs. [Results and figures](followups/2026-12-12/README.md) · [Candidate table](followups/2026-12-12/candidate-summary.csv)
+
 ### Reproduce the check
 
 From the repository root, install the base requirements and download the six original HDF5 files listed under `scans` in the register into one directory. The command checks each file digest and verifies every stored measurement.

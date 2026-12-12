@@ -1,0 +1,5534 @@
+{
+  "GBT-61027-blc21-0013-0002-ch514": {
+    "L_receiver_at_L_center": {
+      "0013": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 512,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 443.3267,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1113,
+          -0.2347,
+          -0.0777,
+          0.3075,
+          2.4776,
+          443.3267,
+          2.4015,
+          0.4704,
+          0.084,
+          -0.1489,
+          -0.2765
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0014": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 512,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 450.728,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1749,
+          -0.1654,
+          -0.0574,
+          0.4204,
+          2.517,
+          450.728,
+          2.5648,
+          0.4298,
+          -0.0084,
+          -0.0584,
+          -0.3043
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0015": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 512,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 444.6121,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1728,
+          -0.3256,
+          -0.0405,
+          0.28,
+          2.6261,
+          444.6121,
+          2.6826,
+          0.5615,
+          -0.0101,
+          -0.2962,
+          -0.2481
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0016": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 512,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 460.4596,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1812,
+          -0.3029,
+          -0.0746,
+          0.3883,
+          2.6154,
+          460.4596,
+          2.5414,
+          0.6308,
+          0.0636,
+          -0.2306,
+          -0.1113
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0017": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 512,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 443.8122,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1419,
+          -0.217,
+          -0.0543,
+          0.3492,
+          2.6985,
+          443.8122,
+          2.6837,
+          0.6034,
+          -0.1575,
+          -0.1731,
+          -0.1861
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0018": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 512,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 445.5543,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.2453,
+          -0.3152,
+          -0.047,
+          0.434,
+          2.4553,
+          445.5543,
+          2.5768,
+          0.4363,
+          -0.08,
+          -0.221,
+          -0.1693
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    },
+    "L_receiver_at_S_center": {
+      "0013": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 307,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0554,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.1361,
+          0.0219,
+          -0.0165,
+          -0.0615,
+          0.04,
+          0.0554,
+          -0.0334,
+          -0.0678,
+          -0.1677,
+          -0.114,
+          -0.1725
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0014": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 307,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0753,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0233,
+          0.0777,
+          0.0602,
+          -0.0652,
+          -0.0535,
+          -0.0753,
+          -0.0481,
+          -0.0213,
+          0.1226,
+          0.0079,
+          0.0239
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0015": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 307,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0295,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.1462,
+          0.1414,
+          -0.1083,
+          0.0435,
+          -0.0609,
+          0.0295,
+          0.0029,
+          -0.0285,
+          0.012,
+          -0.0137,
+          -0.1503
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0016": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 307,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0049,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0344,
+          0.0078,
+          0.1287,
+          0.0042,
+          0.0747,
+          0.0049,
+          0.0136,
+          0.0417,
+          0.0143,
+          0.0297,
+          0.0932
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0017": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 307,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0126,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0234,
+          0.0346,
+          -0.046,
+          0.0732,
+          -0.0734,
+          -0.0126,
+          0.0228,
+          -0.0344,
+          -0.0201,
+          0.0369,
+          -0.0191
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0018": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 307,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0077,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.1213,
+          0.1144,
+          -0.1071,
+          0.0018,
+          0.0476,
+          0.0077,
+          -0.1514,
+          -0.0091,
+          0.0405,
+          0.1338,
+          -0.051
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_L_center": {
+      "blc25-0029": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 52941,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0546,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0603,
+          -0.0261,
+          0.0255,
+          -0.0141,
+          0.0324,
+          0.0546,
+          -0.0461,
+          0.07,
+          -0.1213,
+          -0.0648,
+          -0.1577
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0030": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 52941,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0125,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0205,
+          -0.0179,
+          0.1256,
+          -0.1407,
+          -0.0577,
+          0.0125,
+          -0.1676,
+          0.0118,
+          0.0191,
+          0.0616,
+          0.0887
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0031": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 52941,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0307,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          0.0185,
+          0.1654,
+          0.073,
+          0.0177,
+          -0.1494,
+          0.0307,
+          0.018,
+          0.0494,
+          -0.0595,
+          -0.0708,
+          0.0681
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0032": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 52941,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0353,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.1104,
+          -0.0132,
+          0.1924,
+          0.1067,
+          -0.0393,
+          0.0353,
+          -0.0053,
+          -0.1674,
+          0.1212,
+          -0.0601,
+          0.0151
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0033": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 52941,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0378,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          0.0211,
+          0.023,
+          0.2282,
+          -0.0679,
+          -0.0506,
+          -0.0378,
+          -0.1176,
+          -0.0618,
+          0.006,
+          -0.1155,
+          -0.0525
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0034": {
+        "frequency_mhz": 2062.5,
+        "measured_bin": 52941,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0009,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          0.058,
+          0.0568,
+          0.2879,
+          -0.0328,
+          -0.0753,
+          0.0009,
+          0.0645,
+          -0.03,
+          -0.0841,
+          0.0759,
+          -0.086
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_S_center": {
+      "blc25-0029": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 52736,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 71.4332,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0687,
+          -0.0436,
+          0.0059,
+          -0.001,
+          -0.0139,
+          71.4332,
+          -0.0149,
+          -0.0358,
+          -0.061,
+          -0.0161,
+          -0.0328
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0030": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 52736,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 72.1133,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0195,
+          -0.0852,
+          -0.1461,
+          -0.1233,
+          0.0536,
+          72.1133,
+          0.0134,
+          -0.0417,
+          -0.0008,
+          -0.0628,
+          -0.0304
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0031": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 52736,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 72.9024,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0327,
+          -0.0627,
+          -0.0396,
+          -0.1582,
+          -0.1152,
+          72.9024,
+          -0.0738,
+          0.0032,
+          -0.1362,
+          -0.1487,
+          -0.0585
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0032": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 52736,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 72.8098,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1256,
+          -0.0496,
+          -0.15,
+          0.0126,
+          -0.0688,
+          72.8098,
+          0.0002,
+          -0.0452,
+          -0.0182,
+          -0.0461,
+          -0.0409
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0033": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 52736,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 72.0438,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0065,
+          -0.0282,
+          -0.1544,
+          0.0028,
+          0.1088,
+          72.0438,
+          -0.0406,
+          -0.0611,
+          -0.1805,
+          -0.1987,
+          -0.1187
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0034": {
+        "frequency_mhz": 2063.0859375,
+        "measured_bin": 52736,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 75.1378,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0778,
+          -0.0628,
+          -0.1208,
+          0.0662,
+          0.0015,
+          75.1378,
+          0.1045,
+          -0.013,
+          -0.0213,
+          -0.0829,
+          -0.011
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch3586": {
+    "L_receiver_at_L_center": {
+      "0013": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 3584,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 435.246,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0002,
+          -0.1025,
+          -0.0384,
+          -0.0581,
+          0.0102,
+          435.246,
+          0.052,
+          0.078,
+          -0.1682,
+          -0.1999,
+          -0.0511
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0014": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 3584,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 448.1932,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0934,
+          -0.1113,
+          -0.1097,
+          0.1031,
+          0.0029,
+          448.1932,
+          -0.0903,
+          -0.0324,
+          -0.0806,
+          -0.059,
+          -0.0185
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0015": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 3584,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 439.4003,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0853,
+          -0.0752,
+          -0.1493,
+          0.133,
+          -0.0364,
+          439.4003,
+          -0.0566,
+          -0.1296,
+          -0.171,
+          -0.0916,
+          -0.2061
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0016": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 3584,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 442.6312,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0927,
+          -0.1392,
+          -0.0936,
+          -0.0226,
+          0.0852,
+          442.6312,
+          -0.0508,
+          -0.0872,
+          0.0553,
+          0.0348,
+          0.0182
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0017": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 3584,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 438.6956,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0938,
+          0.0811,
+          -0.088,
+          0.054,
+          -0.0773,
+          438.6956,
+          -0.0451,
+          -0.058,
+          0.0125,
+          -0.0206,
+          -0.1995
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0018": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 3584,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 436.7955,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0675,
+          -0.1512,
+          0.0304,
+          0.0661,
+          -0.1003,
+          436.7955,
+          -0.0949,
+          0.032,
+          -0.1284,
+          0.0277,
+          -0.1085
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    },
+    "L_receiver_at_S_center": {
+      "0013": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 3379,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0881,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0326,
+          -0.0645,
+          -0.1119,
+          -0.0105,
+          -0.1397,
+          0.0881,
+          0.0297,
+          -0.1199,
+          -0.2998,
+          -0.1247,
+          -0.1265
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0014": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 3379,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.074,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0725,
+          -0.0829,
+          -0.0943,
+          0.0328,
+          0.0012,
+          0.074,
+          0.0485,
+          -0.0166,
+          -0.0916,
+          0.046,
+          -0.1298
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0015": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 3379,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0668,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0007,
+          0.0569,
+          0.0448,
+          -0.1171,
+          0.0118,
+          0.0668,
+          0.0245,
+          0.0501,
+          0.0459,
+          0.0153,
+          -0.1613
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0016": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 3379,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0068,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0011,
+          -0.0628,
+          0.0859,
+          -0.0405,
+          0.0181,
+          -0.0068,
+          -0.0433,
+          -0.0148,
+          0.0632,
+          -0.003,
+          0.0689
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0017": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 3379,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0387,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0395,
+          -0.0064,
+          -0.0046,
+          -0.0852,
+          0.2622,
+          -0.0387,
+          0.0159,
+          0.1031,
+          -0.0143,
+          0.0595,
+          -0.0448
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0018": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 3379,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0521,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0653,
+          0.0055,
+          -0.016,
+          -0.0371,
+          0.0235,
+          -0.0521,
+          0.0339,
+          -0.0768,
+          0.1159,
+          -0.0945,
+          0.0604
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_L_center": {
+      "blc25-0029": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 56013,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0555,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0977,
+          0.0167,
+          0.0457,
+          0.0429,
+          0.0693,
+          0.0555,
+          0.0287,
+          -0.2322,
+          -0.0253,
+          -0.1206,
+          -0.0054
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0030": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 56013,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.1595,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0008,
+          -0.0524,
+          -0.0403,
+          -0.0711,
+          -0.0539,
+          0.1595,
+          0.0689,
+          -0.1342,
+          -0.1271,
+          -0.1075,
+          -0.0037
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0031": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 56013,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0505,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          0.036,
+          0.0889,
+          0.1072,
+          0.0584,
+          0.0118,
+          0.0505,
+          -0.1952,
+          0.0117,
+          -0.0921,
+          -0.1072,
+          -0.01
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0032": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 56013,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0622,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          0.0168,
+          -0.0713,
+          0.0079,
+          -0.1714,
+          0.0038,
+          -0.0622,
+          0.0039,
+          -0.0489,
+          -0.0096,
+          -0.0757,
+          0.0663
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0033": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 56013,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0194,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0011,
+          -0.0063,
+          0.1462,
+          0.0567,
+          0.1003,
+          0.0194,
+          0.0917,
+          -0.0985,
+          0.0518,
+          0.1293,
+          -0.1046
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0034": {
+        "frequency_mhz": 2053.7109375,
+        "measured_bin": 56013,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0228,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0198,
+          -0.0214,
+          -0.0168,
+          0.1052,
+          -0.1147,
+          0.0228,
+          0.1143,
+          -0.0083,
+          0.0723,
+          0.0763,
+          -0.1545
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_S_center": {
+      "blc25-0029": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 55808,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 71.0593,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1992,
+          -0.0153,
+          -0.0062,
+          0.1347,
+          -0.0263,
+          71.0593,
+          -0.0786,
+          -0.0867,
+          0.1403,
+          -0.0344,
+          -0.1143
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0030": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 55808,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 70.8942,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0672,
+          0.0039,
+          -0.1381,
+          -0.0606,
+          -0.1393,
+          70.8942,
+          0.0311,
+          -0.0075,
+          -0.0882,
+          -0.0092,
+          -0.0792
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0031": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 55808,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 72.412,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0763,
+          -0.0519,
+          -0.0705,
+          0.0015,
+          0.0433,
+          72.412,
+          -0.107,
+          0.0105,
+          -0.0118,
+          -0.1059,
+          -0.0315
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0032": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 55808,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 70.4727,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.137,
+          -0.1194,
+          -0.0345,
+          -0.1188,
+          -0.0281,
+          70.4727,
+          -0.0354,
+          -0.0232,
+          0.0013,
+          -0.1117,
+          -0.041
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0033": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 55808,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 74.7828,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1114,
+          -0.0381,
+          -0.2035,
+          -0.0219,
+          -0.0921,
+          74.7828,
+          -0.1636,
+          0.0538,
+          0.0615,
+          -0.0447,
+          -0.0332
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0034": {
+        "frequency_mhz": 2054.296875,
+        "measured_bin": 55808,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 71.1293,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0484,
+          0.0963,
+          -0.0125,
+          -0.018,
+          0.0809,
+          71.1293,
+          0.105,
+          0.0206,
+          -0.1783,
+          -0.1556,
+          -0.1066
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch12802": {
+    "L_receiver_at_L_center": {
+      "0013": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 12800,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 433.6665,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0678,
+          -0.1266,
+          -0.1288,
+          -0.1334,
+          0.0091,
+          433.6665,
+          0.0145,
+          -0.0189,
+          -0.1647,
+          0.0362,
+          -0.0826
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0014": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 12800,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 439.6143,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1108,
+          0.013,
+          0.0525,
+          0.0216,
+          -0.0778,
+          439.6143,
+          0.0405,
+          0.0257,
+          -0.2873,
+          -0.1798,
+          -0.1378
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0015": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 12800,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 445.0531,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1009,
+          -0.0279,
+          -0.0531,
+          -0.0398,
+          0.0258,
+          445.0531,
+          -0.0968,
+          -0.1381,
+          0.0176,
+          -0.2223,
+          -0.0138
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0016": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 12800,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 445.7436,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0044,
+          -0.2446,
+          -0.2009,
+          -0.0954,
+          -0.0681,
+          445.7436,
+          -0.0334,
+          -0.0347,
+          -0.0428,
+          0.0302,
+          -0.0737
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0017": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 12800,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 429.2982,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0362,
+          -0.1402,
+          -0.1128,
+          0.0513,
+          0.0045,
+          429.2982,
+          0.022,
+          -0.1077,
+          -0.1469,
+          -0.0522,
+          -0.0029
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0018": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 12800,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 442.7439,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0278,
+          0.0705,
+          0.0204,
+          -0.0994,
+          -0.0417,
+          442.7439,
+          -0.0704,
+          -0.0186,
+          0.0184,
+          0.0113,
+          -0.025
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    },
+    "L_receiver_at_S_center": {
+      "0013": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 12595,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.1061,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.1454,
+          -0.0173,
+          -0.0091,
+          -0.0083,
+          -0.0087,
+          0.1061,
+          -0.0767,
+          0.1323,
+          0.0948,
+          -0.131,
+          -0.1026
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0014": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 12595,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0552,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0477,
+          0.0332,
+          -0.101,
+          0.056,
+          -0.0342,
+          0.0552,
+          0.0618,
+          -0.0083,
+          -0.0554,
+          0.0061,
+          -0.0316
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0015": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 12595,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0622,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0115,
+          -0.0716,
+          -0.046,
+          -0.0822,
+          0.1624,
+          0.0622,
+          -0.0166,
+          -0.1052,
+          0.1059,
+          -0.006,
+          -0.1364
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0016": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 12595,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.1145,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0084,
+          -0.0121,
+          -0.0267,
+          -0.123,
+          -0.0776,
+          -0.1145,
+          -0.0187,
+          0.0244,
+          0.0651,
+          -0.0083,
+          -0.0201
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0017": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 12595,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.052,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0812,
+          0.0614,
+          -0.0464,
+          -0.0768,
+          -0.0456,
+          0.052,
+          0.0064,
+          0.0608,
+          -0.0492,
+          -0.0441,
+          0.0409
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0018": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 12595,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0695,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.1265,
+          -0.0106,
+          0.0281,
+          0.031,
+          0.0616,
+          -0.0695,
+          -0.0189,
+          -0.0504,
+          0.01,
+          0.0171,
+          0.0022
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_L_center": {
+      "blc25-0029": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 65229,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0846,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0356,
+          0.0684,
+          -0.0445,
+          0.0089,
+          0.0512,
+          -0.0846,
+          0.0908,
+          0.0214,
+          0.0105,
+          0.0219,
+          0.0207
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0030": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 65229,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0929,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0687,
+          -0.0276,
+          0.0106,
+          -0.0044,
+          -0.1635,
+          0.0929,
+          -0.1141,
+          -0.0634,
+          0.0912,
+          0.0454,
+          0.0533
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0031": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 65229,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.1072,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          0.2216,
+          -0.0554,
+          0.0068,
+          -0.0065,
+          0.0668,
+          0.1072,
+          -0.0024,
+          0.0202,
+          0.0576,
+          -0.0953,
+          0.0097
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0032": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 65229,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0191,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0113,
+          -0.1239,
+          -0.0715,
+          0.0246,
+          0.029,
+          -0.0191,
+          -0.1189,
+          -0.0203,
+          -0.1227,
+          0.035,
+          0.0507
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0033": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 65229,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.2354,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0848,
+          0.0569,
+          0.0022,
+          -0.1477,
+          -0.0133,
+          -0.2354,
+          -0.008,
+          0.016,
+          0.0345,
+          -0.1408,
+          -0.0095
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc25-0034": {
+        "frequency_mhz": 2027.34375,
+        "measured_bin": 65229,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0287,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          0.0783,
+          0.0273,
+          -0.0842,
+          -0.0858,
+          0.0195,
+          -0.0287,
+          0.1562,
+          -0.035,
+          -0.0756,
+          -0.1728,
+          -0.0614
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_S_center": {
+      "blc25-0029": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 65024,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 75.7437,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0711,
+          -0.0316,
+          -0.1434,
+          -0.0297,
+          0.0087,
+          75.7437,
+          -0.0981,
+          -0.0349,
+          0.0182,
+          -0.1433,
+          -0.0969
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0030": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 65024,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 77.4116,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.072,
+          0.0425,
+          -0.0233,
+          -0.0305,
+          -0.0879,
+          77.4116,
+          -0.1728,
+          -0.0311,
+          -0.1475,
+          -0.1109,
+          -0.0432
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0031": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 65024,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 77.3263,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.1431,
+          -0.1293,
+          0.1126,
+          -0.0762,
+          0.0253,
+          77.3263,
+          0.0397,
+          0.032,
+          -0.0698,
+          -0.1009,
+          -0.1744
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0032": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 65024,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 78.3712,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1991,
+          -0.0561,
+          -0.064,
+          -0.0753,
+          -0.0087,
+          78.3712,
+          0.0249,
+          -0.0388,
+          -0.1501,
+          -0.0917,
+          0.0603
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0033": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 65024,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 79.5068,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0759,
+          -0.1605,
+          -0.0779,
+          0.0562,
+          0.0299,
+          79.5068,
+          0.0579,
+          0.0363,
+          0.0487,
+          -0.1722,
+          -0.0148
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc25-0034": {
+        "frequency_mhz": 2027.9296875,
+        "measured_bin": 65024,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 76.7461,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0167,
+          -0.0986,
+          -0.1058,
+          -0.0584,
+          0.0147,
+          76.7461,
+          -0.0141,
+          0.0276,
+          -0.175,
+          0.1042,
+          -0.1454
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch28162": {
+    "L_receiver_at_L_center": {
+      "0013": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 28160,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 430.49,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0945,
+          -0.0517,
+          0.0149,
+          -0.0178,
+          -0.0354,
+          430.49,
+          -0.0142,
+          0.0578,
+          0.0143,
+          -0.1824,
+          -0.2695
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0014": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 28160,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 434.074,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1159,
+          -0.0681,
+          -0.1339,
+          -0.0181,
+          -0.0843,
+          434.074,
+          -0.0262,
+          -0.1138,
+          0.0656,
+          -0.1236,
+          0.0151
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0015": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 28160,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 442.8458,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0445,
+          -0.186,
+          -0.1756,
+          0.039,
+          -0.0572,
+          442.8458,
+          -0.0037,
+          -0.1109,
+          -0.1129,
+          -0.0306,
+          0.0438
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0016": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 28160,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 441.3863,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1295,
+          0.0003,
+          -0.086,
+          -0.181,
+          -0.0541,
+          441.3863,
+          0.0103,
+          -0.1087,
+          -0.0639,
+          0.0016,
+          0.0111
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0017": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 28160,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 439.1796,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0445,
+          -0.0413,
+          0.0345,
+          0.0907,
+          -0.0804,
+          439.1796,
+          0.0146,
+          -0.1335,
+          -0.0592,
+          -0.0797,
+          -0.1174
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0018": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 28160,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 446.7682,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0018,
+          -0.0308,
+          0.0883,
+          -0.089,
+          0.0189,
+          446.7682,
+          0.023,
+          -0.0042,
+          -0.1293,
+          -0.0526,
+          -0.104
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    },
+    "L_receiver_at_S_center": {
+      "0013": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 27955,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.122,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0169,
+          -0.0344,
+          0.0658,
+          0.0739,
+          0.0699,
+          0.122,
+          -0.0161,
+          0.1501,
+          -0.0235,
+          0.0433,
+          0.0555
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0014": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 27955,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0764,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0281,
+          0.0295,
+          0.1505,
+          0.0226,
+          0.0033,
+          0.0764,
+          -0.0494,
+          -0.0069,
+          0.05,
+          0.07,
+          -0.093
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0015": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 27955,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.042,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0864,
+          0.0198,
+          -0.063,
+          -0.0816,
+          0.0184,
+          0.042,
+          0.1422,
+          0.016,
+          -0.0133,
+          0.0834,
+          0.0121
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0016": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 27955,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0607,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0195,
+          0.09,
+          -0.1113,
+          -0.0595,
+          -0.0655,
+          -0.0607,
+          0.0764,
+          -0.113,
+          0.0553,
+          -0.0274,
+          0.0439
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0017": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 27955,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.1107,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0851,
+          0.0905,
+          0.145,
+          -0.0854,
+          -0.1451,
+          -0.1107,
+          0.1364,
+          -0.008,
+          -0.1389,
+          -0.1686,
+          0.043
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0018": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 27955,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0333,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.1456,
+          -0.012,
+          -0.0433,
+          0.0597,
+          0.1028,
+          -0.0333,
+          -0.1196,
+          0.0095,
+          -0.0938,
+          -0.0112,
+          0.0217
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_L_center": {
+      "blc26-0029": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 15053,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.4184,
+          "fraction_above_6": 0.0036,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.3936,
+          -0.4554,
+          -0.4548,
+          -0.4478,
+          -0.4362,
+          -0.4184,
+          -0.3047,
+          -0.1836,
+          -0.189,
+          0.257,
+          0.7544
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0030": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 15053,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0863,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0544,
+          -0.0344,
+          -0.2006,
+          -0.1888,
+          -0.0937,
+          0.0863,
+          0.2486,
+          0.1445,
+          0.093,
+          0.5477,
+          1.042
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0031": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 15053,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.15,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.3294,
+          -0.1535,
+          -0.2818,
+          -0.2863,
+          -0.2534,
+          -0.15,
+          -0.1873,
+          -0.3216,
+          -0.0611,
+          0.2552,
+          0.4926
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0032": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 15053,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0093,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.1663,
+          -0.066,
+          -0.0834,
+          -0.1925,
+          -0.199,
+          -0.0093,
+          -0.0164,
+          -0.1173,
+          -0.0302,
+          0.203,
+          0.5369
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0033": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 15053,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0579,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0921,
+          -0.2426,
+          -0.2071,
+          -0.2001,
+          -0.0744,
+          0.0579,
+          0.019,
+          0.0366,
+          0.0218,
+          0.3113,
+          0.7672
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0034": {
+        "frequency_mhz": 1983.3984375,
+        "measured_bin": 15053,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0263,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.202,
+          -0.1903,
+          -0.1699,
+          -0.2105,
+          -0.274,
+          -0.0263,
+          -0.2052,
+          -0.116,
+          -0.1495,
+          0.2153,
+          0.476
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_S_center": {
+      "blc26-0029": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 14848,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 52.6658,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.3975,
+          -0.2437,
+          -0.3287,
+          -0.269,
+          -0.435,
+          52.6658,
+          -0.361,
+          -0.2814,
+          -0.3619,
+          -0.1448,
+          0.2386
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0030": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 14848,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 46.9341,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1029,
+          -0.1624,
+          -0.1426,
+          -0.3168,
+          -0.3276,
+          46.9341,
+          -0.1858,
+          -0.2148,
+          -0.2611,
+          -0.083,
+          0.3976
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0031": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 14848,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 58.5914,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.2452,
+          -0.2466,
+          -0.3687,
+          -0.1742,
+          -0.3993,
+          58.5914,
+          -0.3314,
+          -0.262,
+          -0.3524,
+          -0.2925,
+          0.1339
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0032": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 14848,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 56.9507,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1879,
+          -0.1894,
+          -0.2257,
+          -0.2929,
+          -0.3946,
+          56.9507,
+          -0.1137,
+          -0.1474,
+          -0.2004,
+          -0.0889,
+          -0.0399
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0033": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 14848,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 58.2792,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.242,
+          -0.1168,
+          -0.1593,
+          -0.1873,
+          -0.2747,
+          58.2792,
+          -0.3466,
+          -0.3025,
+          -0.2697,
+          -0.266,
+          0.0313
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0034": {
+        "frequency_mhz": 1983.984375,
+        "measured_bin": 14848,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 68.0556,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.2096,
+          -0.0981,
+          -0.1946,
+          -0.3315,
+          -0.3135,
+          68.0556,
+          -0.351,
+          -0.3863,
+          -0.3681,
+          -0.1023,
+          0.1386
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch29186": {
+    "L_receiver_at_L_center": {
+      "0013": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 29184,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 439.3988,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1378,
+          -0.1426,
+          -0.1706,
+          0.0365,
+          0.0927,
+          439.3988,
+          0.0097,
+          0.0408,
+          -0.1225,
+          -0.1389,
+          -0.1238
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0014": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 29184,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 446.4618,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0466,
+          -0.0393,
+          -0.0927,
+          -0.1166,
+          -0.0655,
+          446.4618,
+          -0.115,
+          -0.1127,
+          -0.1279,
+          -0.1064,
+          -0.0411
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0015": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 29184,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 438.3251,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0439,
+          -0.0771,
+          -0.1678,
+          -0.0502,
+          -0.069,
+          438.3251,
+          0.0133,
+          0.0897,
+          -0.0671,
+          -0.0633,
+          -0.2622
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0016": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 29184,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 438.2973,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0796,
+          -0.0225,
+          0.0773,
+          0.0093,
+          -0.0658,
+          438.2973,
+          -0.0627,
+          0.0144,
+          0.0058,
+          -0.0463,
+          -0.1573
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0017": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 29184,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 429.7604,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1611,
+          -0.0432,
+          -0.041,
+          -0.0935,
+          -0.0638,
+          429.7604,
+          -0.0335,
+          0.0416,
+          -0.0814,
+          -0.1184,
+          -0.0586
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0018": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 29184,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 436.468,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.1349,
+          -0.0573,
+          -0.1496,
+          -0.058,
+          -0.1464,
+          436.468,
+          -0.0534,
+          -0.1444,
+          -0.0929,
+          -0.0465,
+          0.0623
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    },
+    "L_receiver_at_S_center": {
+      "0013": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 28979,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0414,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0456,
+          -0.0435,
+          0.0067,
+          -0.0919,
+          -0.0665,
+          0.0414,
+          0.0835,
+          0.0327,
+          0.0368,
+          -0.0229,
+          -0.0592
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0014": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 28979,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0152,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0346,
+          0.0821,
+          -0.0355,
+          -0.0439,
+          -0.0584,
+          -0.0152,
+          0.0105,
+          0.0521,
+          -0.014,
+          0.0624,
+          -0.0586
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0015": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 28979,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0827,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.1006,
+          -0.0854,
+          0.1151,
+          0.0056,
+          0.0693,
+          -0.0827,
+          -0.1009,
+          -0.0271,
+          -0.0595,
+          -0.1002,
+          -0.0189
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0016": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 28979,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.021,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0005,
+          -0.0182,
+          -0.0154,
+          0.0202,
+          0.041,
+          0.021,
+          -0.1433,
+          -0.0207,
+          -0.0184,
+          0.1598,
+          0.0357
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0017": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 28979,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.109,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0331,
+          0.0361,
+          -0.1218,
+          -0.0728,
+          -0.0109,
+          -0.109,
+          0.0152,
+          -0.0698,
+          0.0593,
+          -0.0574,
+          0.0702
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0018": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 28979,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.013,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0036,
+          -0.0532,
+          -0.0584,
+          -0.1562,
+          -0.014,
+          -0.013,
+          -0.1513,
+          0.1182,
+          0.1094,
+          0.0973,
+          -0.0485
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_L_center": {
+      "blc26-0029": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 16077,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.2721,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.4843,
+          -0.4014,
+          -0.5003,
+          -0.3058,
+          -0.3002,
+          -0.2721,
+          -0.4348,
+          -0.2812,
+          -0.3282,
+          -0.2084,
+          -0.3575
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0030": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 16077,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.3098,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.3423,
+          -0.3351,
+          -0.3498,
+          -0.3433,
+          -0.2668,
+          -0.3098,
+          -0.2862,
+          -0.3257,
+          -0.2489,
+          -0.4099,
+          -0.2313
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0031": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 16077,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.2054,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.305,
+          -0.2539,
+          -0.3878,
+          -0.2931,
+          -0.2837,
+          -0.2054,
+          -0.2826,
+          -0.2633,
+          -0.2883,
+          -0.204,
+          -0.1705
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0032": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 16077,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.2623,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.443,
+          -0.3399,
+          -0.382,
+          -0.3523,
+          -0.4069,
+          -0.2623,
+          -0.2626,
+          -0.3688,
+          -0.1955,
+          -0.175,
+          -0.165
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0033": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 16077,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.3671,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.2694,
+          -0.3722,
+          -0.203,
+          -0.357,
+          -0.141,
+          -0.3671,
+          -0.2693,
+          -0.2147,
+          -0.1826,
+          -0.29,
+          -0.2386
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0034": {
+        "frequency_mhz": 1980.46875,
+        "measured_bin": 16077,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.2369,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.492,
+          -0.3808,
+          -0.4489,
+          -0.3519,
+          -0.2815,
+          -0.2369,
+          -0.3039,
+          -0.1972,
+          -0.2912,
+          -0.2928,
+          -0.2206
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_S_center": {
+      "blc26-0029": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 15872,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 56.7579,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.2615,
+          -0.2283,
+          -0.324,
+          -0.336,
+          -0.0572,
+          56.7579,
+          -0.1933,
+          -0.0503,
+          0.1757,
+          0.7634,
+          0.5681
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0030": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 15872,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 53.9654,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1329,
+          -0.3115,
+          -0.2751,
+          -0.3021,
+          -0.2421,
+          53.9654,
+          -0.2674,
+          -0.2169,
+          -0.0419,
+          0.2764,
+          0.265
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0031": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 15872,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 60.6647,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1664,
+          -0.1682,
+          -0.1945,
+          -0.1245,
+          -0.1354,
+          60.6647,
+          -0.1378,
+          -0.0204,
+          0.2458,
+          0.5127,
+          0.5171
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0032": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 15872,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 62.5728,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1249,
+          -0.2237,
+          -0.2864,
+          -0.1943,
+          -0.0609,
+          62.5728,
+          0.0428,
+          -0.2121,
+          0.0671,
+          0.3868,
+          0.3638
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0033": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 15872,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 61.0793,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1037,
+          -0.1242,
+          -0.3925,
+          -0.2636,
+          -0.0169,
+          61.0793,
+          -0.1282,
+          -0.0372,
+          0.0872,
+          0.2002,
+          0.2364
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0034": {
+        "frequency_mhz": 1981.0546875,
+        "measured_bin": 15872,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 65.981,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.2822,
+          -0.2726,
+          -0.3707,
+          -0.2362,
+          -0.2148,
+          65.981,
+          -0.1789,
+          -0.1523,
+          0.1218,
+          0.3314,
+          0.3651
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch31234": {
+    "L_receiver_at_L_center": {
+      "0013": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 31232,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 434.3533,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0412,
+          -0.1374,
+          -0.0719,
+          -0.0431,
+          -0.044,
+          434.3533,
+          -0.083,
+          0.1041,
+          -0.0464,
+          -0.0923,
+          -0.0372
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0014": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 31232,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 433.7612,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1024,
+          -0.1331,
+          -0.1462,
+          -0.1711,
+          -0.0451,
+          433.7612,
+          0.0221,
+          -0.0198,
+          -0.0251,
+          -0.116,
+          0.0485
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0015": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 31232,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 445.8083,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0624,
+          -0.145,
+          -0.0167,
+          -0.0854,
+          -0.1056,
+          445.8083,
+          -0.121,
+          -0.0249,
+          -0.0473,
+          0.0005,
+          -0.0006
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0016": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 31232,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 461.1794,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.029,
+          0.0127,
+          0.0001,
+          -0.1212,
+          -0.0058,
+          461.1794,
+          -0.056,
+          -0.0037,
+          0.0705,
+          0.0035,
+          -0.0685
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0017": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 31232,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 446.0468,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.0391,
+          -0.0334,
+          -0.0367,
+          -0.0037,
+          0.0504,
+          446.0468,
+          0.0204,
+          -0.0037,
+          -0.0225,
+          -0.0471,
+          0.016
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "0018": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 31232,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 450.6858,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0227,
+          -0.0905,
+          -0.0228,
+          -0.049,
+          -0.0647,
+          450.6858,
+          0.0174,
+          -0.053,
+          0.0597,
+          -0.0583,
+          -0.0845
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    },
+    "L_receiver_at_S_center": {
+      "0013": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 31027,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.1056,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.0259,
+          0.0288,
+          0.0059,
+          -0.0364,
+          0.1255,
+          -0.1056,
+          0.0082,
+          -0.0408,
+          -0.0962,
+          0.1257,
+          0.0075
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0014": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 31027,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.2301,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.1622,
+          0.0331,
+          -0.0777,
+          -0.0623,
+          -0.0593,
+          -0.2301,
+          0.0893,
+          0.2067,
+          -0.0084,
+          0.1732,
+          -0.0491
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0015": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 31027,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0418,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0812,
+          0.0085,
+          -0.0132,
+          -0.037,
+          -0.0502,
+          -0.0418,
+          0.0756,
+          -0.0063,
+          -0.0534,
+          0.0685,
+          0.0524
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0016": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 31027,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.1774,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0279,
+          0.0942,
+          -0.056,
+          -0.0166,
+          -0.151,
+          0.1774,
+          -0.0972,
+          -0.0554,
+          -0.0857,
+          0.0387,
+          0.0921
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0017": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 31027,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.1208,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          0.0045,
+          -0.0786,
+          0.0888,
+          0.0314,
+          -0.0057,
+          -0.1208,
+          -0.041,
+          0.0352,
+          0.0638,
+          -0.1853,
+          -0.0318
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "0018": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 31027,
+        "nearest_bin_error_hz": 572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0729,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          14877.3193359375,
+          12016.29638671875,
+          9155.2734375,
+          6294.25048828125,
+          3433.2275390625,
+          572.20458984375,
+          -2288.818359375,
+          -5149.84130859375,
+          -8010.8642578125,
+          -10871.88720703125,
+          -13732.91015625
+        ],
+        "profile_median_contrast": [
+          -0.096,
+          -0.0642,
+          -0.1068,
+          -0.0109,
+          0.0778,
+          0.0729,
+          0.0919,
+          0.0099,
+          -0.0992,
+          0.1618,
+          0.0266
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_L_center": {
+      "blc26-0029": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 18125,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0418,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          0.0065,
+          -0.0908,
+          -0.1044,
+          -0.1563,
+          -0.0443,
+          -0.0418,
+          -0.1481,
+          -0.1228,
+          -0.0153,
+          -0.1236,
+          -0.1151
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0030": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 18125,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.1138,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          0.0727,
+          0.0632,
+          0.0854,
+          0.1351,
+          0.0191,
+          0.1138,
+          -0.2277,
+          -0.046,
+          0.0095,
+          -0.0152,
+          -0.1581
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0031": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 18125,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.1584,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.1073,
+          -0.1386,
+          -0.01,
+          -0.0092,
+          0.0139,
+          -0.1584,
+          -0.0046,
+          -0.079,
+          0.0628,
+          -0.1077,
+          0.0019
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0032": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 18125,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.0249,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.0471,
+          -0.0249,
+          -0.0358,
+          -0.091,
+          -0.0081,
+          0.0249,
+          0.073,
+          0.0786,
+          0.0621,
+          -0.0233,
+          -0.0592
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0033": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 18125,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": -0.0828,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          0.0111,
+          0.0548,
+          0.0165,
+          0.0819,
+          0.0509,
+          -0.0828,
+          0.0154,
+          0.049,
+          0.0022,
+          0.1117,
+          -0.1527
+        ],
+        "any_persistent_within_one_bin": false
+      },
+      "blc26-0034": {
+        "frequency_mhz": 1974.609375,
+        "measured_bin": 18125,
+        "nearest_bin_error_hz": -572.20458984375,
+        "nearest": {
+          "median_robust_contrast": 0.1553,
+          "fraction_above_6": 0.0,
+          "valid_samples": 279,
+          "persistent_excess": false
+        },
+        "profile_offset_hz": [
+          13732.91015625,
+          10871.88720703125,
+          8010.8642578125,
+          5149.84130859375,
+          2288.818359375,
+          -572.20458984375,
+          -3433.2275390625,
+          -6294.25048828125,
+          -9155.2734375,
+          -12016.29638671875,
+          -14877.3193359375
+        ],
+        "profile_median_contrast": [
+          -0.018,
+          0.0399,
+          -0.0057,
+          -0.0031,
+          -0.0381,
+          0.1553,
+          -0.2223,
+          -0.0631,
+          0.0755,
+          0.04,
+          0.0123
+        ],
+        "any_persistent_within_one_bin": false
+      }
+    },
+    "S_receiver_at_S_center": {
+      "blc26-0029": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 17920,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 74.7182,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.1132,
+          0.0049,
+          -0.0705,
+          -0.0104,
+          0.0155,
+          74.7182,
+          0.0093,
+          -0.0211,
+          -0.1258,
+          -0.0682,
+          -0.0266
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0030": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 17920,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 78.2066,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0676,
+          -0.0249,
+          0.0108,
+          0.0747,
+          -0.014,
+          78.2066,
+          0.0245,
+          -0.0303,
+          -0.1568,
+          -0.019,
+          -0.0911
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0031": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 17920,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 77.9334,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.2362,
+          -0.1247,
+          -0.122,
+          -0.0462,
+          -0.0709,
+          77.9334,
+          -0.1194,
+          -0.1131,
+          -0.1387,
+          -0.033,
+          0.1127
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0032": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 17920,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 79.4276,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          -0.115,
+          -0.0278,
+          -0.0225,
+          -0.0138,
+          0.1457,
+          79.4276,
+          0.0191,
+          -0.1167,
+          0.0435,
+          -0.1258,
+          -0.1207
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0033": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 17920,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 81.7417,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0009,
+          -0.1206,
+          -0.1353,
+          -0.1219,
+          -0.065,
+          81.7417,
+          0.0023,
+          -0.117,
+          -0.0638,
+          0.0366,
+          -0.1069
+        ],
+        "any_persistent_within_one_bin": true
+      },
+      "blc26-0034": {
+        "frequency_mhz": 1975.1953125,
+        "measured_bin": 17920,
+        "nearest_bin_error_hz": 0.0,
+        "nearest": {
+          "median_robust_contrast": 77.9767,
+          "fraction_above_6": 1.0,
+          "valid_samples": 279,
+          "persistent_excess": true
+        },
+        "profile_offset_hz": [
+          14305.11474609375,
+          11444.091796875,
+          8583.06884765625,
+          5722.0458984375,
+          2861.02294921875,
+          0.0,
+          -2861.02294921875,
+          -5722.0458984375,
+          -8583.06884765625,
+          -11444.091796875,
+          -14305.11474609375
+        ],
+        "profile_median_contrast": [
+          0.0168,
+          -0.0172,
+          -0.2447,
+          0.007,
+          0.0698,
+          77.9767,
+          -0.0638,
+          -0.1308,
+          0.0117,
+          -0.0892,
+          -0.138
+        ],
+        "any_persistent_within_one_bin": true
+      }
+    }
+  }
+}

@@ -1,0 +1,902 @@
+{
+  "GBT-61027-blc21-0013-0002-ch514": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -42.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -42.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -42.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -42.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -42.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.1922233284740047,
+        "offset_bin": -42.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.1922233284740047,
+        "offset_bin": -42.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.1922233284740047,
+        "offset_bin": -42.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.1922233284740047,
+        "offset_bin": -42.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.1922233284740047,
+        "offset_bin": -42.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch12318": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -225.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -225.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -225.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -225.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -225.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": -0.26893871656425694,
+        "offset_bin": -225.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.26893871656425694,
+        "offset_bin": -225.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.26893871656425694,
+        "offset_bin": -225.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.26893871656425694,
+        "offset_bin": -225.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.26893871656425694,
+        "offset_bin": -225.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch15423": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 158.23,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 158.23,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 158.23,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 158.23,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 158.23,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.28723091327454753,
+        "offset_bin": 158.23,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.28723091327454753,
+        "offset_bin": 158.23,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.28723091327454753,
+        "offset_bin": 158.23,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.28723091327454753,
+        "offset_bin": 158.23,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.28723091327454753,
+        "offset_bin": 158.23,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch20511": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -58.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -58.77,
+        "amplitude": 1.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -58.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -58.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -58.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.3631674788023247,
+        "offset_bin": -58.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.3631674788023247,
+        "offset_bin": -58.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.3631674788023247,
+        "offset_bin": -58.77,
+        "amplitude": 2.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.3631674788023247,
+        "offset_bin": -58.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.3631674788023247,
+        "offset_bin": -58.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch25663": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -258.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -258.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -258.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -258.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -258.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.30007426981510077,
+        "offset_bin": -258.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.30007426981510077,
+        "offset_bin": -258.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.30007426981510077,
+        "offset_bin": -258.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.30007426981510077,
+        "offset_bin": -258.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.30007426981510077,
+        "offset_bin": -258.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch30783": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -310.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -310.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -310.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -310.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -310.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": -0.2043170290328125,
+        "offset_bin": -310.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.2043170290328125,
+        "offset_bin": -310.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.2043170290328125,
+        "offset_bin": -310.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.2043170290328125,
+        "offset_bin": -310.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.2043170290328125,
+        "offset_bin": -310.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch35870": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -121.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -121.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -121.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -121.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -121.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.3846621403143522,
+        "offset_bin": -121.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.3846621403143522,
+        "offset_bin": -121.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.3846621403143522,
+        "offset_bin": -121.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.3846621403143522,
+        "offset_bin": -121.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.3846621403143522,
+        "offset_bin": -121.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch41023": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 351.23,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 351.23,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 351.23,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 351.23,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 351.23,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": -0.4338961703030284,
+        "offset_bin": 351.23,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.4338961703030284,
+        "offset_bin": 351.23,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.4338961703030284,
+        "offset_bin": 351.23,
+        "amplitude": 2.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.4338961703030284,
+        "offset_bin": 351.23,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.4338961703030284,
+        "offset_bin": 351.23,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch47135": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 249.23,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 249.23,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 249.23,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 249.23,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 249.23,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": -0.11795534834658389,
+        "offset_bin": 249.23,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.11795534834658389,
+        "offset_bin": 249.23,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.11795534834658389,
+        "offset_bin": 249.23,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.11795534834658389,
+        "offset_bin": 249.23,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.11795534834658389,
+        "offset_bin": 249.23,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch54335": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -1.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -1.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -1.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -1.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -1.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.16472892161192354,
+        "offset_bin": -1.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.16472892161192354,
+        "offset_bin": -1.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.16472892161192354,
+        "offset_bin": -1.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.16472892161192354,
+        "offset_bin": -1.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.16472892161192354,
+        "offset_bin": -1.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch57407": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -53.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -53.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -53.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -53.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": -53.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": -0.3381296471554255,
+        "offset_bin": -53.77,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.3381296471554255,
+        "offset_bin": -53.77,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.3381296471554255,
+        "offset_bin": -53.77,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.3381296471554255,
+        "offset_bin": -53.77,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": -0.3381296471554255,
+        "offset_bin": -53.77,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  },
+  "GBT-61027-blc21-0013-0002-ch59423": {
+    "trials": [
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 125.23,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 125.23,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 125.23,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 125.23,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.0,
+        "offset_bin": 125.23,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": true
+      },
+      {
+        "rate_hz_s": 0.30515645140448105,
+        "offset_bin": 125.23,
+        "amplitude": 0.5,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.30515645140448105,
+        "offset_bin": 125.23,
+        "amplitude": 1.0,
+        "drift_recovered": false,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.30515645140448105,
+        "offset_bin": 125.23,
+        "amplitude": 2.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.30515645140448105,
+        "offset_bin": 125.23,
+        "amplitude": 4.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      },
+      {
+        "rate_hz_s": 0.30515645140448105,
+        "offset_bin": 125.23,
+        "amplitude": 8.0,
+        "drift_recovered": true,
+        "fixed_recovered": false
+      }
+    ],
+    "all_pointings_recovered": false
+  }
+}

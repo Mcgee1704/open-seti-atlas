@@ -55,5 +55,4 @@ run the evidence-based review with a configured local language model.
   interference classification rate.
 
 See the [aggregated training report](field-station-training.json) for file and
-checkpoint checksums. The source distribution contains no raw observations,
-trained weights, runner credentials or per-candidate evidence.
+checkpoint checksums. The [discovery register](discovery/README.md) links individual candidate IDs to their derived measurements and dated follow-ups. Raw observations are available through the observatory archive.
