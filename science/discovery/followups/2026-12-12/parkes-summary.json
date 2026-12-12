@@ -1,0 +1,1982 @@
+{
+  "GBT-61027-blc21-0013-0002-ch12318": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2028.7227630615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2028.7602873191279
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch12802": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2027.3380279541016
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2027.3755265989619
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch13342": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2025.7930755615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2025.8305456301816
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch14366": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2022.8633880615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2022.9008039412356
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch15423": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2019.8392868041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2019.8766467486419
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch17470": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2013.9827728271484
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2014.0200244466175
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch18462": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2011.1446380615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2011.1818371854513
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch19487": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2008.2120895385742
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2008.249234420637
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch20511": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2005.2824020385742
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2005.3194927316908
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch20543": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2005.1908493041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2005.2279383039115
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch21535": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2002.3527145385742
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2002.3897510427448
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch24544": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1993.743896484375
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1993.7807737555975
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch25663": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1990.5424118041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1990.579229859181
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch27679": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1984.7745895385742
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1984.8113009090682
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch28162": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0625,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1983.3927154541016
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1983.4294012647704
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch29186": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0208,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1980.4630279541016
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1980.4996595758241
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch30783": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1975.8939743041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1975.9305214144504
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch31234": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1974.6036529541016
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1974.640176197932
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch32831": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1970.0345993041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1970.071038036558
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch34879": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1964.1752243041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1964.2115546586658
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch3586": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2053.7052154541016
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2053.7432017994765
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch35870": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1961.3399505615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0208,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1961.3762284733675
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch36894": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1958.4102630615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1958.4464867844215
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch39836": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1949.9931335449219
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1950.0292015804378
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch40991": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1946.6886520385742
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1946.7246589527688
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch41023": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1946.5970993041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1946.6331045249894
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch42014": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1943.7618255615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1943.797778339691
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch43039": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1940.8292770385742
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1940.8651755748767
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch44062": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1937.9024505615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1937.9382949617989
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch47135": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1929.1105270385742
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1929.1462088190924
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch49215": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1923.1595993041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1923.1951710134206
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch50207": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1920.3214645385742
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1920.356983752254
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch50239": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1920.2299118041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1920.2654293244746
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch514": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2062.4942779541016
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2062.532426866315
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch54335": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1908.5111618041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0208,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1908.5464625686902
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch55326": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1905.6758880615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1905.7111363833917
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch56350": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1902.7462005615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1902.7813946944457
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch56383": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1902.6517868041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1902.686979190798
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch57407": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1899.7220993041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1899.757237501852
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch58398": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1896.8868255615234
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1896.9219113165534
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch58430": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1896.7952728271484
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1896.830356888774
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch58431": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1896.7924118041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1896.827495812906
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch59423": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1893.9542770385742
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 1893.9893085517392
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch6207": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2046.2064743041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2046.2443219491568
+    }
+  },
+  "GBT-61027-blc21-0013-0002-ch8255": {
+    "fixed": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2040.3470993041992
+    },
+    "comet": {
+      "passing_offsets": [],
+      "swapped_passing_offsets": [],
+      "center_fraction_by_scan": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "valid_samples": [
+        48,
+        48,
+        48,
+        48,
+        48,
+        48
+      ],
+      "start_frequency_mhz": 2040.3848385712645
+    }
+  }
+}

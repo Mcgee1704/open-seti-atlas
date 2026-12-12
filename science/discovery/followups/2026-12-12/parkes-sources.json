@@ -1,0 +1,89 @@
+[
+  {
+    "bank": "blc11",
+    "urls": [
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc11/guppi_60953_19456_6712500976_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc11/guppi_60953_19802_6712502296_3IATLAS_R_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc11/guppi_60953_20143_6712503597_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc11/guppi_60953_20494_6712504936_3IATLAS_R_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc11/guppi_60953_20841_6712506259_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc11/guppi_60953_21183_6712507564_3IATLAS_R_0001.0002.h5"
+    ],
+    "first": 1984.0,
+    "last": 1856.002,
+    "spacing": -0.002,
+    "shape": [
+      300,
+      4,
+      64000
+    ],
+    "ids": [
+      "GBT-61027-blc21-0013-0002-ch28162",
+      "GBT-61027-blc21-0013-0002-ch29186",
+      "GBT-61027-blc21-0013-0002-ch30783",
+      "GBT-61027-blc21-0013-0002-ch31234",
+      "GBT-61027-blc21-0013-0002-ch32831",
+      "GBT-61027-blc21-0013-0002-ch34879",
+      "GBT-61027-blc21-0013-0002-ch35870",
+      "GBT-61027-blc21-0013-0002-ch36894",
+      "GBT-61027-blc21-0013-0002-ch39836",
+      "GBT-61027-blc21-0013-0002-ch40991",
+      "GBT-61027-blc21-0013-0002-ch41023",
+      "GBT-61027-blc21-0013-0002-ch42014",
+      "GBT-61027-blc21-0013-0002-ch43039",
+      "GBT-61027-blc21-0013-0002-ch44062",
+      "GBT-61027-blc21-0013-0002-ch47135",
+      "GBT-61027-blc21-0013-0002-ch49215",
+      "GBT-61027-blc21-0013-0002-ch50207",
+      "GBT-61027-blc21-0013-0002-ch50239",
+      "GBT-61027-blc21-0013-0002-ch54335",
+      "GBT-61027-blc21-0013-0002-ch55326",
+      "GBT-61027-blc21-0013-0002-ch56350",
+      "GBT-61027-blc21-0013-0002-ch56383",
+      "GBT-61027-blc21-0013-0002-ch57407",
+      "GBT-61027-blc21-0013-0002-ch58398",
+      "GBT-61027-blc21-0013-0002-ch58430",
+      "GBT-61027-blc21-0013-0002-ch58431",
+      "GBT-61027-blc21-0013-0002-ch59423"
+    ]
+  },
+  {
+    "bank": "blc30",
+    "urls": [
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc30/guppi_60953_19456_6712500976_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc30/guppi_60953_19802_6712502296_3IATLAS_R_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc30/guppi_60953_20143_6712503597_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc30/guppi_60953_20494_6712504936_3IATLAS_R_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc30/guppi_60953_20841_6712506259_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc30/guppi_60953_21183_6712507564_3IATLAS_R_0001.0002.h5"
+    ],
+    "first": 2112.0,
+    "last": 1984.002,
+    "spacing": -0.002,
+    "shape": [
+      300,
+      4,
+      64000
+    ],
+    "ids": [
+      "GBT-61027-blc21-0013-0002-ch514",
+      "GBT-61027-blc21-0013-0002-ch3586",
+      "GBT-61027-blc21-0013-0002-ch6207",
+      "GBT-61027-blc21-0013-0002-ch8255",
+      "GBT-61027-blc21-0013-0002-ch12318",
+      "GBT-61027-blc21-0013-0002-ch12802",
+      "GBT-61027-blc21-0013-0002-ch13342",
+      "GBT-61027-blc21-0013-0002-ch14366",
+      "GBT-61027-blc21-0013-0002-ch15423",
+      "GBT-61027-blc21-0013-0002-ch17470",
+      "GBT-61027-blc21-0013-0002-ch18462",
+      "GBT-61027-blc21-0013-0002-ch19487",
+      "GBT-61027-blc21-0013-0002-ch20511",
+      "GBT-61027-blc21-0013-0002-ch20543",
+      "GBT-61027-blc21-0013-0002-ch21535",
+      "GBT-61027-blc21-0013-0002-ch24544",
+      "GBT-61027-blc21-0013-0002-ch25663",
+      "GBT-61027-blc21-0013-0002-ch27679"
+    ]
+  }
+]

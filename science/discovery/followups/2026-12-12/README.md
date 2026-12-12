@@ -1,5 +1,7 @@
 # What survived the follow-up of 45 candidate channels?
 
+[Deutsch · Bericht und Anleitung](DE.md)
+
 **12 December 2026 · Green Bank Telescope · 3I/ATLAS.** We followed all 45 channels from the [original candidate register](../../gbt-0013.json). No candidate met the recurring narrow-line test. The strongest lead from the original classifier, channel 514 at 2062.494278 MHz, has a measurable instrumental explanation. These are Open SETI Atlas measurements of public Breakthrough Listen observations from 18 December 2025. All 45 IDs remain available for future searches. [Results for each candidate (CSV)](candidate-summary.csv) · [Observatory release](https://seti.berkeley.edu/atlas/)
 
 ## A line that moves with the receiver grid
@@ -24,6 +26,8 @@ flowchart TD
     F --> I["Publish per-ID scores, controls and archive checksums"]
     G --> I
     H --> I
+    A --> J["Use comet ephemeris to predict frequencies at Parkes"]
+    J --> I
 ```
 
 The example below illustrates how a moving line adds up when aligned along the correct drift rate. The line in this illustration was simulated.
@@ -34,6 +38,7 @@ The example below illustrates how a moving line adds up when aligned along the c
 |---|---|
 | Constant drift from −4 to +4 Hz/s | 0 of 147,502,080 frequency/rate combinations passed in three targets with clean references. Reversing the pointing roles also yielded zero. |
 | Slowly changing drift rate | 0 of 223,395,840 curved frequency tracks passed. Reversing roles also yielded zero. |
+| Intermittent slow-drift tracks | Allowing a line to appear in only two of three targets gave zero passing templates. Each of the 19 alternative target/reference assignments also yielded zero. [Counts and per-ID scores](intermittent.json) |
 | Predict the final target/reference pair using the first four pointings | 0 of 45 passed. |
 | Independent short events and periodic modulation | The strongest 24–97 s short-track score was higher in a reference (5.844) than in a target (5.428). No channel passed the periodic modulation check. |
 | Second receiver, intermediate resolution | All 45 candidate frequencies were covered. No recurring target-only excess passed the drift screen. |
@@ -41,6 +46,16 @@ The example below illustrates how a moving line adds up when aligned along the c
 | Independent software check with turboSETI | 160 hit rows in the surrounding portions of the 270 excerpts. None started in the central 1024 bins under test. Hit rows may repeat a feature. |
 
 ![Measured target and reversed-pointing results for three track families](drift-screen.png)
+
+## Would a second observatory see the same line?
+
+Australia's Murriyang telescope observed 3I/ATLAS on 5 October 2025, 74 days before Green Bank. All 45 frequencies are covered by six alternating pointings. We compared two predictions: the original telescope-frame frequency and the frequency expected for a source moving with 3I/ATLAS at constant emitted frequency. The latter uses JPL Horizons range rates at the two sites. Neither hypothesis produced a recurring target-only excess, including a one-channel offset on either side. The first screen used three 16-second blocks per pointing. [Parkes source files](parkes-sources.json) · [Per-ID results](parkes-summary.json) · [Ephemeris and exact NASA queries](ephemeris.json)
+
+In the fine Green Bank spectra we also stacked power along this specific predicted comet drift. The strongest true target-minus-reference contrast across all 45 windows ranked **11th among 20** ways to label three of the six pointings as targets. The real assignment showed no exceptional contrast in this comparison. [All 20 assignments and their strongest frequencies](comet-track.json)
+
+![Predicted frequency shifts, measured Parkes persistence, and Green Bank pointing-assignment controls](observatory-comparison.png)
+
+A separate Murriyang session on **12 September** also covered all 45 frequencies. Three 16-second blocks per pointing gave zero recurring candidate under either frequency hypothesis. The largest original-frequency excess was in a reference pointing for channel 514 (19 of 48 integrations). [September measurements](parkes-september.json) · [September per-ID comparisons](parkes-september-summary.json)
 
 ## What the simulations tell us
 
@@ -54,4 +69,6 @@ Calibration mattered on the second receiver. Applying the L-band thresholds to S
 
 The 45 central frequency windows cover about 128.75 kHz in a 187.5 MHz bank (0.069%). The fine data have 2.794 Hz channel spacing and 6.085 s integrations. Frequency tracks can extend into guard regions. Adjacent trials are correlated. The repeated-line screen requires a signal in all target scans. A signal outside the windows, below the tested sensitivity, or with a different time or frequency pattern can escape these tests. The measurements do not identify a message or establish an extraterrestrial source.
 
-To contribute with any AI assistant, pick an ID from the CSV, reproduce its published baseline, then change one assumption. An example is to test intermittent drift tracks in a subset of target pointings and measure false alarms on held-out references. Submit the code, source file IDs, checksums, parameters, positive controls and per-candidate results in a linked follow-up. Keep the original result available for comparison. [Reproduction commands and method details](METHODS.md) · [Contribution guide](../../../../CONTRIBUTING.md)
+An independent read of the Berkeley archive reproduced the narrow and wide spectral-window checksums for all 45 candidates. A second execution reproduced 300 candidate/experiment results across nine analyses. [Verification counts and hashes](verification.json)
+
+To contribute with any AI assistant, pick an ID from the CSV, reproduce its published baseline, then change one assumption. An example is to test drifting bursts shorter than one pointing and measure false alarms on withheld observing sessions. Submit the code, source file IDs, checksums, parameters, positive controls and per-candidate results in a linked follow-up. Keep the original result available for comparison. [Reproduction commands and method details](METHODS.md) · [Contribution guide](../../../../CONTRIBUTING.md)

@@ -1,0 +1,195 @@
+{
+  "candidate_window_archive_rechecks": {
+    "GBT-61027-blc21-0013-0002-ch514": {
+      "narrow_sha256": "56642ae7edd8b88010b08b2ee2b60327f7efc35fc0a03a2e5f7dfabce7b03c01",
+      "wide_sha256": "d8f19df2786c96a04ace55f3f8b712d592982cde9d6d96c8199029c44fb8350f"
+    },
+    "GBT-61027-blc21-0013-0002-ch3586": {
+      "narrow_sha256": "73e734e038f0c392524252141d8818b3916459843f2d1889772187ca33c2c5c5",
+      "wide_sha256": "73d94bd7c63a2aec7f2d19bcab6c64573efca76769f281d71dc4299ee6baecf8"
+    },
+    "GBT-61027-blc21-0013-0002-ch6207": {
+      "narrow_sha256": "2d42bbb248bb93579b753f59c6560da7c692687208fc83a97880cbdd9c816758",
+      "wide_sha256": "2e8cef042f57da2a93729dac6b9eb1ae95a0753c0f8851e51d5e90e49a4d211b"
+    },
+    "GBT-61027-blc21-0013-0002-ch8255": {
+      "narrow_sha256": "601fefc11e56adfe99ffca7015e2529c83a5522e1c76bf7cf856b7b554963705",
+      "wide_sha256": "5ae0972e5c609132c9d16310d002d8567bde49a0afef36d6c58386456eaa13d5"
+    },
+    "GBT-61027-blc21-0013-0002-ch12318": {
+      "narrow_sha256": "a19b3960786ec43c214332eb5ea2840002f42476adee939820f1ec62134198b0",
+      "wide_sha256": "1989182a2e07d1549f22006272373092acdeb8f7c277f262f437dcf00cab6399"
+    },
+    "GBT-61027-blc21-0013-0002-ch12802": {
+      "narrow_sha256": "5a165a997e0f3958e2db8258079709c967a14912a93450637dee73d1ca1d14b1",
+      "wide_sha256": "274cc958f247a76f4b131d299dc780b3e54abb7e5784ce9431fececced3ba740"
+    },
+    "GBT-61027-blc21-0013-0002-ch13342": {
+      "narrow_sha256": "8418c1e4c470e2a1a06ac42a54de2f2c38ea1e14fd7a9d2bf3659807e1b7ca2b",
+      "wide_sha256": "c120307c234cfd06438efc6625c557821b38365654f6f45a69fc3a6011910621"
+    },
+    "GBT-61027-blc21-0013-0002-ch14366": {
+      "narrow_sha256": "3baa4f0543fbe00a4d18b13699257309091d6ce0dde31aaa0d67683e80103ea4",
+      "wide_sha256": "96cd79198f61c0f606cb32f6adc844f72f06d28269754848df1a599796191e24"
+    },
+    "GBT-61027-blc21-0013-0002-ch15423": {
+      "narrow_sha256": "128995eaf15bb4e1b1b1988d3567ac0f658c3b54a3efdd1d2ea5a815b41661be",
+      "wide_sha256": "6f03bf276513db5d9f7b7ab91e935fe853764fb5a0dcfd7051a4bcc9bcbd5c76"
+    },
+    "GBT-61027-blc21-0013-0002-ch17470": {
+      "narrow_sha256": "f318bdd87894a7a85252204b204e5a844241d0026173a40c7b905a13132b3b83",
+      "wide_sha256": "c78ea738dd2ea0ab29ee149ed138fe4a22794259deac1331cbf99fed56099f6b"
+    },
+    "GBT-61027-blc21-0013-0002-ch18462": {
+      "narrow_sha256": "f26de89625f92bf7a590b48c22fa63784fd7c5aa45150b7b60cb287b29905114",
+      "wide_sha256": "7e6839cbc0e892743c8512044e69af085c20e6ece380f23f156b15945cfdc5aa"
+    },
+    "GBT-61027-blc21-0013-0002-ch19487": {
+      "narrow_sha256": "35235acb074b95dce8fbd179931f7a7f98aa2de0b04b3fdc9df40edf873a9ffc",
+      "wide_sha256": "60eb8ca2def658eafbcc5db419b89099ae9028ff07aa26ec48b2f08c3852799b"
+    },
+    "GBT-61027-blc21-0013-0002-ch20511": {
+      "narrow_sha256": "04befc8f3d711a07a8db11ed18f38a5229edef4d3db72ac44604d825ed661963",
+      "wide_sha256": "f62a0a08cf95970259dbc0aa8b5ac3025026477210a4f5f5815c8af84fe07608"
+    },
+    "GBT-61027-blc21-0013-0002-ch20543": {
+      "narrow_sha256": "1d46bf05bdc57ce4ba301b668731c0c0fd05118a8702862320071eef93d1c288",
+      "wide_sha256": "1185a86a376b84af3d86c62d8fbf9968cdf8095d064541447e7452ef3ef35721"
+    },
+    "GBT-61027-blc21-0013-0002-ch21535": {
+      "narrow_sha256": "92499f77b5d55d727104a105b7a629d7dea3f1319c70000f111c13570167a1bc",
+      "wide_sha256": "ed8d6cda8e670da991853d2e32c71028536edf1abcdc88693993799bd41e555c"
+    },
+    "GBT-61027-blc21-0013-0002-ch24544": {
+      "narrow_sha256": "62344934fad4247f467880a9b6491aa6892987404ab16de2e907ac5e2f08829e",
+      "wide_sha256": "68610e8d268dd51578e63454b6a2c50f21f05e081493f3851be25adc08ca80c8"
+    },
+    "GBT-61027-blc21-0013-0002-ch25663": {
+      "narrow_sha256": "76bbc6c24abb2879b6800e685a8b14aa7616e8dd36a4afa6249b20fdb14a5269",
+      "wide_sha256": "8516bbd9c2a24a4f04424d2a920412df8e971b222cf0db5f1b5e9a06e266a56e"
+    },
+    "GBT-61027-blc21-0013-0002-ch27679": {
+      "narrow_sha256": "e2fd5ae9131665da1b9786dabc09370235e6c57dc8e78617afecbe23ff584ca4",
+      "wide_sha256": "a069431cf96f0a4cb00f01c24fcdc9b9257e2b2f2c667ba00810cd45aad6701e"
+    },
+    "GBT-61027-blc21-0013-0002-ch28162": {
+      "narrow_sha256": "21127dd5a654de4b96ce1f7539e1c5abce8bb203a89ff594a7d0edc0ea905c4d",
+      "wide_sha256": "c534c5454a1dac0bbd73fb71fa593f51e4884d513fa9a87ab83b632686817785"
+    },
+    "GBT-61027-blc21-0013-0002-ch29186": {
+      "narrow_sha256": "07b2b0b1b9342d42f6249c21f5083bd34134429d16dec939b559fb7d4133eb30",
+      "wide_sha256": "8a1c9a01cfadc84b5bcf50ae8f53e62fe0b1735a39d9731820ddca919a5fe0c5"
+    },
+    "GBT-61027-blc21-0013-0002-ch30783": {
+      "narrow_sha256": "1bd40a58d73cd3ca1759f33df50ca873c3567ce54c6deb04a95b8e9018c2c697",
+      "wide_sha256": "5a9a9b8b2f6f9b38fdd434bcf7ae4a58f2e853c6a5b88fe0dd93529a837734fd"
+    },
+    "GBT-61027-blc21-0013-0002-ch31234": {
+      "narrow_sha256": "95002714b20e9c5156f1bd251b6b0afadb790c4f67aa81e72562501cdbd3f4a0",
+      "wide_sha256": "028819b46b09ff3b80242c374b1f3a4fe79ec7d2f5b660bd8e0091e857490e0b"
+    },
+    "GBT-61027-blc21-0013-0002-ch32831": {
+      "narrow_sha256": "0bc82a7556405ba9d602c598e291430d88f1f66c713834d8185c5c2e0cd77383",
+      "wide_sha256": "3761c77fc6a330cb09e764182fe02de979cd5d4c4d1b36947ac2fd59c1da0805"
+    },
+    "GBT-61027-blc21-0013-0002-ch34879": {
+      "narrow_sha256": "5ba06031bd9ef8cf9567d7182b6bc8889570cc34cf051a71141753922fcc3099",
+      "wide_sha256": "080024a1e48b8115eb12d56938edaca81a1df8ebb3635fc9e162dcfe8070bcac"
+    },
+    "GBT-61027-blc21-0013-0002-ch35870": {
+      "narrow_sha256": "041eb6a76f64108fe2773e5e51c46589640780256831206cab85ce47553f24ad",
+      "wide_sha256": "d729f19cd79ba8405cb289acf1a0aed4e1fe0cef6d8a782ba6b120d654ef09dc"
+    },
+    "GBT-61027-blc21-0013-0002-ch36894": {
+      "narrow_sha256": "ecda5ca8c5c7c449583fc221680a56df8bec9b7b1bb71f3e34d7ba9d65a0b750",
+      "wide_sha256": "34959c2c550d2d1856b9829843671ca395e2f8998384f6d524bdbdac8c5ba97e"
+    },
+    "GBT-61027-blc21-0013-0002-ch39836": {
+      "narrow_sha256": "e20c8609704f036f4fef7f5e17b2295494ddfdbdeaa69998f3a6dae4c3b8d983",
+      "wide_sha256": "afd7106f0faac05aec9c102c02b9a2d81b34a4f4d9a8fc38731f41fb6e0cae97"
+    },
+    "GBT-61027-blc21-0013-0002-ch40991": {
+      "narrow_sha256": "35c7ab86847e0872f78995084f0094d0c7f90a7f14dcedfdcfb86a42e8245792",
+      "wide_sha256": "4558dcaf4c29ac166053b826bcb2ee147b7759d76f5764e29ec0fce6b84602f2"
+    },
+    "GBT-61027-blc21-0013-0002-ch41023": {
+      "narrow_sha256": "087aff1788e9092c17312b81a7862681d869063afbd4fe49415bb0dbaed54d85",
+      "wide_sha256": "82d8bf9bfc14ee7ff11a8cce5dd25667f429ca5d164f696d4cbdd52b316d4915"
+    },
+    "GBT-61027-blc21-0013-0002-ch42014": {
+      "narrow_sha256": "747ea52c3dcae206c8e91039ae87d04679de96f050974fcc3ebfe9da0c9808a3",
+      "wide_sha256": "fa3e621bd5c0d5602ad607f35976b18d097417be1dcd81ce5ee3e38b083e8aea"
+    },
+    "GBT-61027-blc21-0013-0002-ch43039": {
+      "narrow_sha256": "5a245268b2ef5b547229b299f0e80f24691fe4eda55694e58246e880ea6c2981",
+      "wide_sha256": "a968c83767840da26de67bca10f0b2e3d814700662e908d0f6e96d9694fd3f02"
+    },
+    "GBT-61027-blc21-0013-0002-ch44062": {
+      "narrow_sha256": "a6cacab66e0ad16a0ed38e0a0de2a0b3831ced5384d5f0332d1f5736288e3920",
+      "wide_sha256": "c291fadc0ebb22fb00acce4a5cde0b97825d64c508d78a08560c821306f909a7"
+    },
+    "GBT-61027-blc21-0013-0002-ch47135": {
+      "narrow_sha256": "05d43a223e4d02698c83ed76fc9c5a9ca54699c8af045d88ec0f313c75def663",
+      "wide_sha256": "47a453c49bee9474b75db18b80eb4677c24da3da9b88038a2995b7bfe19a00a8"
+    },
+    "GBT-61027-blc21-0013-0002-ch49215": {
+      "narrow_sha256": "233f2453fbe5087975abdc6d736fcc4b20bea1861714019523a929a1f0af2747",
+      "wide_sha256": "c7eaae25973ca3e5687e560509108760ff92ae347a2933b386cb05a757d784ed"
+    },
+    "GBT-61027-blc21-0013-0002-ch50207": {
+      "narrow_sha256": "5c16a59d3d75da23b487d9381e37bb3c438dc439fe056cdbb280e3b3328afc87",
+      "wide_sha256": "a9a780f1af159fc638b029147783993649ede13a17aa1b6547921cbbfa1a7df6"
+    },
+    "GBT-61027-blc21-0013-0002-ch50239": {
+      "narrow_sha256": "dc5de63d856df76886bd49ed7132298770c6bb4eb93e46844feee658ec50d8a8",
+      "wide_sha256": "5d13b15dfe27562495e5d22a9013b71b39d1952684686217e3bb2573f4c0ac18"
+    },
+    "GBT-61027-blc21-0013-0002-ch54335": {
+      "narrow_sha256": "54df303752eee279963db2beda9a899f9a3b709eeb9883b209af33c18b7f61b6",
+      "wide_sha256": "1d7816d33631f63e401d34a1f02f3b08678fd51cc6bcd3d57fdd577f205977c9"
+    },
+    "GBT-61027-blc21-0013-0002-ch55326": {
+      "narrow_sha256": "d1752c832acff33a2676a0aa2c31da037e63d5694f4959afda73daae8b3e5b12",
+      "wide_sha256": "2ec4a620ee0debdf642cd73c1e181f80c8fd983f3ae212662f8f94c7cd22176f"
+    },
+    "GBT-61027-blc21-0013-0002-ch56350": {
+      "narrow_sha256": "16e8432951096f6db65eafa7a5740fcecfc9dcb2428594ec1622d136b3413634",
+      "wide_sha256": "ffea2dba9b89b569f47d068c4634249fcbd65103c5d814e75ea6c164b0e0aca0"
+    },
+    "GBT-61027-blc21-0013-0002-ch56383": {
+      "narrow_sha256": "7c781834368a3c3c61d5345642d16fd2e9dc140a6850a932f89a37cfcc359139",
+      "wide_sha256": "17ba5f410cab7ee59b13a4a1316022d3db4d457d392971849bc14893e137449f"
+    },
+    "GBT-61027-blc21-0013-0002-ch57407": {
+      "narrow_sha256": "45aff0e39a37ea54fcaaad1242a838a8583d8e65ec95addef185bd846ed11a38",
+      "wide_sha256": "f15703773ae694187a425dc2b8f33a7cdd32150fe7d87568f98b0fb75bd338c4"
+    },
+    "GBT-61027-blc21-0013-0002-ch58398": {
+      "narrow_sha256": "7245dad27309afda03e4a6667c4f2ddf80931151aec5e20139f0b778ad8e0335",
+      "wide_sha256": "d50de3ea7a91ffa929f214ee167f9fc5191c3c9ca7aadf520a667f8f350952ec"
+    },
+    "GBT-61027-blc21-0013-0002-ch58430": {
+      "narrow_sha256": "3046c796d2a8644a92abb848b15acc6618f6455c44d50a4a12e29e5e3dcfcd65",
+      "wide_sha256": "39f41005c7d8996158e8a28d6ff954cc3edbe3abf8c93dde02047855bdcac66f"
+    },
+    "GBT-61027-blc21-0013-0002-ch58431": {
+      "narrow_sha256": "3c17a8c52ff29ebce8c42839378bec08314e9d8ab5b4e54986b29078d24769ac",
+      "wide_sha256": "1f9cb71a2fb15cd9644ffcfdee4fda94ffd6903e2f5da9b43b1322ed741cebf0"
+    },
+    "GBT-61027-blc21-0013-0002-ch59423": {
+      "narrow_sha256": "f07667da24a570335a2ac3c1df46123d549edfac7f07cc50c8c5b3c42549a61c",
+      "wide_sha256": "ddbb0d4c0282ad477b4a9e718df039507cb8ffd22c2477b8f8e47d96ee330df8"
+    }
+  },
+  "verified_candidate_experiments": {
+    "bursts": 45,
+    "curvature": 45,
+    "fast-injections": 6,
+    "fast": 45,
+    "injections": 12,
+    "prediction": 45,
+    "slow": 45,
+    "sparse-injections": 12,
+    "sparse": 45
+  }
+}

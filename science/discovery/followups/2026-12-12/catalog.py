@@ -23,6 +23,8 @@ def main():
     curves = read("curves.json")
     second = read("second-receiver.json")["candidates"]
     turbo = read("turboseti.json")["candidates"]
+    intermittent = read("intermittent.json")["candidates"]
+    parkes = read("parkes-summary.json")
     threshold = coarse["threshold"]
     rows = []
     for ident, c in coarse["channels"].items():
@@ -68,6 +70,11 @@ def main():
                     for hits in turbo[ident].values()
                     for hit in hits
                 ),
+                two_of_three_target_templates=intermittent[ident]["135"][
+                    "passing_templates"
+                ],
+                parkes_fixed_pass=bool(parkes[ident]["fixed"]["passing_offsets"]),
+                parkes_comet_pass=bool(parkes[ident]["comet"]["passing_offsets"]),
                 final_pair_prediction_pass=prediction[ident]["target"]["passes"],
                 periodic_modulation_pass=periods[ident]["target"]["passed"],
                 strongest_short_on_score=max(bursts[::2]),

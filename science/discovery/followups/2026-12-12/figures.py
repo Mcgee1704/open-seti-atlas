@@ -323,7 +323,64 @@ def center_figure():
     plt.close(fig)
 
 
+def observatory_figure():
+    rows = read("parkes-summary.json")
+    keys = sorted(rows, key=lambda k: rows[k]["fixed"]["start_frequency_mhz"])
+    freqs = np.array([rows[k]["fixed"]["start_frequency_mhz"] for k in keys])
+    fig, (a, b, c) = plt.subplots(3, 1, figsize=(8, 8), layout="constrained")
+    shift = np.array([rows[k]["comet"]["start_frequency_mhz"] for k in keys]) - freqs
+    a.scatter(freqs, shift * 1000, s=16, color=BLUE)
+    a.set(ylabel="Predicted shift (kHz)", xlabel="Green Bank frequency (MHz)")
+    a.set_title("A   Same emitted frequency, different observed frequency")
+    for mode, color in [("fixed", GRAY), ("comet", BLUE)]:
+        fractions = np.array([rows[k][mode]["center_fraction_by_scan"] for k in keys])
+        for roles, marker, fill, offset in [
+            (slice(None, None, 2), "o", True, 0.12),
+            (slice(1, None, 2), "D", False, -0.12),
+        ]:
+            v = fractions[:, roles].max(axis=1)
+            label = f"{mode} · " + ("target" if fill else "reference")
+            b.scatter(
+                freqs + offset,
+                v * 100,
+                marker=marker,
+                s=19,
+                facecolors=color if fill else "none",
+                edgecolors=color,
+                linewidth=0.8,
+                label=label,
+            )
+    b.axhline(60, color=ORANGE, ls="--", lw=1, label="Persistence threshold")
+    b.set(
+        ylabel="Time above threshold (%)",
+        xlabel="Green Bank frequency (MHz)",
+        ylim=(-3, 68),
+    )
+    b.set_title("B   Strongest of three Parkes pointings at each center")
+    b.legend(fontsize=8, frameon=False, ncol=3, loc="center")
+    maxima = read("comet-track.json")["global_maxima"]
+    labels = sorted(maxima, key=lambda key: maxima[key]["contrast"], reverse=True)
+    c.bar(
+        np.arange(20),
+        [maxima[k]["contrast"] for k in labels],
+        color=[ORANGE if k == "135" else "#a5bbc4" for k in labels],
+    )
+    c.set_xticks(np.arange(20), labels, rotation=35, fontsize=8)
+    c.set(
+        ylabel="Maximum ON−OFF contrast",
+        xlabel="Scans labeled as target (135 = observed targets)",
+    )
+    c.set_title("C   Green Bank drift predicted by the comet ephemeris")
+    for ax in (a, b, c):
+        ax.grid(axis="y", alpha=0.16)
+        ax.set_axisbelow(True)
+    fig.savefig(HERE / "observatory-comparison.png", bbox_inches="tight")
+    plt.close(fig)
+
+
 if __name__ == "__main__":
+    if (HERE / "parkes-summary.json").exists():
+        observatory_figure()
     coarse_figure()
     if (HERE / "receiver-centers.json").exists():
         center_figure()

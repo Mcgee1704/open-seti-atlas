@@ -106,3 +106,29 @@ For channel 514 the twelve-pointing fine-resolution screen combines both receive
 ```bash
 .venv/bin/python "$run/twelve_pointings.py" --output "$out/twelve-pointings.json"
 ```
+
+## Intermittent lines
+
+A two-of-three screen relaxes the recurring-track rule. For each of 401 slow drift rates and 1024 frequency offsets the second-highest target score must reach six. Every reference veto (including adjacent bins) must stay at or below three. Repeat for all 20 ways to select three pointings from six. The genuine target assignment is 135, with the six scans numbered in time order. Reassignments are descriptive controls because time ordering and interference can break exchangeability. [Measurements](intermittent.json) · [Code](intermittent.py)
+
+```bash
+.venv/bin/python "$run/intermittent.py" --workers 2 --output "$out/intermittent.json"
+```
+
+## Moving-source prediction and the second observatory
+
+We interpolated five-minute JPL Horizons observer range rates (quantity 20, km/s) to the integration midpoints using site coordinates. For a stable emitter moving with 3I/ATLAS, the first-order prediction is `f_other = f_GBT × (1 − v_other/c) / (1 − v_GBT/c)`. Positive range rates are receding. The JPL solution and exact requests are in the ephemeris snapshot. This is a coarse-frequency hypothesis across epochs, subject to emitter motion relative to the comet, changes of emitted frequency, model error and instrumental resolution. [Horizons API](https://ssd-api.jpl.nasa.gov/doc/horizons.html) · [Green Bank coordinates](https://greenbankobservatory.org/about/telescopes/gbt/) · [Australia Telescope National Facility coordinates](https://www.narrabri.atnf.csiro.au/ods/ODS_API_doc.pdf)
+
+At Green Bank we sum standardized fine-resolution power along the single predicted drift for each frequency hypothesis. We record the maximum mean-target minus mean-reference contrast for each of the 20 choices of three target labels. Each maximum includes all 45 × 1024 frequencies, so the control receives the same search opportunity as the observed assignment. The label rank is descriptive.
+
+For Parkes we read spectrum plane zero of the intermediate HDF5 product (four stored planes, channel spacing 2 kHz, integration 1 s). We measure the original frequency and the predicted one with three integer-bin offsets, −1, 0 and +1. For each time row we compare log power with neighboring bins 3–16 channels away on both sides. A passing track requires excess of at least six robust units in 60% of valid integrations in all targets at one consistent offset, and no persistent reference excess at any tested offset. We also reverse the pointing roles. The sample mode reads rows 0–15, 144–159 and 272–287 of each 300-row pointing. Each window has its own SHA-256 digest. Program outputs identify URLs, banks, times, row indices and frequency predictions. This comparison does not provide an absolute flux limit.
+
+```bash
+PYTHONPATH=. .venv/bin/python "$run/parkes.py" --workers 3 --output "$out/parkes-sample.json"
+PYTHONPATH=. .venv/bin/python "$run/parkes.py" --workers 3 --all-rows --output "$out/parkes-full.json"
+.venv/bin/python "$run/comet_track.py" --output "$out/comet-track.json"
+```
+
+For the 12 September Murriyang session pass `--sources "$run/parkes-september-sources.json"`. We selected the six consecutive alternating target/reference pointings ending at scan start MJD 60930 + 20594/86400. Earlier setup exposures are outside this comparison. [September input list](parkes-september-sources.json)
+
+For input verification we independently retrieved all 45 wide Green Bank spectral windows and decoded the relevant samples using the standard HDF5 filter. All 45 matched both the wide and narrow SHA-256 values from the initial extraction. Across the nine published modes of `verify_lines.py` a rerun matched 300 candidate/experiment outputs. [Verification record](verification.json)

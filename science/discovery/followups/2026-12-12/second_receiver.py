@@ -88,19 +88,16 @@ def main():
             raise ValueError(f"Incomplete S-band cadence for {bank}")
         data = []
         seconds = []
+        reference_axis = None
         for scan, path in zip(scans, files):
             with h5py.File(path) as h:
                 d = h["data"]
                 power = d[:, 0, :]
                 first, step, dt, mjd = pipeline.axis(d)
-                if data and (first, step, dt, power.shape) != (
-                    fch1,
-                    foff,
-                    tsamp,
-                    data[0].shape,
-                ):
+                axis = (first, step, dt, power.shape)
+                if reference_axis is not None and axis != reference_axis:
                     raise ValueError("Mismatch in receiver axis")
-                fch1, foff, tsamp = first, step, dt
+                reference_axis = axis
                 expected_off = int(scan) % 2 == 0
                 if ("_OFF_" in path.name) != expected_off:
                     raise ValueError("Unexpected pointing order")
@@ -120,6 +117,7 @@ def main():
                     (mjd - epoch) * 86400 + (np.arange(len(power)) + 0.5) * dt
                 )
                 output["archive"][f"{bank}-{scan}"] = info
+        fch1, foff, _, _ = reference_axis
         for c in register["candidates"]:
             freq = c["frequency_mhz"]
             center = round((freq - fch1) / foff)

@@ -1,0 +1,24 @@
+[
+  {
+    "bank": "blc11",
+    "urls": [
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_18846_6704918083_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_19193_6704919406_3IATLAS_R_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_19543_6704920742_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_19893_6704922077_3IATLAS_R_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_20244_6704923416_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_20594_6704924751_3IATLAS_R_0001.0002.h5"
+    ]
+  },
+  {
+    "bank": "blc30",
+    "urls": [
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc30/guppi_60930_18846_6704918083_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc30/guppi_60930_19193_6704919406_3IATLAS_R_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc30/guppi_60930_19543_6704920742_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc30/guppi_60930_19893_6704922077_3IATLAS_R_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc30/guppi_60930_20244_6704923416_3IATLAS_S_0001.0002.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc30/guppi_60930_20594_6704924751_3IATLAS_R_0001.0002.h5"
+    ]
+  }
+]
