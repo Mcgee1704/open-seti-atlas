@@ -1,0 +1,3 @@
+## External check of the expanded C survey maximum
+
+The strongest C target event in the 512-window extension was Cs-b50-f26624, scan 0045, near 7354.906588 MHz, −0.10 Hz/s and six GBT integrations. Its other two GBT target scores stayed below the frozen threshold. Follow the candidate at a fixed received frequency in both simultaneous ATA beams, using July 8 indices 0, 8, 16, 24, 32, 40 and LoB.C0928. Use the same two-/three-integration duration, frequency tolerances and 80 control-frequency comparisons as for the independent C benchmark. The X survey maximum is outside this ATA survey and has strong counterparts in GBT reference scans.
