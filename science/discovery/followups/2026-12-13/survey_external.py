@@ -5,10 +5,26 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from urllib.request import urlopen
 from ata import Links, INDEX
+from ata_holdout import aggregate
 from ata_low import capture, analyze
 from recurrence import csv_events, load
 from search import write
 from summarize import table
+
+
+def write_pilot_tables(directory, rows):
+    summary, by_scan = aggregate(rows)
+    write(directory / "survey-ata-pilot.json", summary)
+    table(directory / "survey-ata-by-scan.csv", by_scan)
+    fields = ("best_at_lead", "rank_of_81", "scans")
+    write(
+        directory / "survey-ata-summary.json",
+        {
+            beam: {key: values[key] for key in fields}
+            for beam, values in summary.items()
+        },
+    )
+
 
 if __name__ == "__main__":
     a = argparse.ArgumentParser(description=__doc__)
@@ -57,23 +73,5 @@ if __name__ == "__main__":
             spectra[k].setdefault(s, {})[str(i)] = h
     rows = analyze(spectra, {key: (anchor, rate, dur)}, o.cache)
     table(o.dir / "survey-ata-events.csv", rows)
-    summary = {}
-    for i in (0, 1):
-        sel = [r for r in rows if r["target_beam"] == i]
-        best = {
-            off: max(
-                (r for r in sel if r["anchor_offset_bins"] == off),
-                key=lambda r: r["margin"],
-            )
-            for off in range(-480, 481, 12)
-        }
-        chosen = best[0]
-        summary[i] = dict(
-            best_at_lead=chosen,
-            rank_of_81=sum(
-                bool(x["margin"] >= chosen["margin"]) for x in best.values()
-            ),
-            scans=len(names[::8]),
-        )
-    write(o.dir / "survey-ata-summary.json", summary)
+    write_pilot_tables(o.dir, rows)
     write(o.dir / "survey-ata-samples.json", spectra)
