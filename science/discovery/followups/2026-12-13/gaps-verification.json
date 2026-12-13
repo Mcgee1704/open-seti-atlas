@@ -1,0 +1,76 @@
+{
+  "Ci": {
+    "window_id": "Ci-b36-f12288",
+    "scan": "0048",
+    "sha256": "6e137f4e4bb8dd76c5ace88424fb2275fc160b4388889af215ce556400a1f3c1",
+    "direct": {
+      "broad8": {
+        "score": 4.504178525091268,
+        "start_row": 0,
+        "duration_rows": 8,
+        "offset_bin_at_scan_midpoint": -68.0,
+        "rate_hz_s": 1.85
+      },
+      "best6of8": {
+        "score": 5.072946418322222,
+        "start_row": 0,
+        "duration_rows": 8,
+        "offset_bin_at_scan_midpoint": -67.5,
+        "rate_hz_s": 1.85
+      }
+    },
+    "native": {
+      "broad8": {
+        "score": 4.504178525091268,
+        "start_row": 0,
+        "duration_rows": 8,
+        "offset_bin_at_scan_midpoint": -68.0,
+        "rate_hz_s": 1.85
+      },
+      "best6of8": {
+        "score": 5.072946418322222,
+        "start_row": 0,
+        "duration_rows": 8,
+        "offset_bin_at_scan_midpoint": -67.5,
+        "rate_hz_s": 1.85
+      }
+    }
+  },
+  "Xi": {
+    "window_id": "Xi-b36-f12288",
+    "scan": "0064",
+    "sha256": "9eeffe688e762c02c609a0287904064be1bac6f609c19a85972db4a8441afcd9",
+    "direct": {
+      "broad8": {
+        "score": 4.328440611677577,
+        "start_row": 25,
+        "duration_rows": 8,
+        "offset_bin_at_scan_midpoint": -399.0,
+        "rate_hz_s": 1.4
+      },
+      "best6of8": {
+        "score": 4.7289491407373925,
+        "start_row": 9,
+        "duration_rows": 8,
+        "offset_bin_at_scan_midpoint": -421.0,
+        "rate_hz_s": 0.05
+      }
+    },
+    "native": {
+      "broad8": {
+        "score": 4.328440611677575,
+        "start_row": 25,
+        "duration_rows": 8,
+        "offset_bin_at_scan_midpoint": -399.0,
+        "rate_hz_s": 1.4
+      },
+      "best6of8": {
+        "score": 4.7289491407373925,
+        "start_row": 9,
+        "duration_rows": 8,
+        "offset_bin_at_scan_midpoint": -421.0,
+        "rate_hz_s": 0.05
+      }
+    }
+  }
+}

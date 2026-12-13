@@ -4,7 +4,7 @@ import argparse
 from pathlib import Path
 import h5py
 import numpy as np
-from search import MID, OFFSETS, EXPANDED, HERE, read, write, file_digest, normalize
+from search import OFFSETS, EXPANDED, HERE, read, write, file_digest, normalize
 from matched import kernel, detect_shape
 from parkes import ArchiveFile
 

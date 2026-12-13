@@ -1,7 +1,7 @@
 """Reobserve the 45 registered windows at fine resolution in a later receiver."""
 
 import argparse
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 import http.client
 from pathlib import Path
 from urllib.parse import urlparse
@@ -13,18 +13,15 @@ from search import OLD, read, write, file_digest, detect
 from matched import detect_shape
 
 sys.path.insert(0, str(OLD))
-from parkes import ArchiveFile
+from remote import ResilientArchive as ArchiveFile
+from sparse_reads import get_windows
 from archive_windows import (
-    read_prefix,
-    decode_window,
-    GROUP_BYTES,
     GROUP_FLOATS,
-    LZ4_BOUND,
 )
 
 
 def task(args):
-    url, bank, keys, cache, lib = args
+    url, bank, keys, cache, lib, readers = args
     scan = url.split(".rawspec")[0][-4:]
     uri = urlparse(url)
     dest = cache / (bank + "-" + scan + ".json")
@@ -44,6 +41,11 @@ def task(args):
             chunk=list(d.chunks),
             **{k: float(d.attrs[k]) for k in ("tstart", "tsamp", "fch1", "foff")},
         )
+        expected = Path(__file__).with_name("s-headers.json")
+        if expected.exists() and read(expected)[bank + "-" + scan] != header:
+            raise ValueError("Archive identity changed")
+        if d._filters.get("32008", ())[-1:] != (2,):
+            raise ValueError("Expected bitshuffle/LZ4")
         entries = {}
         for key in keys:
             f = regs[key]["frequency_mhz"]
@@ -53,65 +55,69 @@ def task(args):
                 raise ValueError(key)
             entries.setdefault(b, {})[key] = c
         idx = {}
-        for b in entries:
+        for b, centers in entries.items():
+            if all(k in saved for k in centers):
+                continue
             for t in range(nt):
                 v = d.id.get_chunk_info_by_coord((t, 0, b * width))
                 if v.filter_mask:
                     raise ValueError((b, t))
                 idx[b, t] = v.byte_offset, v.size
-    conn = http.client.HTTPSConnection(uri.netloc, timeout=35)
-    try:
-        with h5py.File.in_memory() as mem:
-            scratch = mem.create_dataset(
-                "group",
-                (GROUP_FLOATS,),
-                chunks=(GROUP_FLOATS,),
-                dtype="<f4",
-                **hdf5plugin.Bitshuffle(nelems=GROUP_FLOATS, cname="lz4"),
-            )
-            for b, centers in sorted(
-                entries.items(), key=lambda kv: max(kv[1].values())
-            ):
-                if all(k in saved for k in centers):
-                    continue
-                cubes = {k: np.empty((nt, 1801), dtype="<f4") for k in centers}
-                nbytes = 12 + ((max(centers.values()) + 900) // GROUP_FLOATS + 1) * (
-                    4 + LZ4_BOUND
-                )
-                for t in range(nt):
-                    offset, size = idx[b, t]
-                    for attempt in range(3):
-                        try:
-                            packet = read_prefix(
-                                conn, uri.path, header, offset, min(size, nbytes)
-                            )
-                            break
-                        except (OSError, http.client.HTTPException):
-                            conn.close()
-                            if attempt == 2:
-                                raise
-                    for k, c in centers.items():
-                        cubes[k][t] = decode_window(
-                            packet, width, c - 900, c + 901, scratch
+    with ThreadPoolExecutor(readers) as pool:
+        for b, centers in sorted(
+            entries.items(),
+            key=lambda kv: min(max(kv[1].values()), width - min(kv[1].values())),
+        ):
+            if all(k in saved for k in centers):
+                continue
+            cubes = {k: np.empty((nt, 1801), dtype="<f4") for k in centers}
+            locations = [(c - 900, c + 901) for c in centers.values()]
+
+            def read_rows(first):
+                conn = http.client.HTTPSConnection(uri.netloc, timeout=35)
+                try:
+                    with h5py.File.in_memory() as mem:
+                        scratch = mem.create_dataset(
+                            "group",
+                            (GROUP_FLOATS,),
+                            chunks=(GROUP_FLOATS,),
+                            dtype="<f4",
+                            **hdf5plugin.Bitshuffle(nelems=GROUP_FLOATS, cname="lz4"),
                         )
-                for k, z in cubes.items():
-                    cachefile = cache / (scan + "-" + k + ".npy")
-                    np.save(cachefile, z, allow_pickle=False)
-                    dt = header["tsamp"]
-                    df = header["foff"] * 1e6
-                    fits = detect(z, df, dt)
-                    fits["shape"] = detect_shape(z, df, dt, lib)
-                    ch = b * width + centers[k]
-                    saved[k] = dict(
-                        sha256=file_digest(z),
-                        fine_channel=ch,
-                        center_mhz=header["fch1"] + ch * header["foff"],
-                        fits=fits,
-                    )
-                write(dest, saved)
-                print(bank, scan, len(saved), len(keys), flush=True)
-    finally:
-        conn.close()
+                        for t in range(first, nt, readers):
+                            offset, size = idx[b, t]
+                            arrays, _ = get_windows(
+                                conn,
+                                uri.path,
+                                header,
+                                offset,
+                                size,
+                                width,
+                                locations,
+                                scratch,
+                            )
+                            for k, arr in zip(centers, arrays):
+                                cubes[k][t] = arr
+                finally:
+                    conn.close()
+
+            list(pool.map(read_rows, range(readers)))
+            for k, z in cubes.items():
+                cachefile = cache / (scan + "-" + k + ".npy")
+                np.save(cachefile, z, allow_pickle=False)
+                dt = header["tsamp"]
+                df = header["foff"] * 1e6
+                fits = detect(z, df, dt)
+                fits["shape"] = detect_shape(z, df, dt, lib)
+                ch = b * width + centers[k]
+                saved[k] = dict(
+                    sha256=file_digest(z),
+                    fine_channel=ch,
+                    center_mhz=header["fch1"] + ch * header["foff"],
+                    fits=fits,
+                )
+            write(dest, saved)
+            print(bank, scan, len(saved), len(keys), flush=True)
     return bank + "-" + scan, dict(header=header, windows=saved)
 
 
@@ -121,6 +127,7 @@ if __name__ == "__main__":
     a.add_argument("--library", type=Path, required=True)
     a.add_argument("--output", type=Path, required=True)
     a.add_argument("--workers", type=int, default=6)
+    a.add_argument("--row-readers", type=int, default=3, choices=range(1, 9))
     opt = a.parse_args()
     opt.cache.mkdir(exist_ok=True, parents=True)
     s = read(OLD / "second-receiver.json")
@@ -135,6 +142,7 @@ if __name__ == "__main__":
                 keys,
                 opt.cache,
                 opt.library,
+                opt.row_readers,
             )
         )
     # Interleave recorder banks to avoid delaying partial cadence coverage.

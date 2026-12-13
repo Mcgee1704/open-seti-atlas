@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "target": "3I/ATLAS",
+  "independently_confirmed_extraterrestrial_signal": false,
+  "original_window_assessments": {
+    "followup_incomplete": 23,
+    "no_target_only_repeat_above_gate": 22
+  },
+  "eligible_target_crossings": 243,
+  "eligible_event_clusters": 241,
+  "new_lead_assessments": {
+    "reference_counterpart": 21,
+    "repeat_lead_requires_independent_observation": 8,
+    "single_pointing_unconfirmed": 214
+  },
+  "post_carrier_assessments": {
+    "reference_counterpart": 21,
+    "shared_reference_carrier_low_priority": 8,
+    "single_pointing_unconfirmed": 214
+  },
+  "candidate_table": "candidate-review.csv",
+  "new_event_table": "new-leads.csv",
+  "rules": {
+    "retain_for_independent_repeat": "Original L shape maximum and an external target forced fit exceed their corresponding full-window thresholds; external references stay below. Repeatability is not an origin identification.",
+    "followup_incomplete": "Some planned complete six-pointing comparisons are pending. Empty fields denote missing tests.",
+    "single_pointing_unconfirmed": "Other two targets and three references do not exceed the blind threshold at the fitted event frequency and drift."
+  }
+}

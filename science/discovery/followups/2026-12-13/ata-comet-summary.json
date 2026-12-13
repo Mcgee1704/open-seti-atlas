@@ -1,0 +1,39 @@
+{
+  "beam_results": {
+    "0": {
+      "best_at_lead": {
+        "scan": "fil_60864_24320_64779724_JPLH_ATLAS_0001",
+        "target_beam": 0,
+        "anchor_offset_bins": 0,
+        "duration_rows": 3,
+        "start_row": 16,
+        "adjustment_bin": -2,
+        "on_score": 2.9991152952796654,
+        "simultaneous_off_score": -0.45868962270065344,
+        "margin": 2.9991152952796654
+      },
+      "rank_of_81": 23,
+      "scans": 6
+    },
+    "1": {
+      "best_at_lead": {
+        "scan": "fil_60864_21091_64582641_JPLH_ATLAS_0001",
+        "target_beam": 1,
+        "anchor_offset_bins": 0,
+        "duration_rows": 2,
+        "start_row": 3,
+        "adjustment_bin": -1,
+        "on_score": 2.262824231063171,
+        "simultaneous_off_score": -0.6648048371983453,
+        "margin": 2.262824231063171
+      },
+      "rank_of_81": 66,
+      "scans": 6
+    }
+  },
+  "radial_relativistic_minus_first_order_hz": [
+    89.39312556321966,
+    91.55591942544561
+  ],
+  "note": "The comparison changes only the longitudinal radial Doppler factor; both predictions omit transverse and gravitational shifts."
+}

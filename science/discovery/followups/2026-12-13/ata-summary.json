@@ -1,0 +1,34 @@
+{
+  "0": {
+    "best_at_lead": {
+      "scan": "fil_60864_20284_64533386_JPLH_ATLAS_0001",
+      "target_beam": 0,
+      "anchor_offset_bins": 0,
+      "duration_rows": 2,
+      "start_row": 0,
+      "adjustment_bin": 2,
+      "on_score": 4.120745377512708,
+      "simultaneous_off_score": 0.631113791888239,
+      "margin": 3.4896315856244686
+    },
+    "rank_of_81": 32,
+    "scans": 41,
+    "beam_seconds": 13069.451263999998
+  },
+  "1": {
+    "best_at_lead": {
+      "scan": "fil_60864_32822_65298645_JPLH_ATLAS_0001",
+      "target_beam": 1,
+      "anchor_offset_bins": 0,
+      "duration_rows": 2,
+      "start_row": 17,
+      "adjustment_bin": 0,
+      "on_score": 3.1631286176851914,
+      "simultaneous_off_score": -0.4554328617216593,
+      "margin": 3.1631286176851914
+    },
+    "rank_of_81": 67,
+    "scans": 41,
+    "beam_seconds": 13069.451263999998
+  }
+}

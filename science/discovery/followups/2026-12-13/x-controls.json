@@ -1,0 +1,114 @@
+{
+  "Xs-b18-f26624": {
+    "event_ids": [
+      "OSA-GBT-61027-blc25-0061-b18-f26624-shape",
+      "OSA-GBT-61027-blc25-0063-b18-f26624-shape"
+    ],
+    "anchor_mhz": 11386.154585271199,
+    "reference_ranks": [
+      1,
+      1,
+      1
+    ],
+    "target_ranks": [
+      1,
+      1,
+      1
+    ],
+    "reference_score": [
+      5.876837491989136,
+      17.714333057403564,
+      5.124866485595703
+    ],
+    "target_score": [
+      7.803078532218933,
+      17.798846125602722,
+      22.348190546035767
+    ],
+    "status": "persistent_feature_in_all_three_references"
+  },
+  "Xs-b30-f16384": {
+    "event_ids": [
+      "OSA-GBT-61027-blc25-0063-b30-f16384-shape",
+      "OSA-GBT-61027-blc25-0065-b30-f16384-shape"
+    ],
+    "anchor_mhz": 11351.028851699084,
+    "reference_ranks": [
+      37,
+      1,
+      1
+    ],
+    "target_ranks": [
+      19,
+      1,
+      1
+    ],
+    "reference_score": [
+      0.6275980025529861,
+      16.183958292007446,
+      2.831402949988842
+    ],
+    "target_score": [
+      0.8242194950580597,
+      14.351495683193207,
+      9.119986444711685
+    ],
+    "status": "persistent_feature_in_two_references"
+  },
+  "Xs-b38-f3072": {
+    "event_ids": [
+      "OSA-GBT-61027-blc25-0063-b38-f3072-shape",
+      "OSA-GBT-61027-blc25-0065-b38-f3072-shape"
+    ],
+    "anchor_mhz": 11327.627531423557,
+    "reference_ranks": [
+      77,
+      1,
+      1
+    ],
+    "target_ranks": [
+      9,
+      1,
+      1
+    ],
+    "reference_score": [
+      -0.2068525180220604,
+      17.264445781707764,
+      2.0909233540296555
+    ],
+    "target_score": [
+      1.363733910024166,
+      13.300212144851685,
+      9.73931884765625
+    ],
+    "status": "persistent_feature_in_two_references"
+  },
+  "Xs-b38-f12288": {
+    "event_ids": [
+      "OSA-GBT-61027-blc25-0063-b38-f12288-shape",
+      "OSA-GBT-61027-blc25-0065-b38-f12288-shape"
+    ],
+    "anchor_mhz": 11327.60239765048,
+    "reference_ranks": [
+      30,
+      1,
+      2
+    ],
+    "target_ranks": [
+      19,
+      1,
+      1
+    ],
+    "reference_score": [
+      0.6972308459226042,
+      26.3875572681427,
+      2.0636525750160217
+    ],
+    "target_score": [
+      0.8281985744833946,
+      16.769556760787964,
+      16.09885549545288
+    ],
+    "status": "persistent_feature_in_two_references"
+  }
+}

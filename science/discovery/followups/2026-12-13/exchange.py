@@ -4,7 +4,6 @@ import argparse
 from concurrent.futures import ProcessPoolExecutor
 from itertools import combinations, product
 from pathlib import Path
-import numpy as np
 from search import MID, write
 from recurrence import csv_events, load, series, forced
 from summarize import table

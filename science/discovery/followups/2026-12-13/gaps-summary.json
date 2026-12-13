@@ -1,0 +1,830 @@
+{
+  "Cs": {
+    "frozen_first_OFF": {
+      "shape": {
+        "threshold": 5.478943796036925,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "test_OFF": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "ON": {
+          "count": 7,
+          "total": 192,
+          "fraction": 0.036458333333333336,
+          "wilson95_descriptive": [
+            0.0177706464793577,
+            0.07333089546794835
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 1,
+            "total": 64,
+            "fraction": 0.015625,
+            "wilson95_descriptive": [
+              0.0027635418927853816,
+              0.08334101684786545
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 20,
+            "total": 64,
+            "fraction": 0.3125,
+            "wilson95_descriptive": [
+              0.2123106647207225,
+              0.43392335801759396
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 45,
+            "total": 64,
+            "fraction": 0.703125,
+            "wilson95_descriptive": [
+              0.5822979879708777,
+              0.8009484873959462
+            ]
+          },
+          "ideal_amp6": {
+            "count": 63,
+            "total": 64,
+            "fraction": 0.984375,
+            "wilson95_descriptive": [
+              0.9166589831521346,
+              0.9972364581072146
+            ]
+          }
+        }
+      },
+      "broad8": {
+        "threshold": 5.022913154745581,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "test_OFF": {
+          "count": 4,
+          "total": 128,
+          "fraction": 0.03125,
+          "wilson95_descriptive": [
+            0.012218265160201025,
+            0.07759763176458577
+          ]
+        },
+        "ON": {
+          "count": 6,
+          "total": 192,
+          "fraction": 0.03125,
+          "wilson95_descriptive": [
+            0.014399282157170668,
+            0.06648991756482421
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 2,
+            "total": 64,
+            "fraction": 0.03125,
+            "wilson95_descriptive": [
+              0.008612138268632274,
+              0.10697291857715885
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 25,
+            "total": 64,
+            "fraction": 0.390625,
+            "wilson95_descriptive": [
+              0.2805556911069803,
+              0.5130808221570375
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 54,
+            "total": 64,
+            "fraction": 0.84375,
+            "wilson95_descriptive": [
+              0.7357193812939596,
+              0.9128515770191269
+            ]
+          },
+          "ideal_amp6": {
+            "count": 64,
+            "total": 64,
+            "fraction": 1.0,
+            "wilson95_descriptive": [
+              0.9433759393644894,
+              1.0
+            ]
+          }
+        }
+      },
+      "best6of8": {
+        "threshold": 5.425254945986431,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "test_OFF": {
+          "count": 9,
+          "total": 128,
+          "fraction": 0.0703125,
+          "wilson95_descriptive": [
+            0.03742976812156145,
+            0.1282348040594931
+          ]
+        },
+        "ON": {
+          "count": 17,
+          "total": 192,
+          "fraction": 0.08854166666666667,
+          "wilson95_descriptive": [
+            0.0560154331019374,
+            0.13720953109848033
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 7,
+            "total": 64,
+            "fraction": 0.109375,
+            "wilson95_descriptive": [
+              0.05400113314972993,
+              0.20898641422176267
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 42,
+            "total": 64,
+            "fraction": 0.65625,
+            "wilson95_descriptive": [
+              0.5340364011187879,
+              0.7607685799326149
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 62,
+            "total": 64,
+            "fraction": 0.96875,
+            "wilson95_descriptive": [
+              0.8930270814228412,
+              0.9913878617313676
+            ]
+          },
+          "ideal_amp6": {
+            "count": 63,
+            "total": 64,
+            "fraction": 0.984375,
+            "wilson95_descriptive": [
+              0.9166589831521346,
+              0.9972364581072146
+            ]
+          }
+        }
+      }
+    },
+    "equal_6_of_128": {
+      "shape": {
+        "threshold": 5.478512809063363,
+        "calibration": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "test_OFF": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "ON": {
+          "count": 7,
+          "total": 192,
+          "fraction": 0.036458333333333336,
+          "wilson95_descriptive": [
+            0.0177706464793577,
+            0.07333089546794835
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 1,
+            "total": 64,
+            "fraction": 0.015625,
+            "wilson95_descriptive": [
+              0.0027635418927853816,
+              0.08334101684786545
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 20,
+            "total": 64,
+            "fraction": 0.3125,
+            "wilson95_descriptive": [
+              0.2123106647207225,
+              0.43392335801759396
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 45,
+            "total": 64,
+            "fraction": 0.703125,
+            "wilson95_descriptive": [
+              0.5822979879708777,
+              0.8009484873959462
+            ]
+          },
+          "ideal_amp6": {
+            "count": 63,
+            "total": 64,
+            "fraction": 0.984375,
+            "wilson95_descriptive": [
+              0.9166589831521346,
+              0.9972364581072146
+            ]
+          }
+        }
+      },
+      "broad8": {
+        "threshold": 4.8903502969720885,
+        "calibration": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "test_OFF": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "ON": {
+          "count": 11,
+          "total": 192,
+          "fraction": 0.057291666666666664,
+          "wilson95_descriptive": [
+            0.03228852722031088,
+            0.09966238362823983
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 3,
+            "total": 64,
+            "fraction": 0.046875,
+            "wilson95_descriptive": [
+              0.016069016661225302,
+              0.1289965382897061
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 29,
+            "total": 64,
+            "fraction": 0.453125,
+            "wilson95_descriptive": [
+              0.3372944769635036,
+              0.5742640287210753
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 54,
+            "total": 64,
+            "fraction": 0.84375,
+            "wilson95_descriptive": [
+              0.7357193812939596,
+              0.9128515770191269
+            ]
+          },
+          "ideal_amp6": {
+            "count": 64,
+            "total": 64,
+            "fraction": 1.0,
+            "wilson95_descriptive": [
+              0.9433759393644894,
+              1.0
+            ]
+          }
+        }
+      },
+      "best6of8": {
+        "threshold": 5.4884490515634585,
+        "calibration": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "test_OFF": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "ON": {
+          "count": 16,
+          "total": 192,
+          "fraction": 0.08333333333333333,
+          "wilson95_descriptive": [
+            0.051943995580800734,
+            0.1310686263943058
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 7,
+            "total": 64,
+            "fraction": 0.109375,
+            "wilson95_descriptive": [
+              0.05400113314972993,
+              0.20898641422176267
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 41,
+            "total": 64,
+            "fraction": 0.640625,
+            "wilson95_descriptive": [
+              0.5182085051234868,
+              0.7471159778227758
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 62,
+            "total": 64,
+            "fraction": 0.96875,
+            "wilson95_descriptive": [
+              0.8930270814228412,
+              0.9913878617313676
+            ]
+          },
+          "ideal_amp6": {
+            "count": 63,
+            "total": 64,
+            "fraction": 0.984375,
+            "wilson95_descriptive": [
+              0.9166589831521346,
+              0.9972364581072146
+            ]
+          }
+        }
+      }
+    }
+  },
+  "Xs": {
+    "frozen_first_OFF": {
+      "shape": {
+        "threshold": 5.569729813468499,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "test_OFF": {
+          "count": 11,
+          "total": 128,
+          "fraction": 0.0859375,
+          "wilson95_descriptive": [
+            0.048663131155736394,
+            0.14734091112782527
+          ]
+        },
+        "ON": {
+          "count": 20,
+          "total": 192,
+          "fraction": 0.10416666666666667,
+          "wilson95_descriptive": [
+            0.0684489157376627,
+            0.15541307513868852
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 1,
+            "total": 64,
+            "fraction": 0.015625,
+            "wilson95_descriptive": [
+              0.0027635418927853816,
+              0.08334101684786545
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 10,
+            "total": 64,
+            "fraction": 0.15625,
+            "wilson95_descriptive": [
+              0.08714842298087311,
+              0.26428061870604036
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 32,
+            "total": 64,
+            "fraction": 0.5,
+            "wilson95_descriptive": [
+              0.3810209465541197,
+              0.6189790534458803
+            ]
+          },
+          "ideal_amp6": {
+            "count": 61,
+            "total": 64,
+            "fraction": 0.953125,
+            "wilson95_descriptive": [
+              0.8710034617102939,
+              0.9839309833387747
+            ]
+          }
+        }
+      },
+      "broad8": {
+        "threshold": 5.293554860958973,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "test_OFF": {
+          "count": 7,
+          "total": 128,
+          "fraction": 0.0546875,
+          "wilson95_descriptive": [
+            0.026740201235183503,
+            0.10858490084336395
+          ]
+        },
+        "ON": {
+          "count": 11,
+          "total": 192,
+          "fraction": 0.057291666666666664,
+          "wilson95_descriptive": [
+            0.03228852722031088,
+            0.09966238362823983
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 2,
+            "total": 64,
+            "fraction": 0.03125,
+            "wilson95_descriptive": [
+              0.008612138268632274,
+              0.10697291857715885
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 18,
+            "total": 64,
+            "fraction": 0.28125,
+            "wilson95_descriptive": [
+              0.18593372270957867,
+              0.40133930381845717
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 49,
+            "total": 64,
+            "fraction": 0.765625,
+            "wilson95_descriptive": [
+              0.6486674231755662,
+              0.8525010446118186
+            ]
+          },
+          "ideal_amp6": {
+            "count": 63,
+            "total": 64,
+            "fraction": 0.984375,
+            "wilson95_descriptive": [
+              0.9166589831521346,
+              0.9972364581072146
+            ]
+          }
+        }
+      },
+      "best6of8": {
+        "threshold": 5.738139662755274,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "test_OFF": {
+          "count": 7,
+          "total": 128,
+          "fraction": 0.0546875,
+          "wilson95_descriptive": [
+            0.026740201235183503,
+            0.10858490084336395
+          ]
+        },
+        "ON": {
+          "count": 10,
+          "total": 192,
+          "fraction": 0.052083333333333336,
+          "wilson95_descriptive": [
+            0.028533458182788338,
+            0.09320511044045122
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 1,
+            "total": 64,
+            "fraction": 0.015625,
+            "wilson95_descriptive": [
+              0.0027635418927853816,
+              0.08334101684786545
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 27,
+            "total": 64,
+            "fraction": 0.421875,
+            "wilson95_descriptive": [
+              0.30869782393295747,
+              0.5438996855413409
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 59,
+            "total": 64,
+            "fraction": 0.921875,
+            "wilson95_descriptive": [
+              0.8298046255332168,
+              0.9661688233055712
+            ]
+          },
+          "ideal_amp6": {
+            "count": 57,
+            "total": 64,
+            "fraction": 0.890625,
+            "wilson95_descriptive": [
+              0.7910135857782373,
+              0.94599886685027
+            ]
+          }
+        }
+      }
+    },
+    "equal_6_of_128": {
+      "shape": {
+        "threshold": 7.066167594648359,
+        "calibration": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "test_OFF": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "ON": {
+          "count": 9,
+          "total": 192,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.024854233318112477,
+            0.0866719930798159
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 0,
+            "total": 64,
+            "fraction": 0.0,
+            "wilson95_descriptive": [
+              0.0,
+              0.05662406063551054
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 0,
+            "total": 64,
+            "fraction": 0.0,
+            "wilson95_descriptive": [
+              0.0,
+              0.05662406063551054
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 7,
+            "total": 64,
+            "fraction": 0.109375,
+            "wilson95_descriptive": [
+              0.05400113314972993,
+              0.20898641422176267
+            ]
+          },
+          "ideal_amp6": {
+            "count": 51,
+            "total": 64,
+            "fraction": 0.796875,
+            "wilson95_descriptive": [
+              0.6828636416947513,
+              0.8772658223029142
+            ]
+          }
+        }
+      },
+      "broad8": {
+        "threshold": 5.397607384385203,
+        "calibration": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "test_OFF": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "ON": {
+          "count": 10,
+          "total": 192,
+          "fraction": 0.052083333333333336,
+          "wilson95_descriptive": [
+            0.028533458182788338,
+            0.09320511044045122
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 0,
+            "total": 64,
+            "fraction": 0.0,
+            "wilson95_descriptive": [
+              0.0,
+              0.05662406063551054
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 15,
+            "total": 64,
+            "fraction": 0.234375,
+            "wilson95_descriptive": [
+              0.14749895538818128,
+              0.35133257682443364
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 48,
+            "total": 64,
+            "fraction": 0.75,
+            "wilson95_descriptive": [
+              0.6318372344143515,
+              0.8398507352678932
+            ]
+          },
+          "ideal_amp6": {
+            "count": 63,
+            "total": 64,
+            "fraction": 0.984375,
+            "wilson95_descriptive": [
+              0.9166589831521346,
+              0.9972364581072146
+            ]
+          }
+        }
+      },
+      "best6of8": {
+        "threshold": 6.056970312059995,
+        "calibration": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "test_OFF": {
+          "count": 6,
+          "total": 128,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.021657844045171855,
+            0.09849752298212205
+          ]
+        },
+        "ON": {
+          "count": 10,
+          "total": 192,
+          "fraction": 0.052083333333333336,
+          "wilson95_descriptive": [
+            0.028533458182788338,
+            0.09320511044045122
+          ]
+        },
+        "recovery": {
+          "interrupted_amp4": {
+            "count": 0,
+            "total": 64,
+            "fraction": 0.0,
+            "wilson95_descriptive": [
+              0.0,
+              0.05662406063551054
+            ]
+          },
+          "interrupted_amp6": {
+            "count": 18,
+            "total": 64,
+            "fraction": 0.28125,
+            "wilson95_descriptive": [
+              0.18593372270957867,
+              0.40133930381845717
+            ]
+          },
+          "interrupted_amp8": {
+            "count": 55,
+            "total": 64,
+            "fraction": 0.859375,
+            "wilson95_descriptive": [
+              0.753837181611304,
+              0.9242142748069228
+            ]
+          },
+          "ideal_amp6": {
+            "count": 55,
+            "total": 64,
+            "fraction": 0.859375,
+            "wilson95_descriptive": [
+              0.753837181611304,
+              0.9242142748069228
+            ]
+          }
+        }
+      }
+    }
+  }
+}

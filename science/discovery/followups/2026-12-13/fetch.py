@@ -18,7 +18,6 @@ from archive_windows import (
     read_prefix,
     decode_window,
     LZ4_BOUND,
-    GROUP_BYTES,
     GROUP_FLOATS,
 )
 from lines import file_digest

@@ -5,7 +5,6 @@ from collections import defaultdict
 import csv
 import math
 from pathlib import Path
-import numpy as np
 from search import read, write
 
 
@@ -21,7 +20,7 @@ def interval(k, n):
 
 
 def count(flags):
-    k = sum(flags)
+    k = sum(bool(v) for v in flags)
     n = len(flags)
     return dict(count=k, total=n, fraction=k / n, wilson95_descriptive=interval(k, n))
 

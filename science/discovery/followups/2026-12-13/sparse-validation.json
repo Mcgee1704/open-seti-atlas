@@ -1,0 +1,126 @@
+{
+  "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc25_guppi_61027_21817_DIAG_3I_ATLAS_0029.rawspec.0000.h5": [
+    {
+      "t": 0,
+      "block": 2,
+      "centers": [
+        31457,
+        35553
+      ],
+      "direction": "prefix",
+      "main_slice_sha256": "c1d2227563c06c9fcc8821eb011ff4f7ee74fa61043883cc661c521f23c5fefd"
+    },
+    {
+      "t": 0,
+      "block": 2,
+      "centers": [
+        608174,
+        612270
+      ],
+      "direction": "suffix",
+      "main_slice_sha256": "2a4bb3a2334984ddfdeae6e62465a2e63462279b5600ade7adf6f811a7ea22a2"
+    },
+    {
+      "t": 0,
+      "block": 2,
+      "centers": [
+        1006632,
+        1010728
+      ],
+      "direction": "suffix",
+      "main_slice_sha256": "e43233309c920db7a724911e0d3b7c2665fcd3b77e42d3f7c1cec209f262aa20"
+    },
+    {
+      "t": 48,
+      "block": 12,
+      "centers": [
+        31457,
+        35553
+      ],
+      "direction": "prefix",
+      "main_slice_sha256": "ba18408e2e7729f260c09e96d5aba74316d54ada48fd2066b881e0709076337e"
+    },
+    {
+      "t": 48,
+      "block": 12,
+      "centers": [
+        608174,
+        612270
+      ],
+      "direction": "suffix",
+      "main_slice_sha256": "5ecb168af750e5a233ac3060b09cf9834f030f67f1375052864170166ea37809"
+    },
+    {
+      "t": 48,
+      "block": 12,
+      "centers": [
+        1006632,
+        1010728
+      ],
+      "direction": "suffix",
+      "main_slice_sha256": "09014e77c39c595f76206edbc215c646466d874714d48c54816562cd668f22bd"
+    }
+  ],
+  "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc11/guppi_60953_19456_6712500976_3IATLAS_S_0001.0000.h5": [
+    {
+      "t": 0,
+      "block": 2,
+      "centers": [
+        31457,
+        35553
+      ],
+      "direction": "prefix",
+      "main_slice_sha256": "f90cdd5f17be1d30d353447899f91e56e68f82a73d6347581584935bf742d438"
+    },
+    {
+      "t": 0,
+      "block": 2,
+      "centers": [
+        608174,
+        612270
+      ],
+      "direction": "suffix",
+      "main_slice_sha256": "0d6a520c3fe4491ed3bb82846176eacf8272d393033e1de131b8bb01c763bc21"
+    },
+    {
+      "t": 0,
+      "block": 2,
+      "centers": [
+        1006632,
+        1010728
+      ],
+      "direction": "suffix",
+      "main_slice_sha256": "773c4ceb424a3c85b341ebc51db14fcdfffe80feb5afc6c7a89272a6bab322f5"
+    },
+    {
+      "t": 19,
+      "block": 12,
+      "centers": [
+        31457,
+        35553
+      ],
+      "direction": "prefix",
+      "main_slice_sha256": "518bb7cf9a786bfee54989e789660da15d666fa4020a9529efa19bc4afbe3bfb"
+    },
+    {
+      "t": 19,
+      "block": 12,
+      "centers": [
+        608174,
+        612270
+      ],
+      "direction": "prefix",
+      "main_slice_sha256": "ea5e1d8cf13a2a729a88d2f571e7d5f0a61899637a0c9aea396076857c48a75b"
+    },
+    {
+      "t": 19,
+      "block": 12,
+      "centers": [
+        1006632,
+        1010728
+      ],
+      "direction": "suffix",
+      "main_slice_sha256": "8d10c719b764734beacbbf5e434116f54771f0440176a880435a8026a90ddceb"
+    }
+  ]
+}

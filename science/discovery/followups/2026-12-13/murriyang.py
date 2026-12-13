@@ -8,7 +8,9 @@ import hdf5plugin
 import numpy as np
 from search import OLD, read, write, file_digest, detect
 from matched import detect_shape
-from parkes import ArchiveFile, C_KM_S
+from parkes import C_KM_S
+from remote import ResilientArchive as ArchiveFile
+from sparse_reads import get_windows, GROUP_FLOATS
 
 
 def velocity(ephem, day, mjd):
@@ -25,7 +27,11 @@ def scan(task):
     lines = read(OLD / "lines.json")
     ephem = read(OLD / "ephemeris.json")
     vg = velocity(ephem, "2025-12-18", lines["frequency_epoch_mjd"])
-    with ArchiveFile(url) as remote, h5py.File(remote) as h:
+    with (
+        ArchiveFile(url) as remote,
+        h5py.File(remote) as h,
+        h5py.File.in_memory() as mem,
+    ):
         d = h["data"]
         n, planes, width = d.shape
         hd = {k: float(d.attrs[k]) for k in ("tstart", "tsamp", "fch1", "foff")}
@@ -39,6 +45,17 @@ def scan(task):
         if hd["role"] != ("ON" if index % 2 == 1 else "OFF") or planes != 1 or n != 20:
             raise ValueError(hd)
         vp = velocity(ephem, "2025-10-05", hd["tstart"] + n * 0.5 * hd["tsamp"] / 86400)
+        if dest.exists() and read(dest)["header"] != hd:
+            raise ValueError("Archive identity changed")
+        if d._filters.get("32008", ())[-1:] != (2,) or d.chunks[:2] != (1, 1):
+            raise ValueError("Unexpected Parkes encoding")
+        scratch = mem.create_dataset(
+            "group",
+            (GROUP_FLOATS,),
+            chunks=(GROUP_FLOATS,),
+            dtype="<f4",
+            **hdf5plugin.Bitshuffle(nelems=GROUP_FLOATS, cname="lz4"),
+        )
         groups = {}
         out = read(dest)["windows"] if dest.exists() else {}
         for key, info in lines["candidates"].items():
@@ -56,15 +73,42 @@ def scan(task):
                 groups.setdefault(channel // d.chunks[-1], []).append(
                     (name, channel, mhz)
                 )
-        for b, entries in sorted(groups.items()):
-            # Read the enclosing channel range only once per row for all nearby hypotheses.
-            lo = min(channel for _, channel, _ in entries) - 900
-            hi = max(channel for _, channel, _ in entries) + 901
-            raw = np.asarray(d[:, 0, lo:hi])
-            for name, channel, mhz in entries:
-                arr = np.ascontiguousarray(
-                    raw[:, channel - lo - 900 : channel - lo + 901]
-                )
+        chunk_width = d.chunks[-1]
+
+        def byte_cost(item):
+            block, items = item
+            within = [channel - block * chunk_width for _, channel, _ in items]
+            return min(max(within) + 901, chunk_width - min(within) + 900)
+
+        for b, entries in sorted(groups.items(), key=byte_cost):
+            loc = [
+                (ch - b * chunk_width - 900, ch - b * chunk_width + 901)
+                for _, ch, _ in entries
+            ]
+            if any(lo < 0 or hi > chunk_width for lo, hi in loc):
+                arrays = [
+                    np.ascontiguousarray(d[:, 0, ch - 900 : ch + 901])
+                    for _, ch, _ in entries
+                ]
+            else:
+                arrays = [np.empty((n, 1801), dtype="<f4") for _ in entries]
+                for t in range(n):
+                    ix = d.id.get_chunk_info_by_coord((t, 0, b * chunk_width))
+                    if ix.filter_mask:
+                        raise ValueError((b, t))
+                    batch, _ = get_windows(
+                        remote.conn,
+                        remote.path,
+                        hd,
+                        ix.byte_offset,
+                        ix.size,
+                        chunk_width,
+                        loc,
+                        scratch,
+                    )
+                    for arr, row in zip(arrays, batch):
+                        arr[t] = row
+            for (name, channel, mhz), arr in zip(entries, arrays):
                 np.save(cache / (label + "-" + name + ".npy"), arr, allow_pickle=False)
                 dt = hd["tsamp"]
                 df = hd["foff"] * 1e6

@@ -1,7 +1,7 @@
 """Test the December C lead in simultaneous July Allen Telescope Array beams."""
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.request import urlopen
@@ -9,7 +9,7 @@ import numpy as np
 import h5py
 from search import MID, write, read, file_digest
 from recurrence import series
-from parkes import ArchiveFile
+from remote import ResilientArchive as ArchiveFile
 from summarize import table
 
 INDEX = "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/"
@@ -76,7 +76,7 @@ def beam(task):
     return scan, i, head
 
 
-def score(z, origin, dt, df, dur):
+def score(z, origin, dt, df, dur, rate=RATE):
     # For each event start, frequency adjustment and comparison anchor, compute a shape fit.
     anchor = (
         origin
@@ -84,13 +84,13 @@ def score(z, origin, dt, df, dur):
         + np.arange(-2, 3)[None, :, None]
     )
     rel = np.arange(dur)
-    x = anchor + RATE * (rel - (dur - 1) / 2) * dt / df
+    x = anchor + rate * (rel - (dur - 1) / 2) * dt / df
     near = np.rint(x).astype(int)
     bins = near[:, :, :, None] + np.arange(-7, 8)
     delta = bins - x[:, :, :, None]
     sub = (np.arange(9) + 0.5) / 9 - 0.5
     weights = np.mean(
-        np.sinc(delta[:, :, :, :, None] - RATE * dt / df * sub) ** 2, axis=-1
+        np.sinc(delta[:, :, :, :, None] - rate * dt / df * sub) ** 2, axis=-1
     )
     weights /= np.linalg.norm(weights, axis=-1, keepdims=True)
     return np.stack(
@@ -156,7 +156,7 @@ if __name__ == "__main__":
         raise ValueError("No scans listed")
     scans = {}
     jobs = [(s, i, o.cache) for s in sorted(set(parser.scans)) for i in (0, 1)]
-    with ThreadPoolExecutor(o.workers) as pool:
+    with ProcessPoolExecutor(o.workers) as pool:
         for s, i, h in pool.map(beam, jobs):
             scans.setdefault(s, {})[str(i)] = h
     write(o.output_dir / "ata-samples.json", scans)
@@ -178,7 +178,9 @@ if __name__ == "__main__":
         chosen = best[0]
         summary[i] = dict(
             best_at_lead=chosen,
-            rank_of_81=sum(x["margin"] >= chosen["margin"] for x in best.values()),
+            rank_of_81=sum(
+                bool(x["margin"] >= chosen["margin"]) for x in best.values()
+            ),
             scans=len(scans),
             beam_seconds=sum(
                 s["0"]["tsamp"] * s["0"]["shape"][0] for s in scans.values()

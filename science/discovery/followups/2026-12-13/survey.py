@@ -46,7 +46,7 @@ def measure(args):
                     calibration=False,
                     method="shape",
                     threshold=threshold,
-                    exceeds=fit["score"] > threshold,
+                    exceeds=bool(fit["score"] > threshold),
                     center_mhz=meta["frequency_mhz"],
                     dt_s=h["tsamp"],
                     df_hz=h["foff"] * 1e6,
@@ -64,6 +64,11 @@ if __name__ == "__main__":
     a.add_argument("--library", type=Path, required=True)
     a.add_argument("--output-dir", type=Path, required=True)
     a.add_argument("--workers", type=int, default=5)
+    a.add_argument(
+        "--from-manifests",
+        action="store_true",
+        help="Re-score existing local spectra after verifying their published slice hashes",
+    )
     o = a.parse_args()
     out = o.output_dir
     root = o.root
@@ -75,8 +80,15 @@ if __name__ == "__main__":
         cache.mkdir(exist_ok=True)
         for u in read(HERE / f"sources-{parent.lower()}.json"):
             pool_jobs.append((u, cache, band))
-    with ProcessPoolExecutor(o.workers) as pool:
-        records = list(pool.map(get, pool_jobs))
+    if o.from_manifests:
+        records = [
+            item
+            for band in ("cs", "xs")
+            for item in sorted(read(out / f"survey-{band}-samples.json").items())
+        ]
+    else:
+        with ProcessPoolExecutor(o.workers) as pool:
+            records = list(pool.map(get, pool_jobs))
     everything = []
     jobs = []
     for i, (band, parent) in enumerate([("Cs", "Ci"), ("Xs", "Xi")]):

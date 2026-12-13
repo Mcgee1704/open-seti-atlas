@@ -49,7 +49,9 @@ def load(band, key, root, wide):
         return ans
     if band in ("S", "Pf", "Pc"):
         s = band == "S"
-        manifest = metadata(HERE / ("s-repeat.json" if s else "murriyang.json"))
+        manifest = metadata(
+            HERE / ("s-evidence.json" if s else "murriyang-evidence.json")
+        )
         ans = {}
         name = key if s else key + ("_fixed" if band == "Pf" else "_comet")
         for label, record in sorted(manifest.items()):

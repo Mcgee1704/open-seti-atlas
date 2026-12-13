@@ -9,7 +9,6 @@ from pathlib import Path
 import numpy as np
 from search import (
     HERE,
-    OLD,
     RATES,
     OFFSETS,
     MID,
