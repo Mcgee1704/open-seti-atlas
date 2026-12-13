@@ -1,0 +1,1676 @@
+{
+  "0045": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc25_guppi_61027_26882_DIAG_3I_ATLAS_0045.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10397107246,
+      "etag": "\"69443f02-26bb7442e\"",
+      "tstart": 61027.31113425926,
+      "tsamp": 6.084537002666661,
+      "fch1": 7501.46484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "Ci-b4-f4096": {
+        "sha256": "90a18e1b2f01cb086c3d273d6a683a877c4d0f82042be8757ecdfe1af53fc461",
+        "frequency_mhz": 7489.734649658203
+      },
+      "Ci-b4-f8192": {
+        "sha256": "b8b4799995cc1ded0326e8424fc6e029c3ffe445652832db2ea63db73c1c7611",
+        "frequency_mhz": 7489.723205566406
+      },
+      "Ci-b4-f12288": {
+        "sha256": "fdacbd073d1cb935e3b460c11d983c4808acde61e31f09deda5137638c8dc023",
+        "frequency_mhz": 7489.711761474609
+      },
+      "Ci-b4-f16384": {
+        "sha256": "b14e01a785795d417b0c3293ca39589f5fa734aa87567c9a02bbca5e2b19a5a0",
+        "frequency_mhz": 7489.7003173828125
+      },
+      "Ci-b4-f20480": {
+        "sha256": "3fafbe01a87bce3d2605826838ef06db2e135a7938002daabc243ae62ce48644",
+        "frequency_mhz": 7489.688873291016
+      },
+      "Ci-b4-f24576": {
+        "sha256": "1285ab88d17c89f753b7e81e71fe68659c3461c9042a250f9ea3deb4c77ece46",
+        "frequency_mhz": 7489.677429199219
+      },
+      "Ci-b4-f28672": {
+        "sha256": "fd771fb07a16110ddac52af80aea814ae7d4c20e1920a1f35534ef79d6c28cb2",
+        "frequency_mhz": 7489.665985107422
+      },
+      "Ci-b4-f32768": {
+        "sha256": "5d5ecb57a8a9e9a84295830d7f9c5cde34dd6a2f0155e320f041e76b7acfff79",
+        "frequency_mhz": 7489.654541015625
+      },
+      "Ci-b12-f4096": {
+        "sha256": "0de55e99efeb4d2f6b3b27f21d75cd1c991c494eab8647ce2144654916fdaca6",
+        "frequency_mhz": 7466.297149658203
+      },
+      "Ci-b12-f8192": {
+        "sha256": "94fd8b9e1cd10371a9126682a6bde8ebd6834adc8a7bd40916d12be7f837f567",
+        "frequency_mhz": 7466.285705566406
+      },
+      "Ci-b12-f12288": {
+        "sha256": "d5cca1e2fada95ee333865c0ce8ad705411046cdb1c96844c775a5f30288fc27",
+        "frequency_mhz": 7466.274261474609
+      },
+      "Ci-b12-f16384": {
+        "sha256": "8bb55f69f1789545a5557a24f66bd9ec11065a7fc46542881f5545be3b52332b",
+        "frequency_mhz": 7466.2628173828125
+      },
+      "Ci-b12-f20480": {
+        "sha256": "dba399c378a4213121360362990db846b8205ad0fd3d8ef60d08bff94aebf9f5",
+        "frequency_mhz": 7466.251373291016
+      },
+      "Ci-b12-f24576": {
+        "sha256": "89540b146f9f3fb926aad0c6d5812e913051cf56da1cc4898066db5fe6425c9a",
+        "frequency_mhz": 7466.239929199219
+      },
+      "Ci-b12-f28672": {
+        "sha256": "7fdbb88182ade4ec8f0a7faca82c776a629256cb0539e9e10d3952aaa0c2ea23",
+        "frequency_mhz": 7466.228485107422
+      },
+      "Ci-b12-f32768": {
+        "sha256": "3da491601406eacaa639912f28d7e51d7cc1fdf77e79a7667634d44d2d82640b",
+        "frequency_mhz": 7466.217041015625
+      },
+      "Ci-b20-f4096": {
+        "sha256": "4560f10fa433b3868012c4286499494b2121a1c38c9c7e63141cf9b58dbabe5d",
+        "frequency_mhz": 7442.859649658203
+      },
+      "Ci-b20-f8192": {
+        "sha256": "c9bf136621b4f4209be68148602b5b261b77f1366bf4f9d30ee1fa7f4e0ebe03",
+        "frequency_mhz": 7442.848205566406
+      },
+      "Ci-b20-f12288": {
+        "sha256": "b280a86de35083af0dea86d025240c8d13a2aab9cfa7626bf152c531701439e7",
+        "frequency_mhz": 7442.836761474609
+      },
+      "Ci-b20-f16384": {
+        "sha256": "903a579800ae541aa01114b3067a696172b414c1452b382f1f7cc65660b59ce8",
+        "frequency_mhz": 7442.8253173828125
+      },
+      "Ci-b20-f20480": {
+        "sha256": "ed65e1ab97a50a2fb47a95f35687d63f5ce6f3af6ecb2615adb8e2491880ff99",
+        "frequency_mhz": 7442.813873291016
+      },
+      "Ci-b20-f24576": {
+        "sha256": "56aba06969296ce6398f8cabd36c429193ae8417c0293ed8e6b9e4ace3b68ede",
+        "frequency_mhz": 7442.802429199219
+      },
+      "Ci-b20-f28672": {
+        "sha256": "6f28da00cc55646d0dda354bdf999538b92a4e76fd79ae7d740cd2f96b1967b2",
+        "frequency_mhz": 7442.790985107422
+      },
+      "Ci-b20-f32768": {
+        "sha256": "e5b48107f5360306908c984fcce0140575b66e1e57a3cf69cc2f918a0f0d3139",
+        "frequency_mhz": 7442.779541015625
+      },
+      "Ci-b28-f4096": {
+        "sha256": "9c2bca50a1e806c66bbb432a7aa778301879fdfdb181d59beecb4a5f064c22ce",
+        "frequency_mhz": 7419.422149658203
+      },
+      "Ci-b28-f8192": {
+        "sha256": "7fa88d8359a44f670890e4aa9a017d36c8f29a076c0dac17da2c80c90cd7a621",
+        "frequency_mhz": 7419.410705566406
+      },
+      "Ci-b28-f12288": {
+        "sha256": "c3bb28fce3fde96ed9a512ef5455ffb2eea17e6693bfe63b8fa534ec2e29d9d2",
+        "frequency_mhz": 7419.399261474609
+      },
+      "Ci-b28-f16384": {
+        "sha256": "bb19e77a755e4a8d0e8e2ed6572c275fb908758d34e26a8461dddccfcd52d9eb",
+        "frequency_mhz": 7419.3878173828125
+      },
+      "Ci-b28-f20480": {
+        "sha256": "3dc55e7b47e407ca41e02c64266fa39e026a6133666768d225b6512e6ae66355",
+        "frequency_mhz": 7419.376373291016
+      },
+      "Ci-b28-f24576": {
+        "sha256": "2720b3ad27fce776570d33d0d85b97958a5feb0e07520b77664f7670228d715c",
+        "frequency_mhz": 7419.364929199219
+      },
+      "Ci-b28-f28672": {
+        "sha256": "57c465c126310bcbbd22977b38b9c1f2afae6726470419ac245560043066d1f5",
+        "frequency_mhz": 7419.353485107422
+      },
+      "Ci-b28-f32768": {
+        "sha256": "e7a51c13f59c935da92665b30ebf16fd6fb7e353352abb4891d34fa73004d4ef",
+        "frequency_mhz": 7419.342041015625
+      },
+      "Ci-b36-f4096": {
+        "sha256": "6395aee091b2d0a511259b268cfd672b1952039a139fbc4852d497dec7a3e9bc",
+        "frequency_mhz": 7395.984649658203
+      },
+      "Ci-b36-f8192": {
+        "sha256": "b41a079f8a6635676e67be8295c38933ed8408bcacce4f759952a1f8428e25f1",
+        "frequency_mhz": 7395.973205566406
+      },
+      "Ci-b36-f12288": {
+        "sha256": "a9569982e0b535d766bf0ecb74ad4c2517b6b7c7a42e7a4aa9cb49a79adef3bd",
+        "frequency_mhz": 7395.961761474609
+      },
+      "Ci-b36-f16384": {
+        "sha256": "aa01daa47a92859ee9f5dba753296d294661ccf179134f0713284097dd0fea52",
+        "frequency_mhz": 7395.9503173828125
+      },
+      "Ci-b36-f20480": {
+        "sha256": "4f081893286d7f158bc6767967af95669d128a0e61e6fbe6728552424fd1b3c8",
+        "frequency_mhz": 7395.938873291016
+      },
+      "Ci-b36-f24576": {
+        "sha256": "4dbb0dc9dec882ec6dd0681cd2ca5b3002e78d1030dc64cfea549b5a968c7035",
+        "frequency_mhz": 7395.927429199219
+      },
+      "Ci-b36-f28672": {
+        "sha256": "79b6367b3f7f7ad5d06c3b5fd9bfd2bd722c1559c87cc8bb6c7a09166dc91530",
+        "frequency_mhz": 7395.915985107422
+      },
+      "Ci-b36-f32768": {
+        "sha256": "9888d6515b19c7a1466a13bd4ad6537e16712d7ed3b2f9f4decb7ad955a477ec",
+        "frequency_mhz": 7395.904541015625
+      },
+      "Ci-b44-f4096": {
+        "sha256": "6b4dd4b1d0da6556d3bcdcb3c3d2b8a1f57e9aa7c5f271041fb10fe62fc9e760",
+        "frequency_mhz": 7372.547149658203
+      },
+      "Ci-b44-f8192": {
+        "sha256": "8ded429eb3124546aa6aca556037d9519fdfafe45adff09617cd0153f3f6cbd4",
+        "frequency_mhz": 7372.535705566406
+      },
+      "Ci-b44-f12288": {
+        "sha256": "c9fcf903b3a49b2298cc84503da5f289417fdf06ba6c16a103bec45b6df29080",
+        "frequency_mhz": 7372.524261474609
+      },
+      "Ci-b44-f16384": {
+        "sha256": "01ffd065a7320468ee6426f9595e3c713afe5e637ee845d0c5513f44e05348d3",
+        "frequency_mhz": 7372.5128173828125
+      },
+      "Ci-b44-f20480": {
+        "sha256": "f4c9ce82933d4e57842ce6e72a0ba05b192e68daef92e179caf3bab315d81917",
+        "frequency_mhz": 7372.501373291016
+      },
+      "Ci-b44-f24576": {
+        "sha256": "5af73fa6c85e84213ceb4a3409563cfc1e7ac2b29ddf729d486851affc0676b5",
+        "frequency_mhz": 7372.489929199219
+      },
+      "Ci-b44-f28672": {
+        "sha256": "f6dde38ef0f07464623f0e192ca9d2366ccb770d29864db9b251e03df3aac2df",
+        "frequency_mhz": 7372.478485107422
+      },
+      "Ci-b44-f32768": {
+        "sha256": "e52d808dcc915270fc2985e833909eeec7406646e2d6f320d647b331a26d2692",
+        "frequency_mhz": 7372.467041015625
+      },
+      "Ci-b52-f4096": {
+        "sha256": "9316e10791fdaff398c9b48c3e074d17e7853e5208feabe4982d0ef6010fe260",
+        "frequency_mhz": 7349.109649658203
+      },
+      "Ci-b52-f8192": {
+        "sha256": "9a0d007ae6fc9e6bbc6636da448451a60fb7e277580165a3f5136afdbfaa1d42",
+        "frequency_mhz": 7349.098205566406
+      },
+      "Ci-b52-f12288": {
+        "sha256": "4784d70360d882162e2d29124ca92ace39b932427d6a23b81e7f0bba17c9bbad",
+        "frequency_mhz": 7349.086761474609
+      },
+      "Ci-b52-f16384": {
+        "sha256": "ead294c3606c66b20044f6392cfe8c8a343b885fea18f6b5ed89934e544bafcb",
+        "frequency_mhz": 7349.0753173828125
+      },
+      "Ci-b52-f20480": {
+        "sha256": "0477bf8b031f7c5c664ab5d20519b801aad7f7eef53b93d36aecd7f5ca457e64",
+        "frequency_mhz": 7349.063873291016
+      },
+      "Ci-b52-f24576": {
+        "sha256": "7373ffab2c6b7e61ddbccbb1c4827343409d67ed18c24c9a58fbcc8c160d0f5a",
+        "frequency_mhz": 7349.052429199219
+      },
+      "Ci-b52-f28672": {
+        "sha256": "ebc547d23042d5828a504f8a447b240a7ee517b2ee327b6ef04ae78d2c357f86",
+        "frequency_mhz": 7349.040985107422
+      },
+      "Ci-b52-f32768": {
+        "sha256": "70036586d1da66f135cfa1022b572a5caa7d31ff81353d1e4ac5e8a6fc32975e",
+        "frequency_mhz": 7349.029541015625
+      },
+      "Ci-b60-f4096": {
+        "sha256": "d5fe255d3f36fbda0e41e9e4a1ec7973b27b9035d1241471d588662fcd622e91",
+        "frequency_mhz": 7325.672149658203
+      },
+      "Ci-b60-f8192": {
+        "sha256": "6d17c1e9aea03b039928bdcf38582857094b44d1b219aea7d3339b21ea15cc94",
+        "frequency_mhz": 7325.660705566406
+      },
+      "Ci-b60-f12288": {
+        "sha256": "c68471d9ce113517c6797fa40bbc0720d57b8219a6abdb089b8b8d38ec2f361a",
+        "frequency_mhz": 7325.649261474609
+      },
+      "Ci-b60-f16384": {
+        "sha256": "aa166391daae5a65d6a05a450cb261d275e557c3871820b9ea8dca9c739e628e",
+        "frequency_mhz": 7325.6378173828125
+      },
+      "Ci-b60-f20480": {
+        "sha256": "47d033fd39bd82a41354e27cf2b555d7ba082b1bab03d8b1c2da1be6aa4a0a1a",
+        "frequency_mhz": 7325.626373291016
+      },
+      "Ci-b60-f24576": {
+        "sha256": "0161d823395dae09f8abd345924486d0915febeffa15606177203d484fc35a9b",
+        "frequency_mhz": 7325.614929199219
+      },
+      "Ci-b60-f28672": {
+        "sha256": "6427a5338b0aa43a1ba5e54b81fc161ce67d87ae3302d2fd5ed8840f91655104",
+        "frequency_mhz": 7325.603485107422
+      },
+      "Ci-b60-f32768": {
+        "sha256": "56c132cc5c6617803eb2631b11d9d6c376556cfdfc3bfb112425a23fc3531b44",
+        "frequency_mhz": 7325.592041015625
+      }
+    }
+  },
+  "0046": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc25_guppi_61027_27200_DIAG_3I_ATLAS_OFF_0046.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10391568555,
+      "etag": "\"69443ffc-26b62c0ab\"",
+      "tstart": 61027.31481481482,
+      "tsamp": 6.084537002666661,
+      "fch1": 7501.46484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "Ci-b4-f4096": {
+        "sha256": "9dc2c1dcf687984cc45781e492a022a6057579e755671040e8565c78a91bf60f",
+        "frequency_mhz": 7489.734649658203
+      },
+      "Ci-b4-f8192": {
+        "sha256": "aeced2d010a8656efd36626fa0b38342d23df9f86bc5ec87fb15b683cc2ab485",
+        "frequency_mhz": 7489.723205566406
+      },
+      "Ci-b4-f12288": {
+        "sha256": "2d3d36905f8f4d453dc835c97ff10962fab95ea85f3813777f28231a02cb7455",
+        "frequency_mhz": 7489.711761474609
+      },
+      "Ci-b4-f16384": {
+        "sha256": "0b2440e67c3f1495daf767a0075166014024e5d31a6ae7e09d060c987e303441",
+        "frequency_mhz": 7489.7003173828125
+      },
+      "Ci-b4-f20480": {
+        "sha256": "b4c25dc476365e50d8a8df35759431402226393deb8b0840bc9d035381b3004f",
+        "frequency_mhz": 7489.688873291016
+      },
+      "Ci-b4-f24576": {
+        "sha256": "7ad42fd3e2ebfd1b4270bc197272f4f3849df64454aef8e20c37afd5fbcb2a3e",
+        "frequency_mhz": 7489.677429199219
+      },
+      "Ci-b4-f28672": {
+        "sha256": "c3096c230b11ef4ce38ab7ad15a39903f93fcc719840856a4fc300ee7be959cb",
+        "frequency_mhz": 7489.665985107422
+      },
+      "Ci-b4-f32768": {
+        "sha256": "e4df21fe45ba57bb3b9ce7f23203cee223dd7a92b0a40608d7c4fd5662838133",
+        "frequency_mhz": 7489.654541015625
+      },
+      "Ci-b12-f4096": {
+        "sha256": "0d9a877ac2da50fa9c500ea5897494e45db99a183d9569745c39abf354df629e",
+        "frequency_mhz": 7466.297149658203
+      },
+      "Ci-b12-f8192": {
+        "sha256": "aa04ad150ae2b528b0558660a5ce693d6c1e10a3c8fd1e6b702a5217c0c85623",
+        "frequency_mhz": 7466.285705566406
+      },
+      "Ci-b12-f12288": {
+        "sha256": "98356228a3352555bed218234cb951112f0592bf5e5ffce5cdc2219fc24d779a",
+        "frequency_mhz": 7466.274261474609
+      },
+      "Ci-b12-f16384": {
+        "sha256": "dc0c8b2756da24e9e0540ed8fdf618774dc64d25e21a898dab1f34f8fb510f77",
+        "frequency_mhz": 7466.2628173828125
+      },
+      "Ci-b12-f20480": {
+        "sha256": "a2c87c765e4774c4900524b94ab801d1a04c8606f65ad8f899eb1150553d45a7",
+        "frequency_mhz": 7466.251373291016
+      },
+      "Ci-b12-f24576": {
+        "sha256": "957f7def0d8ec65ec743f1d8a4479c785156cd1fad131976f311556d972829f4",
+        "frequency_mhz": 7466.239929199219
+      },
+      "Ci-b12-f28672": {
+        "sha256": "37515bebdaf7a8ba68bb33b28ca1be5f29e0a8b2e15970f1d712fdcb116c9a83",
+        "frequency_mhz": 7466.228485107422
+      },
+      "Ci-b12-f32768": {
+        "sha256": "8bfe3653b88ef8c6887a5b7a427311f4677263734cf4b2bfae496fa0d82da8b8",
+        "frequency_mhz": 7466.217041015625
+      },
+      "Ci-b20-f4096": {
+        "sha256": "cf198110e1f426e4ef3bed8c488f044ee9f2fe8d0373d3b2f1c37f17d552b248",
+        "frequency_mhz": 7442.859649658203
+      },
+      "Ci-b20-f8192": {
+        "sha256": "4e98b7a3acd12082d835da778d36bb13348bbc685ed925efbcf7981dc2010ddc",
+        "frequency_mhz": 7442.848205566406
+      },
+      "Ci-b20-f12288": {
+        "sha256": "e1e5a4c213994d3ef27ad791a8206b430344b38f992b0aca850d18f6525cb148",
+        "frequency_mhz": 7442.836761474609
+      },
+      "Ci-b20-f16384": {
+        "sha256": "ccada56a04a75d2f33a6bfedf15f1f260194d05e5c38a62e0cd54e36d781ec76",
+        "frequency_mhz": 7442.8253173828125
+      },
+      "Ci-b20-f20480": {
+        "sha256": "6b170836795b2b553116fffd30e3d75a27c8308f13836193df7673755f728175",
+        "frequency_mhz": 7442.813873291016
+      },
+      "Ci-b20-f24576": {
+        "sha256": "4b40161bfa70b3044053bb8fe8512a9af1edb8316ff728280ed2da011fca0c4e",
+        "frequency_mhz": 7442.802429199219
+      },
+      "Ci-b20-f28672": {
+        "sha256": "bb748edba9a6a9b71eef5f984472b1014be747ebdd7415016936e79e0696abc3",
+        "frequency_mhz": 7442.790985107422
+      },
+      "Ci-b20-f32768": {
+        "sha256": "ae7b6ecb30b4023127a0c022a69dae53bcf4de93e56d78a41da066bcc1b81cdf",
+        "frequency_mhz": 7442.779541015625
+      },
+      "Ci-b28-f4096": {
+        "sha256": "e766cd18b4e898fd229debb0f3bf363e1900584490dfaefee99a363f54208043",
+        "frequency_mhz": 7419.422149658203
+      },
+      "Ci-b28-f8192": {
+        "sha256": "2a4932d1fe460d8e84e91f4267e9f20cc92c14e7fcbb213cc0612dd1bf0c5f12",
+        "frequency_mhz": 7419.410705566406
+      },
+      "Ci-b28-f12288": {
+        "sha256": "7e454a067b7e0fbb24dcefa08ecd384ed22827f98fc86aae666b247b81a7bbc4",
+        "frequency_mhz": 7419.399261474609
+      },
+      "Ci-b28-f16384": {
+        "sha256": "d1e8caf0e1aebf6a3bdf9f4ea9733073ea06c23d57f285953d93b61c1bee07df",
+        "frequency_mhz": 7419.3878173828125
+      },
+      "Ci-b28-f20480": {
+        "sha256": "23a8592751511415621ba28450569f3d3fd40e19a8e5bcb8541f96625761f0dd",
+        "frequency_mhz": 7419.376373291016
+      },
+      "Ci-b28-f24576": {
+        "sha256": "c557737ed0b4431b20c2d50a0b1becf3e9f11ee1148a5a3a832daf937cda906d",
+        "frequency_mhz": 7419.364929199219
+      },
+      "Ci-b28-f28672": {
+        "sha256": "705699e4496e809906ba84de8283e24d64f304428ac3c4d2af1befc8b0790467",
+        "frequency_mhz": 7419.353485107422
+      },
+      "Ci-b28-f32768": {
+        "sha256": "a9fa8498dd149dd6928c44ad8ad618160a4f0fb784780361d77a60331cf9d5f5",
+        "frequency_mhz": 7419.342041015625
+      },
+      "Ci-b36-f4096": {
+        "sha256": "a4857dc570b016f33078f8183f4a35fe49bf5b296932cda64bd34b2a520487c5",
+        "frequency_mhz": 7395.984649658203
+      },
+      "Ci-b36-f8192": {
+        "sha256": "62781d15efdddf49fc3e2e645489da44c4163c089ff11bf183508a62641d6638",
+        "frequency_mhz": 7395.973205566406
+      },
+      "Ci-b36-f12288": {
+        "sha256": "dc36bb87f454952151c17831f93c310533a5421910a471d2c33ff3a35f20380b",
+        "frequency_mhz": 7395.961761474609
+      },
+      "Ci-b36-f16384": {
+        "sha256": "4af63a94a127f6afa32c331bf858107da961bf7bce3639b751c110ca3329479d",
+        "frequency_mhz": 7395.9503173828125
+      },
+      "Ci-b36-f20480": {
+        "sha256": "750af4ed507749a069aaf62611f5384857fcaebf31f1ab96a784257c60ddb652",
+        "frequency_mhz": 7395.938873291016
+      },
+      "Ci-b36-f24576": {
+        "sha256": "8493141fbff1555790991ef4dec3990a5c4bcd30e8bf3135d6fe8e66545acb44",
+        "frequency_mhz": 7395.927429199219
+      },
+      "Ci-b36-f28672": {
+        "sha256": "4e47348a905fd57abeba046a94ee159970cdb242539c6dedfc68471cabbc5b71",
+        "frequency_mhz": 7395.915985107422
+      },
+      "Ci-b36-f32768": {
+        "sha256": "c9ed5e2da81c3e56b9d96c76f6f614d3dbd0205acf465e157fc56676c2c72ca8",
+        "frequency_mhz": 7395.904541015625
+      },
+      "Ci-b44-f4096": {
+        "sha256": "991c44ee7df7b96469f74392bdb2aac23583f26c8e11f61c2da46f9cf366d1be",
+        "frequency_mhz": 7372.547149658203
+      },
+      "Ci-b44-f8192": {
+        "sha256": "48b351f4275d9ab0c6bc9c8440417ebb7da0c22e54d80f984b5acf59dd3eeb85",
+        "frequency_mhz": 7372.535705566406
+      },
+      "Ci-b44-f12288": {
+        "sha256": "c3fb6912e1c08883b36793dbc19b9dda246e9dd036cd6a5602a0bcc6da93870d",
+        "frequency_mhz": 7372.524261474609
+      },
+      "Ci-b44-f16384": {
+        "sha256": "bc996fdd0e19c6aa91f750ad06fd83ee674b8bf8273d952f661966aadc102c51",
+        "frequency_mhz": 7372.5128173828125
+      },
+      "Ci-b44-f20480": {
+        "sha256": "8fc90292fe4fd47210b615891b7b100780908b94913b9a1ebf13223efdb40eb4",
+        "frequency_mhz": 7372.501373291016
+      },
+      "Ci-b44-f24576": {
+        "sha256": "9b10b4b76f90a01f21add1f67efbcc5491dddc139973890fc1c6cda90579656a",
+        "frequency_mhz": 7372.489929199219
+      },
+      "Ci-b44-f28672": {
+        "sha256": "24aa97b1258d8ef04f33f6050a6ef0fd903ba37027079e0db3e9263bec0a6f05",
+        "frequency_mhz": 7372.478485107422
+      },
+      "Ci-b44-f32768": {
+        "sha256": "41a9f3e390c988b67a3041f1d4c66ae0b2902adff3f678fed8e353f54085e2e5",
+        "frequency_mhz": 7372.467041015625
+      },
+      "Ci-b52-f4096": {
+        "sha256": "0b03d74d2403c91caa734d1662550ea96dc91b9ad3f51404f5a593bd782e7f2f",
+        "frequency_mhz": 7349.109649658203
+      },
+      "Ci-b52-f8192": {
+        "sha256": "9bf682c7740e8d91d679f69c7ae165dcfeb4322a395083d8fe0571d1ba45084b",
+        "frequency_mhz": 7349.098205566406
+      },
+      "Ci-b52-f12288": {
+        "sha256": "2fc826066ce47acb84f7b78a95b0e99bc81c8eb4bd6fb564273073aba7fdd964",
+        "frequency_mhz": 7349.086761474609
+      },
+      "Ci-b52-f16384": {
+        "sha256": "378ecf130cde574ae6bcd2fb864137dae325c5f13382196935fe63664de77278",
+        "frequency_mhz": 7349.0753173828125
+      },
+      "Ci-b52-f20480": {
+        "sha256": "d14026b9f6b9690f6196c3a58f43d76bdcdbf780b6f2ff7441239858419d59aa",
+        "frequency_mhz": 7349.063873291016
+      },
+      "Ci-b52-f24576": {
+        "sha256": "ebef92c4a69e43c8baf33944820850388c86e09c643e631aafbd8741736548e4",
+        "frequency_mhz": 7349.052429199219
+      },
+      "Ci-b52-f28672": {
+        "sha256": "a8300a9eb37560ad9fc7f0684b5576ffea90ef063f58e296ad70a3bf0381187d",
+        "frequency_mhz": 7349.040985107422
+      },
+      "Ci-b52-f32768": {
+        "sha256": "cd2da66d78f8de09f20558d461246e2bdd61de3e1235ee9580a7c9ba9aebab7a",
+        "frequency_mhz": 7349.029541015625
+      },
+      "Ci-b60-f4096": {
+        "sha256": "c2a8bc8fc55825cb51b1cb295f9bd6a00406d13632cd5e20c196ea08ecb22d38",
+        "frequency_mhz": 7325.672149658203
+      },
+      "Ci-b60-f8192": {
+        "sha256": "595e81c0553b1a8db46e921ec4555ced778b86f11de69305b9780cd8e410ae52",
+        "frequency_mhz": 7325.660705566406
+      },
+      "Ci-b60-f12288": {
+        "sha256": "a803544fa5988f2919557295a5440b194498bcdf83ed23b29c3ea2b27bee34e2",
+        "frequency_mhz": 7325.649261474609
+      },
+      "Ci-b60-f16384": {
+        "sha256": "e833e3f59fd85aed256a54cecfb5b5cad97065e80b32a244a4ce9f99282e45b4",
+        "frequency_mhz": 7325.6378173828125
+      },
+      "Ci-b60-f20480": {
+        "sha256": "6a2077b6391fb4ce3e0f707b83edf27bd95ed6351e787b0c4423c03150ef1f7d",
+        "frequency_mhz": 7325.626373291016
+      },
+      "Ci-b60-f24576": {
+        "sha256": "e9a24e6f1342a3e9277d667b2de487e47e8c7012746fa37262c3192c842699da",
+        "frequency_mhz": 7325.614929199219
+      },
+      "Ci-b60-f28672": {
+        "sha256": "426a7c1ee1a9d55c9321335680442bc29bf5fe0610a12d57b42e2808ae4d1b52",
+        "frequency_mhz": 7325.603485107422
+      },
+      "Ci-b60-f32768": {
+        "sha256": "b998bca407780221db19928deeafb0ed6c5dd11afd1374f9dc204959e7dbc445",
+        "frequency_mhz": 7325.592041015625
+      }
+    }
+  },
+  "0047": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc25_guppi_61027_27519_DIAG_3I_ATLAS_0047.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10396619420,
+      "etag": "\"694440f7-26bafd29c\"",
+      "tstart": 61027.318506944444,
+      "tsamp": 6.084537002666661,
+      "fch1": 7501.46484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "Ci-b4-f4096": {
+        "sha256": "fad5b945bc7a8195cffa0d8eed18eb9f5aa319edc675ebf487859126e90ee332",
+        "frequency_mhz": 7489.734649658203
+      },
+      "Ci-b4-f8192": {
+        "sha256": "8df0f72345486cdd59671f3a5189ef75ed17e8a7dad1251a66281dff6dcf758b",
+        "frequency_mhz": 7489.723205566406
+      },
+      "Ci-b4-f12288": {
+        "sha256": "ddbf0e19699706b73b332b750631d886471d4028c9a47ae0382ad5c65a256272",
+        "frequency_mhz": 7489.711761474609
+      },
+      "Ci-b4-f16384": {
+        "sha256": "5a5458c72e151a5eb97fd2e814a1235d8c2f1a12ad2ee31edb3c36e0d0037829",
+        "frequency_mhz": 7489.7003173828125
+      },
+      "Ci-b4-f20480": {
+        "sha256": "0ace94dccc79d3b6d687a4642fa965bb840dd64900419833f9116c0f65c07aa4",
+        "frequency_mhz": 7489.688873291016
+      },
+      "Ci-b4-f24576": {
+        "sha256": "98cfda18019a23c3443d071f5c6a5159f35c98e7ef01fbfd90240a1fdf4a200d",
+        "frequency_mhz": 7489.677429199219
+      },
+      "Ci-b4-f28672": {
+        "sha256": "7cdf6e68b7ddc3041e853a94a74625723ec0da238a62288c950bf9bc1296d7c2",
+        "frequency_mhz": 7489.665985107422
+      },
+      "Ci-b4-f32768": {
+        "sha256": "0b323fabc2fa3aa8c7a12e19fada78e50108997921f33ff3453c9d2248675c31",
+        "frequency_mhz": 7489.654541015625
+      },
+      "Ci-b12-f4096": {
+        "sha256": "bca175f3d4457134dddd7f227c8bf04a54429c782c32c7c5980fc2d16dd31ee7",
+        "frequency_mhz": 7466.297149658203
+      },
+      "Ci-b12-f8192": {
+        "sha256": "539af7bdaac7a2370b9fa2a590ad3605b19a9162b06bf892f3de262a1fe73518",
+        "frequency_mhz": 7466.285705566406
+      },
+      "Ci-b12-f12288": {
+        "sha256": "378e7c5a035c53c228f9ab6986ce6ef327c0e166d1262233140b14d6a3060881",
+        "frequency_mhz": 7466.274261474609
+      },
+      "Ci-b12-f16384": {
+        "sha256": "3c0ef05715af10d8cd06ec77b80bfbe714d321e9edb9c06d84f8559d60b2504c",
+        "frequency_mhz": 7466.2628173828125
+      },
+      "Ci-b12-f20480": {
+        "sha256": "13a1f4afbfd30fa43e02d6404f1c5680e428aded0dc9fdbc66dd32fdd0411bb3",
+        "frequency_mhz": 7466.251373291016
+      },
+      "Ci-b12-f24576": {
+        "sha256": "b0e5d9218ee138c644a8822d923dd4fc70a1d12cfb4fdf9762dfe2753d69d821",
+        "frequency_mhz": 7466.239929199219
+      },
+      "Ci-b12-f28672": {
+        "sha256": "20191f3557432318136523827ac496e63df5798ab22cce54b339a1a72256788a",
+        "frequency_mhz": 7466.228485107422
+      },
+      "Ci-b12-f32768": {
+        "sha256": "e643d65cb1799aa182e25c49c9de614d9f4a153d3f0c06812320b242e74cd853",
+        "frequency_mhz": 7466.217041015625
+      },
+      "Ci-b20-f4096": {
+        "sha256": "d152bf208c4074f0072b9b7b22109affa4deff06c37c48254293bdec9accdb89",
+        "frequency_mhz": 7442.859649658203
+      },
+      "Ci-b20-f8192": {
+        "sha256": "08d8ca4349458ec101723b3d750a80df78b5e1ff4a7fcdee3cf32fbdd8688f1a",
+        "frequency_mhz": 7442.848205566406
+      },
+      "Ci-b20-f12288": {
+        "sha256": "2c5ad595a317e89216956404d8ff08ad4bbbc20bdc483b5d1210f39dc2a0d94b",
+        "frequency_mhz": 7442.836761474609
+      },
+      "Ci-b20-f16384": {
+        "sha256": "965083e0074e57ae70de1e531ac43131a744248861148f585f5d42671ddc34e7",
+        "frequency_mhz": 7442.8253173828125
+      },
+      "Ci-b20-f20480": {
+        "sha256": "3b541a5414345104f46aaf5b5878533db98d54e79be578c96b37cc37a02f3ea1",
+        "frequency_mhz": 7442.813873291016
+      },
+      "Ci-b20-f24576": {
+        "sha256": "1db08f2a0716700189313801593f27fff484f2dbb14a3ecf20f85a6c77612fa5",
+        "frequency_mhz": 7442.802429199219
+      },
+      "Ci-b20-f28672": {
+        "sha256": "44ba4606e7b5dd08612c37eefc48532f272bb847153e9a772e884d788b2f374f",
+        "frequency_mhz": 7442.790985107422
+      },
+      "Ci-b20-f32768": {
+        "sha256": "1722ea8a946bb9a7e79c05f651ad55624f4159a5c926f9d9948facb4064d9d94",
+        "frequency_mhz": 7442.779541015625
+      },
+      "Ci-b28-f4096": {
+        "sha256": "0d205f45518b9d06f59badc5fec7acc5626897346b3ab72c89a6ec4a352047ab",
+        "frequency_mhz": 7419.422149658203
+      },
+      "Ci-b28-f8192": {
+        "sha256": "25f5245686dac3906ec6da1e803e85d07de8b1233e59d22b54992131aa179e91",
+        "frequency_mhz": 7419.410705566406
+      },
+      "Ci-b28-f12288": {
+        "sha256": "1cade8a3960758ffbdfe3d6fc0d79d8069c9ed80df47379958c0d0c34f63e370",
+        "frequency_mhz": 7419.399261474609
+      },
+      "Ci-b28-f16384": {
+        "sha256": "012b93f8884f96ff9128d50328a5c095755ec1981f42a84eacfbf707ee0241ae",
+        "frequency_mhz": 7419.3878173828125
+      },
+      "Ci-b28-f20480": {
+        "sha256": "c3bda43bd4834b5f400ac5b90089fb2326633cdf1563c2ab70327b4e2fcafab0",
+        "frequency_mhz": 7419.376373291016
+      },
+      "Ci-b28-f24576": {
+        "sha256": "69d028ca167816df6c7342c7915a7ed44e0fbbfe5eca4af63d5e89db8b91d800",
+        "frequency_mhz": 7419.364929199219
+      },
+      "Ci-b28-f28672": {
+        "sha256": "f118ff4a2f1d81ded23fcb7946f6f8b66f61d2c009ddcd3604ce9836eb3ca432",
+        "frequency_mhz": 7419.353485107422
+      },
+      "Ci-b28-f32768": {
+        "sha256": "b76fdff3340c0ff4ecc6f0bdbf339d10cad3fa0e609b38128cd7c2dd42c31f01",
+        "frequency_mhz": 7419.342041015625
+      },
+      "Ci-b36-f4096": {
+        "sha256": "705622d6a2fab71526dc69e1adeff124b38480c1720939bf9f71310ddb0c0928",
+        "frequency_mhz": 7395.984649658203
+      },
+      "Ci-b36-f8192": {
+        "sha256": "659d3ecb0eb17dc30e7a4bed8d7af26e641c0ddd875d033b8779dc27912aa21a",
+        "frequency_mhz": 7395.973205566406
+      },
+      "Ci-b36-f12288": {
+        "sha256": "3e5cab739e80e351f96681a398a33f1400231f1de368975dabad15a88e8d867e",
+        "frequency_mhz": 7395.961761474609
+      },
+      "Ci-b36-f16384": {
+        "sha256": "35f017d8d5659009dc4816c88933cad24483f080f8a8e0985292e80d6dc94317",
+        "frequency_mhz": 7395.9503173828125
+      },
+      "Ci-b36-f20480": {
+        "sha256": "24f998eeb45b44af4e1d89d287e336b96411a2e27d442c43588b2dcd11a5ecb1",
+        "frequency_mhz": 7395.938873291016
+      },
+      "Ci-b36-f24576": {
+        "sha256": "55dc9ff66d17430d7d24302785d76c864af2392ccf652da44421903066df6c9e",
+        "frequency_mhz": 7395.927429199219
+      },
+      "Ci-b36-f28672": {
+        "sha256": "489894695105a689a9c3ded2c5a1c04edc197ab41f048079c1829dd4f6ad9543",
+        "frequency_mhz": 7395.915985107422
+      },
+      "Ci-b36-f32768": {
+        "sha256": "36a7b6b62442f5a5d23d295a14bc0a2eda386a13a2e2ad881dd258f6c646faa5",
+        "frequency_mhz": 7395.904541015625
+      },
+      "Ci-b44-f4096": {
+        "sha256": "2a0bdfaac8ba9016ba5b77699a05ff23c55c89e4c27eeae7f5752cf2032c3e25",
+        "frequency_mhz": 7372.547149658203
+      },
+      "Ci-b44-f8192": {
+        "sha256": "11adfe1bd91d71980ab7b93b85a0d67438c126c1d3c700a7a17e795eda058d9e",
+        "frequency_mhz": 7372.535705566406
+      },
+      "Ci-b44-f12288": {
+        "sha256": "1b6297514bc085aa5a36a4ce169a79c467674189e87594e0a6ecb59237d680bb",
+        "frequency_mhz": 7372.524261474609
+      },
+      "Ci-b44-f16384": {
+        "sha256": "ae48a4922c9625b42df4b4beb0ed9c2cd78ffca13455b8a65fe54778955ce65d",
+        "frequency_mhz": 7372.5128173828125
+      },
+      "Ci-b44-f20480": {
+        "sha256": "e374d62719310d62ff597f8bb4aa4b1c9c1596b4e88e0b510d80880dea74eee7",
+        "frequency_mhz": 7372.501373291016
+      },
+      "Ci-b44-f24576": {
+        "sha256": "68fcdb9c467192a14edf8787ebcdd71c19e6a0b53123300d1e301c61f5f708d4",
+        "frequency_mhz": 7372.489929199219
+      },
+      "Ci-b44-f28672": {
+        "sha256": "b895a44d928e73893e3852f4a4f3843049115996ddedcfde2939ccee4b2196a4",
+        "frequency_mhz": 7372.478485107422
+      },
+      "Ci-b44-f32768": {
+        "sha256": "9fee671f71738cd1f96732ae0b6b3aa892fb5c99503099188f2423d3be383df2",
+        "frequency_mhz": 7372.467041015625
+      },
+      "Ci-b52-f4096": {
+        "sha256": "0349d37ab5c732b4ec5c7f35ac9a11ebe0ac95d1cec4883e4dd3c3e285c79a6b",
+        "frequency_mhz": 7349.109649658203
+      },
+      "Ci-b52-f8192": {
+        "sha256": "20a7baba51a43d0197d872358a3c99e7a0d018483d61cb4dda3481f107971b6d",
+        "frequency_mhz": 7349.098205566406
+      },
+      "Ci-b52-f12288": {
+        "sha256": "1e12a9d2bbf7e8f490552f217b6d53d4bf54a39eda68572459da3d243bd31480",
+        "frequency_mhz": 7349.086761474609
+      },
+      "Ci-b52-f16384": {
+        "sha256": "3a3a54e540352e1a2cde089d3d503e31450a3ef76d0c54698bf18d652cc60e21",
+        "frequency_mhz": 7349.0753173828125
+      },
+      "Ci-b52-f20480": {
+        "sha256": "e5754fb1e9cf418421b00138730547598caadb9c5c149a80ac14c57c8ede1607",
+        "frequency_mhz": 7349.063873291016
+      },
+      "Ci-b52-f24576": {
+        "sha256": "1c5404057a186375551db53c82f3a575c112cca6d7a0c0d24e667f3f03282dab",
+        "frequency_mhz": 7349.052429199219
+      },
+      "Ci-b52-f28672": {
+        "sha256": "763134953fdf05170061572fb7050c656786c418981ab1189a4fdaca3eef7a7a",
+        "frequency_mhz": 7349.040985107422
+      },
+      "Ci-b52-f32768": {
+        "sha256": "de658d788c1f8e3019e8cf304d97f4090a5fb345268fedb8fe270b991d891fdf",
+        "frequency_mhz": 7349.029541015625
+      },
+      "Ci-b60-f4096": {
+        "sha256": "6628784740f8da2b626bf911226720730b96aea20e8169c310270f0285a0b35b",
+        "frequency_mhz": 7325.672149658203
+      },
+      "Ci-b60-f8192": {
+        "sha256": "69f488eedc413599f64ee18dfca2fbd66eddc12004a5751fe7a8026ae1448a77",
+        "frequency_mhz": 7325.660705566406
+      },
+      "Ci-b60-f12288": {
+        "sha256": "666fde49e62f8b41767530e17bea08b4f9d95268befcb2de92e256484cc130b0",
+        "frequency_mhz": 7325.649261474609
+      },
+      "Ci-b60-f16384": {
+        "sha256": "524d9acaf4ab44ff13f40c6409d90c6281c237368a3d42e62105b3872873aaf2",
+        "frequency_mhz": 7325.6378173828125
+      },
+      "Ci-b60-f20480": {
+        "sha256": "e9a00b44597d84cadae5583f57e954427a53cd0d641c7761e6cc48157dc729de",
+        "frequency_mhz": 7325.626373291016
+      },
+      "Ci-b60-f24576": {
+        "sha256": "42f3f35eb77dd00573f5aefcf5e8b0e6de500be150e31ad95c5ce176d81beb50",
+        "frequency_mhz": 7325.614929199219
+      },
+      "Ci-b60-f28672": {
+        "sha256": "2bd35874500e50fb3c2d0edf1d9c83b778d94077e73af227157aa96a0bbb44b8",
+        "frequency_mhz": 7325.603485107422
+      },
+      "Ci-b60-f32768": {
+        "sha256": "743599e5acfdfcb25c0a89c6cb66ab881319242b3f4422efe8d9f26c47dc782a",
+        "frequency_mhz": 7325.592041015625
+      }
+    }
+  },
+  "0048": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc25_guppi_61027_27839_DIAG_3I_ATLAS_OFF_0048.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10396608925,
+      "etag": "\"694441f3-26bafa99d\"",
+      "tstart": 61027.32221064815,
+      "tsamp": 6.084537002666661,
+      "fch1": 7501.46484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "Ci-b4-f4096": {
+        "sha256": "e18e321cffbf0eab600c836c5fe8119a677098870d503ca5177158bc5d5cdcf2",
+        "frequency_mhz": 7489.734649658203
+      },
+      "Ci-b4-f8192": {
+        "sha256": "6093a60903b70ee5b07deffbe3ee587195860f43111cb63cd909f2704da87d20",
+        "frequency_mhz": 7489.723205566406
+      },
+      "Ci-b4-f12288": {
+        "sha256": "6ed22f346e59f0205f901317ea615445ea80bf5c31abfc520b9ce3d20b972a36",
+        "frequency_mhz": 7489.711761474609
+      },
+      "Ci-b4-f16384": {
+        "sha256": "18f06054151096b71a3eab60ebe5ccaf2ce3dbe46444dd618a086c312c937835",
+        "frequency_mhz": 7489.7003173828125
+      },
+      "Ci-b4-f20480": {
+        "sha256": "4afe06d1588a48a544eb89765e26ee0e0a0cd8090cc4c750861afbdfe01c1832",
+        "frequency_mhz": 7489.688873291016
+      },
+      "Ci-b4-f24576": {
+        "sha256": "3ddc48290e8a2313c06af34ea0fbb8568fdb033b58e4ba20231ee55687d4c6b3",
+        "frequency_mhz": 7489.677429199219
+      },
+      "Ci-b4-f28672": {
+        "sha256": "feb89cbe145a622ce6e84e248cf28a0b07f85d8be3c9d461a1fdd83237b08a9f",
+        "frequency_mhz": 7489.665985107422
+      },
+      "Ci-b4-f32768": {
+        "sha256": "1addebb1f77636d6b02ed16e8f6de40fd12a745cdcba1e5553eb7824d40ccb49",
+        "frequency_mhz": 7489.654541015625
+      },
+      "Ci-b12-f4096": {
+        "sha256": "46fb70e692c59e867ea1f853014d7ad278a27537c6bb9a21f7b4baaa6ca651c8",
+        "frequency_mhz": 7466.297149658203
+      },
+      "Ci-b12-f8192": {
+        "sha256": "69d7a4eec06adfb0fdc9621064b008c488f75b56ab26c89313c1e80d39287a36",
+        "frequency_mhz": 7466.285705566406
+      },
+      "Ci-b12-f12288": {
+        "sha256": "0a04584391a32959b34c7f66bdfc652c6c1b26eb3d86bfba70459ea33dafd67e",
+        "frequency_mhz": 7466.274261474609
+      },
+      "Ci-b12-f16384": {
+        "sha256": "ce1d891d081aaf051b09d196f7b96149c9bd0da041808f59773fae814e20ccb1",
+        "frequency_mhz": 7466.2628173828125
+      },
+      "Ci-b12-f20480": {
+        "sha256": "8955b1a773ffafb352bea331bc8d84f4279580bf7360b1157f358de501fee3e3",
+        "frequency_mhz": 7466.251373291016
+      },
+      "Ci-b12-f24576": {
+        "sha256": "c9522eb605b26e08cfce78227e1a900ccd6d4921d7c9bc57899f53918279d432",
+        "frequency_mhz": 7466.239929199219
+      },
+      "Ci-b12-f28672": {
+        "sha256": "9a0b27c6cb183b1b2fa72a27cab270994aae1e3fadd2dd20bd9e31e595449774",
+        "frequency_mhz": 7466.228485107422
+      },
+      "Ci-b12-f32768": {
+        "sha256": "70099eac99b54bdcd41a5cf5f45affe0a1fb64d9558c5acb001f086162443bff",
+        "frequency_mhz": 7466.217041015625
+      },
+      "Ci-b20-f4096": {
+        "sha256": "d6a336dc12c1fe8ac713ebf36834c81f97ed0c34e485f0fc9a3752d6a3d996b7",
+        "frequency_mhz": 7442.859649658203
+      },
+      "Ci-b20-f8192": {
+        "sha256": "5899320cc80ed1c1738e1e8f170aba5215d8d1e655dfb49da02e819ed706db3e",
+        "frequency_mhz": 7442.848205566406
+      },
+      "Ci-b20-f12288": {
+        "sha256": "a943454381a7228430035b502cee21f69671a27278936d9fb679daa7eeb82d5b",
+        "frequency_mhz": 7442.836761474609
+      },
+      "Ci-b20-f16384": {
+        "sha256": "87e36adafab135e6d1b8108254beea2d072a080e1f8eb3cedc48b8fcab3fc15a",
+        "frequency_mhz": 7442.8253173828125
+      },
+      "Ci-b20-f20480": {
+        "sha256": "3cab181e22b1ba54537ab81434523e81b696212290bc74d1bc192f538ca5baa0",
+        "frequency_mhz": 7442.813873291016
+      },
+      "Ci-b20-f24576": {
+        "sha256": "563755f725d30ca6f8227e148ea5b64a2e34e2c90c9d0fa419316f488aba93fe",
+        "frequency_mhz": 7442.802429199219
+      },
+      "Ci-b20-f28672": {
+        "sha256": "e4f69863083e798d3e6f2a3c2c846426f70e41d46faf2110ea4b77f49874c6d8",
+        "frequency_mhz": 7442.790985107422
+      },
+      "Ci-b20-f32768": {
+        "sha256": "dc532163a68b43b89e67aaeb729dbccbf571074198f921cc3d74eb6a2a42c41d",
+        "frequency_mhz": 7442.779541015625
+      },
+      "Ci-b28-f4096": {
+        "sha256": "b8ff8fb326085d9fe72d2ef3d682e846c50cc618eaf77e89ba110c3942b9afcd",
+        "frequency_mhz": 7419.422149658203
+      },
+      "Ci-b28-f8192": {
+        "sha256": "fef5c740d4582923b17d3ecba821a015389fea9f51e254104fc45a9e4cb61f66",
+        "frequency_mhz": 7419.410705566406
+      },
+      "Ci-b28-f12288": {
+        "sha256": "04ffde8fdf0e6e737ee8c113695701853b84effa8276e1545d5200d7d8b2effa",
+        "frequency_mhz": 7419.399261474609
+      },
+      "Ci-b28-f16384": {
+        "sha256": "45ea04065ae60c94a770d684bef4121bbddce8a0609bb8a75ca8061a1c8e626c",
+        "frequency_mhz": 7419.3878173828125
+      },
+      "Ci-b28-f20480": {
+        "sha256": "a0df2f5545b734b964a9c6a6e4a9ac73b510721bf340f9163ea780e61a48d393",
+        "frequency_mhz": 7419.376373291016
+      },
+      "Ci-b28-f24576": {
+        "sha256": "18d42c54685cd47e666dc2c0f9ab7338a1b756dc694db4a2358c145a08af085f",
+        "frequency_mhz": 7419.364929199219
+      },
+      "Ci-b28-f28672": {
+        "sha256": "3a4bd34b2d6aba3d04122ef70a6c44c501eb420861ba6ee24b07dbeb6a3c4f81",
+        "frequency_mhz": 7419.353485107422
+      },
+      "Ci-b28-f32768": {
+        "sha256": "618fa70692d546acca0994f2185adc08ecdf66104710c07ad028cc85b9ee1238",
+        "frequency_mhz": 7419.342041015625
+      },
+      "Ci-b36-f4096": {
+        "sha256": "98593a315a060ce9d56b7e922f1f2317310e637c2a82cdd1a539246acd7892cf",
+        "frequency_mhz": 7395.984649658203
+      },
+      "Ci-b36-f8192": {
+        "sha256": "a4d9cba2c4ef9210cb0d6222bf6bb12bef4cdb79783902792326b87ef84b839f",
+        "frequency_mhz": 7395.973205566406
+      },
+      "Ci-b36-f12288": {
+        "sha256": "6e137f4e4bb8dd76c5ace88424fb2275fc160b4388889af215ce556400a1f3c1",
+        "frequency_mhz": 7395.961761474609
+      },
+      "Ci-b36-f16384": {
+        "sha256": "54ad63c244fb9864f6be06252d1e946fa8cacd451ca217c8632647ec2780016a",
+        "frequency_mhz": 7395.9503173828125
+      },
+      "Ci-b36-f20480": {
+        "sha256": "2ba6114a57ad39dc674f5615ac0d2805d4ac2c7db970b2ad757dbc0be7b62063",
+        "frequency_mhz": 7395.938873291016
+      },
+      "Ci-b36-f24576": {
+        "sha256": "85997c39bb4403362de4e418425d23824d3331e1581095e99a9c7016925dddeb",
+        "frequency_mhz": 7395.927429199219
+      },
+      "Ci-b36-f28672": {
+        "sha256": "f15cabfe4e7c3ba70809f8abbb2af7b055458e72abfa376c4f91d8c2991f3399",
+        "frequency_mhz": 7395.915985107422
+      },
+      "Ci-b36-f32768": {
+        "sha256": "8eeeb7c4750493b0269b75ef4bc36dd9ddd2f5b7869b910af5e3e795bbe39908",
+        "frequency_mhz": 7395.904541015625
+      },
+      "Ci-b44-f4096": {
+        "sha256": "2f32d342c78b76e7eaa6fa4282caec15b2dcc086ecadba091dcb918aa5b9822f",
+        "frequency_mhz": 7372.547149658203
+      },
+      "Ci-b44-f8192": {
+        "sha256": "36afe880cbff9b6010beaa34fa8c7d57c9e134ab38cf2551bf86d2d8cb6bc210",
+        "frequency_mhz": 7372.535705566406
+      },
+      "Ci-b44-f12288": {
+        "sha256": "f81bb35d17b1e888b66dbb1486d45e13121c37076f5cb921840e8b39dcaae787",
+        "frequency_mhz": 7372.524261474609
+      },
+      "Ci-b44-f16384": {
+        "sha256": "e748e1b036b27f0c9a4ad0c20fff5c98fe2cdf26254e51b98817737287ed682e",
+        "frequency_mhz": 7372.5128173828125
+      },
+      "Ci-b44-f20480": {
+        "sha256": "523d9c28e0aa46c068263339915e8a58c08b889c69f359939426c917d849138d",
+        "frequency_mhz": 7372.501373291016
+      },
+      "Ci-b44-f24576": {
+        "sha256": "877f407e929707c9e47dc2d575b86abaca85740d3aab4959d489ce531f61b6d9",
+        "frequency_mhz": 7372.489929199219
+      },
+      "Ci-b44-f28672": {
+        "sha256": "844e01ee9a75a724915e26cf73b2ea6607495f144860fe638dca6844f80d6e39",
+        "frequency_mhz": 7372.478485107422
+      },
+      "Ci-b44-f32768": {
+        "sha256": "eb946a6637f0bfc0edb7f76966863157b47709e87610caca2c49e583db1f43b1",
+        "frequency_mhz": 7372.467041015625
+      },
+      "Ci-b52-f4096": {
+        "sha256": "db2be76d04d30268fcc648bc98fb5a65c41f37f76c81a730e165952115bd1929",
+        "frequency_mhz": 7349.109649658203
+      },
+      "Ci-b52-f8192": {
+        "sha256": "e72ff31940214d30dc252f3019f08950c1914ca31a40de1b5f3b2d5094ad123b",
+        "frequency_mhz": 7349.098205566406
+      },
+      "Ci-b52-f12288": {
+        "sha256": "f1a3de3375b690f52fcdab544316e1dc443ba54897c88b67283463f9819b8bc8",
+        "frequency_mhz": 7349.086761474609
+      },
+      "Ci-b52-f16384": {
+        "sha256": "074a00ffb5cc3ac0a6fdc5ca0f8b8f4239ef0cd0357560ab36bc7bbe1abc49a3",
+        "frequency_mhz": 7349.0753173828125
+      },
+      "Ci-b52-f20480": {
+        "sha256": "e819e1f460139637d59f279fa106add679a1d550107b347bd9af424fc0d2252b",
+        "frequency_mhz": 7349.063873291016
+      },
+      "Ci-b52-f24576": {
+        "sha256": "52da7169f74a755ac88fbedb751640517eb521ddc8c6c794da15c95404298a9d",
+        "frequency_mhz": 7349.052429199219
+      },
+      "Ci-b52-f28672": {
+        "sha256": "ba53ebbcb7df683e44d4e18d593168e90bee94ec3e86a599e87acccc71cff154",
+        "frequency_mhz": 7349.040985107422
+      },
+      "Ci-b52-f32768": {
+        "sha256": "25c888dc739e55463e5f338f1a8d618afad977951da208291565db24d198c479",
+        "frequency_mhz": 7349.029541015625
+      },
+      "Ci-b60-f4096": {
+        "sha256": "2f7bffb2c4cf2faedf257a778569325b73c2a65e8466dd6b8a170be919166e1a",
+        "frequency_mhz": 7325.672149658203
+      },
+      "Ci-b60-f8192": {
+        "sha256": "aecea2b86e3d5705148e9768d8fc22830f35689f2f10991a97243a65f3d2d085",
+        "frequency_mhz": 7325.660705566406
+      },
+      "Ci-b60-f12288": {
+        "sha256": "0cc1ab670a28e127ad6e5a6c1109fc72a29a51c7d5415ee5870c566ff95d6048",
+        "frequency_mhz": 7325.649261474609
+      },
+      "Ci-b60-f16384": {
+        "sha256": "6328237cbb1f01668068d8a631f8b77b158f0c58d797ac579917d85a7b873968",
+        "frequency_mhz": 7325.6378173828125
+      },
+      "Ci-b60-f20480": {
+        "sha256": "0b94b16109c024cb6817a2886f3408f1e434d94f8d241f913bd9670b8acefaa1",
+        "frequency_mhz": 7325.626373291016
+      },
+      "Ci-b60-f24576": {
+        "sha256": "e950dd8ce38402f202720c6e26d948c10250ef1849aac6a3907e3c8ec4158d7c",
+        "frequency_mhz": 7325.614929199219
+      },
+      "Ci-b60-f28672": {
+        "sha256": "0e32947ebad49d38559e59150db96df32d9959a9da56ec0db528da5f50b60039",
+        "frequency_mhz": 7325.603485107422
+      },
+      "Ci-b60-f32768": {
+        "sha256": "72e35be2cdeed76c472b42388d15a6a6b2dce366de3abc2ba8eaa603a54606f8",
+        "frequency_mhz": 7325.592041015625
+      }
+    }
+  },
+  "0049": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc25_guppi_61027_28158_DIAG_3I_ATLAS_0049.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10395752032,
+      "etag": "\"694442ef-26ba29660\"",
+      "tstart": 61027.325902777775,
+      "tsamp": 6.084537002666661,
+      "fch1": 7501.46484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "Ci-b4-f4096": {
+        "sha256": "a8c875eff6ae1c3a9fb056ae16b12de59d8a2ab51e44e4154b46f3436558222b",
+        "frequency_mhz": 7489.734649658203
+      },
+      "Ci-b4-f8192": {
+        "sha256": "0ea5c2781d1580a454e9ed926e6bc14273b7620187da1baca82bf6ff34ca1077",
+        "frequency_mhz": 7489.723205566406
+      },
+      "Ci-b4-f12288": {
+        "sha256": "b78875155310c1383ecd1dd2d6af714791a575e01ff3d6f7b6a316fd8a3189e5",
+        "frequency_mhz": 7489.711761474609
+      },
+      "Ci-b4-f16384": {
+        "sha256": "28cd9d9e97c4cf77daf4b6db66adc6625a9bdea333cf395231599d934bfec8af",
+        "frequency_mhz": 7489.7003173828125
+      },
+      "Ci-b4-f20480": {
+        "sha256": "89eeeac9427488da3227e6aa2327d8c83042a0b1722a3d9c20e17a507b0eef30",
+        "frequency_mhz": 7489.688873291016
+      },
+      "Ci-b4-f24576": {
+        "sha256": "51b118d50c8a55450f4b1c150a80a6f88d432fd6ae7174d8332bf5e7ca8ba0d4",
+        "frequency_mhz": 7489.677429199219
+      },
+      "Ci-b4-f28672": {
+        "sha256": "ffbe9ed4ec7bf4373a9bb2b0f346a496e15a5b523bcca5876fcd20d3abd2e06f",
+        "frequency_mhz": 7489.665985107422
+      },
+      "Ci-b4-f32768": {
+        "sha256": "899aa41227de551da78a09ff61cb33575a98883155a809d637d0384a6cdd9cd5",
+        "frequency_mhz": 7489.654541015625
+      },
+      "Ci-b12-f4096": {
+        "sha256": "efb60850c40150bce55a2642b97a0a12abeeadf89c3b8550f91a4effeb9f64fd",
+        "frequency_mhz": 7466.297149658203
+      },
+      "Ci-b12-f8192": {
+        "sha256": "1d1ec0f7e3a335de09e5bd62681e54ed9339cf8d932c46c8260c8c67d9b510a1",
+        "frequency_mhz": 7466.285705566406
+      },
+      "Ci-b12-f12288": {
+        "sha256": "6abfa8ae4a2c2c0e474bcb16deb2cf5e9c03936b917876cf15ca5d41630fd5bc",
+        "frequency_mhz": 7466.274261474609
+      },
+      "Ci-b12-f16384": {
+        "sha256": "47cbb5a395467f26aa9302022145c233a3be0ceb8f1bf2fc0862e601d01cd666",
+        "frequency_mhz": 7466.2628173828125
+      },
+      "Ci-b12-f20480": {
+        "sha256": "23b7375c1a133bedc0f72ef0f5bce88bd60a04279e503decbe5772a30f95a3c2",
+        "frequency_mhz": 7466.251373291016
+      },
+      "Ci-b12-f24576": {
+        "sha256": "c6bd709141be08d8a11e9da45dc18821b0ed795ee9842d0ee133a73b4ca422a9",
+        "frequency_mhz": 7466.239929199219
+      },
+      "Ci-b12-f28672": {
+        "sha256": "fa2d5dbcc26c84d148fa09b40bc0db5299c7639c4e27f7ab508463088c9f83f7",
+        "frequency_mhz": 7466.228485107422
+      },
+      "Ci-b12-f32768": {
+        "sha256": "b0bb5e291d01de35bb76599c78dfbf1ad6530605c0bfec501716570996d4be4b",
+        "frequency_mhz": 7466.217041015625
+      },
+      "Ci-b20-f4096": {
+        "sha256": "8e45484915c6e6afad1be2e9d1fa5c60167dd59b5bc4afe7726dec16dabb7ff7",
+        "frequency_mhz": 7442.859649658203
+      },
+      "Ci-b20-f8192": {
+        "sha256": "623cc2f3c164f2fee7f0bdb097a266bb411f7dff4f2b94eefabc8a05eb950d45",
+        "frequency_mhz": 7442.848205566406
+      },
+      "Ci-b20-f12288": {
+        "sha256": "f02c982c6359962e5ce96571aaf20f5e61f8c3b7fdba6d605f8e79305f173561",
+        "frequency_mhz": 7442.836761474609
+      },
+      "Ci-b20-f16384": {
+        "sha256": "b4e8c0dc83890cb8a16d01e5319a786d5bc7a185dc00bc05dd0a51a97cae9a8d",
+        "frequency_mhz": 7442.8253173828125
+      },
+      "Ci-b20-f20480": {
+        "sha256": "91f8b62cde81c51a85f1722b8773c1f2bae477906cc1b236de55d43af7a22197",
+        "frequency_mhz": 7442.813873291016
+      },
+      "Ci-b20-f24576": {
+        "sha256": "c77b1542c5c0dfb6e661dc12baf65de502a5556830c48d4d921446fb942e76a3",
+        "frequency_mhz": 7442.802429199219
+      },
+      "Ci-b20-f28672": {
+        "sha256": "299dcdd83b1e100ce8afc3df328911c2c0a22400edc44441cf4b59bcbe1e5546",
+        "frequency_mhz": 7442.790985107422
+      },
+      "Ci-b20-f32768": {
+        "sha256": "9dcf6d28ae8e1941727e908b3829a3b9f6e62ae7f4fafc052a854997754f02e7",
+        "frequency_mhz": 7442.779541015625
+      },
+      "Ci-b28-f4096": {
+        "sha256": "b7108472c790b3eb497eb523b55ed053e79a506e6b6e5d85ddcda7e684eb6267",
+        "frequency_mhz": 7419.422149658203
+      },
+      "Ci-b28-f8192": {
+        "sha256": "dd7573a3f2cbd4a85e16f0cf1f97dbf96850cfc04ad3f0677fb5b0115a093052",
+        "frequency_mhz": 7419.410705566406
+      },
+      "Ci-b28-f12288": {
+        "sha256": "4f50070cafb319771bcc357d849d6163d6fc9502b0b8f9de00bd48d9744c27e3",
+        "frequency_mhz": 7419.399261474609
+      },
+      "Ci-b28-f16384": {
+        "sha256": "3d5d947e1aeb606bc0684c3889ed8d277b08c108a2df1ab9222bf1f9d0e88a9e",
+        "frequency_mhz": 7419.3878173828125
+      },
+      "Ci-b28-f20480": {
+        "sha256": "729cfe654b9267288464f208ad4589bc562f2ad9fa6754f93594e058ddac1196",
+        "frequency_mhz": 7419.376373291016
+      },
+      "Ci-b28-f24576": {
+        "sha256": "c0a857e13ef72cbd8d64c82eb8d7870d0d8d1fb2714ee0de5f9ed0e95d1113c3",
+        "frequency_mhz": 7419.364929199219
+      },
+      "Ci-b28-f28672": {
+        "sha256": "c63e7855cb21c2e2996398aaea39c3878f9499c92bd0c6f9636ca0e59d869b88",
+        "frequency_mhz": 7419.353485107422
+      },
+      "Ci-b28-f32768": {
+        "sha256": "406a0b77ed553a44f008eb81b69fc8f854eda152af330a15d32682582efedc3d",
+        "frequency_mhz": 7419.342041015625
+      },
+      "Ci-b36-f4096": {
+        "sha256": "5a3e657627bdb0c3d9778f97a4f6baf24302a0bbfb3ed8ff7d38fd1114eb3013",
+        "frequency_mhz": 7395.984649658203
+      },
+      "Ci-b36-f8192": {
+        "sha256": "b35b873c706b25161e5049bd12ef297efb0dbd96df312959a6e638c9ad4704e4",
+        "frequency_mhz": 7395.973205566406
+      },
+      "Ci-b36-f12288": {
+        "sha256": "93b181673a3fd3a8b84530e9c370fccbe2e7f72ab4cf247980369cd9f91358cd",
+        "frequency_mhz": 7395.961761474609
+      },
+      "Ci-b36-f16384": {
+        "sha256": "f23f943a09c4685e6b1f5df00b305922cdf37b8285bba88053a514162b0619c1",
+        "frequency_mhz": 7395.9503173828125
+      },
+      "Ci-b36-f20480": {
+        "sha256": "afff3224ac040bf949c05455fe52f9d1e2efa912c266228842aaecbf0a078f3a",
+        "frequency_mhz": 7395.938873291016
+      },
+      "Ci-b36-f24576": {
+        "sha256": "4c4b37204d782da6f75b7a61492fada80b8ef6f6af9711248e7962d9ffa90d71",
+        "frequency_mhz": 7395.927429199219
+      },
+      "Ci-b36-f28672": {
+        "sha256": "e59da85bf9817f012c4fba2f6bb55c4dbf1feba0c3111500c929dc88f81289e3",
+        "frequency_mhz": 7395.915985107422
+      },
+      "Ci-b36-f32768": {
+        "sha256": "a46b95f2a97cc03e2e90205ce5b811c2e9c1d2432d16ec31906f44ee9fb73a1b",
+        "frequency_mhz": 7395.904541015625
+      },
+      "Ci-b44-f4096": {
+        "sha256": "85baf5fa0c05e95ed0e299d17c37b396735fd619460c7a4961cf8ef31393dd81",
+        "frequency_mhz": 7372.547149658203
+      },
+      "Ci-b44-f8192": {
+        "sha256": "4f665309f63ad5c16cdc795b2b5e705c017236f242c8652d202b6878f7cf23b9",
+        "frequency_mhz": 7372.535705566406
+      },
+      "Ci-b44-f12288": {
+        "sha256": "699bb8d2adc0b5e4bafb14b65e626265bce0a7fa883b441b3188ae9a20ca2abd",
+        "frequency_mhz": 7372.524261474609
+      },
+      "Ci-b44-f16384": {
+        "sha256": "de36a56590b8743f109157d6c6d2e4e83e2977b04cdfe6b7b980806deed44de1",
+        "frequency_mhz": 7372.5128173828125
+      },
+      "Ci-b44-f20480": {
+        "sha256": "9f00fdecf62b072e71dec244518d63e97a4fee0679fb9534b992ac357e38ea48",
+        "frequency_mhz": 7372.501373291016
+      },
+      "Ci-b44-f24576": {
+        "sha256": "b5c79edce9be3a1b7d9671ff5aab366fd321307c6144b7d8bd2c18bfcb8b6dcd",
+        "frequency_mhz": 7372.489929199219
+      },
+      "Ci-b44-f28672": {
+        "sha256": "9d728720c4b5251b5e8a1628ab702b8ef8570e9e574226d2ab4ed787f54d5d7d",
+        "frequency_mhz": 7372.478485107422
+      },
+      "Ci-b44-f32768": {
+        "sha256": "6f928a2a0720e261ddd20f048e118476ee527242d5d737f1da601fb01a84441f",
+        "frequency_mhz": 7372.467041015625
+      },
+      "Ci-b52-f4096": {
+        "sha256": "83a1eec51fc58bedee6c3a2b17b42e79dd9b033c12f7e029f4b0f4d99b411061",
+        "frequency_mhz": 7349.109649658203
+      },
+      "Ci-b52-f8192": {
+        "sha256": "6be90aefc5d05443510c48fc27847e2c32d31fcdcc5efb7a8de8beb95045f5b2",
+        "frequency_mhz": 7349.098205566406
+      },
+      "Ci-b52-f12288": {
+        "sha256": "65b61f6f4ed98ec35251352f9b65bf9454d0e521fe531e931e72bcf128ae0cdd",
+        "frequency_mhz": 7349.086761474609
+      },
+      "Ci-b52-f16384": {
+        "sha256": "28997314d73b61ee736b5184240059d09b5f02048b5d905463f7b17dcdb1ce7a",
+        "frequency_mhz": 7349.0753173828125
+      },
+      "Ci-b52-f20480": {
+        "sha256": "8a87b811cb5ffaee389be61fcfd0caeee4c30475a4f001fb2abbf804edc9a0c1",
+        "frequency_mhz": 7349.063873291016
+      },
+      "Ci-b52-f24576": {
+        "sha256": "bcacdf1308ed696068e13187518d6d9f4cef08994ab021d777155be6953d9791",
+        "frequency_mhz": 7349.052429199219
+      },
+      "Ci-b52-f28672": {
+        "sha256": "2e61438cfce0fb9ab52735d71916f98b191653a95346b98565079bcde29e77cd",
+        "frequency_mhz": 7349.040985107422
+      },
+      "Ci-b52-f32768": {
+        "sha256": "976c2b9408bae99237d4a3e2ab13aeffd98e3a71edb6e4c9c6a75e7a5579af31",
+        "frequency_mhz": 7349.029541015625
+      },
+      "Ci-b60-f4096": {
+        "sha256": "8a02e1c847b4b131e9a67f067da61a7e64113fb1f6fc108e2bbe3048a4066503",
+        "frequency_mhz": 7325.672149658203
+      },
+      "Ci-b60-f8192": {
+        "sha256": "13485d000d595785b65835c5baf0861f603d44bc109039e1a72f96ce4ac407c9",
+        "frequency_mhz": 7325.660705566406
+      },
+      "Ci-b60-f12288": {
+        "sha256": "09911dfd60406b744e94d9626d2cb8b63362be0fdef56344504275da4924efba",
+        "frequency_mhz": 7325.649261474609
+      },
+      "Ci-b60-f16384": {
+        "sha256": "86a9a5cd6857c5831148520823b8a1f1e85d9aa44b096c86661c8f9f396548f6",
+        "frequency_mhz": 7325.6378173828125
+      },
+      "Ci-b60-f20480": {
+        "sha256": "238b36705396d9f1c4ce86bd951ce7195e8b2f50a57be4812fc197b80d4cb6e1",
+        "frequency_mhz": 7325.626373291016
+      },
+      "Ci-b60-f24576": {
+        "sha256": "5f4c2879821d9845e055ab729cd9dee1c3fa1f402154ae9a6a5d05dc77df833a",
+        "frequency_mhz": 7325.614929199219
+      },
+      "Ci-b60-f28672": {
+        "sha256": "8cd6b70050eb632ad9d300673dd9a0ddc41ff7fdaf5ad9c398d88bd65a6ceb84",
+        "frequency_mhz": 7325.603485107422
+      },
+      "Ci-b60-f32768": {
+        "sha256": "6196aeb2c447fd2945649d67a53ac50e7f18652841900fc24e8ec7b4b1379be6",
+        "frequency_mhz": 7325.592041015625
+      }
+    }
+  },
+  "0050": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc25_guppi_61027_28476_DIAG_3I_ATLAS_OFF_0050.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10394313654,
+      "etag": "\"694443ea-26b8ca3b6\"",
+      "tstart": 61027.32958333333,
+      "tsamp": 6.084537002666661,
+      "fch1": 7501.46484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "Ci-b4-f4096": {
+        "sha256": "a165102c7b019865029e7ffea0c2d1a28cb2f5b4744d6b20e9f342379cd1d723",
+        "frequency_mhz": 7489.734649658203
+      },
+      "Ci-b4-f8192": {
+        "sha256": "bb46ef8ca26c1705337a59c3b86642b3ca3f837a4775d782edb24db9d739ea4f",
+        "frequency_mhz": 7489.723205566406
+      },
+      "Ci-b4-f12288": {
+        "sha256": "247548a0c57fb19ede9c527e5667ba2ecfeafeed39fc7cd56cf72d6848c16cab",
+        "frequency_mhz": 7489.711761474609
+      },
+      "Ci-b4-f16384": {
+        "sha256": "0a1f7466d4e34e0f60d4386f3cac06ec98e846796a7976493b128ae17169ce28",
+        "frequency_mhz": 7489.7003173828125
+      },
+      "Ci-b4-f20480": {
+        "sha256": "a1f42d964ad9cc31e232b641f5fd5c7b75ee0517c53ec93c0eb6a7abc6909b4c",
+        "frequency_mhz": 7489.688873291016
+      },
+      "Ci-b4-f24576": {
+        "sha256": "dd0b6ceb86e7e4d09f0358f301b841abe969182f496f90f3b6f4e45c241c3b8d",
+        "frequency_mhz": 7489.677429199219
+      },
+      "Ci-b4-f28672": {
+        "sha256": "6e49fd722e642b7a470ddc711a45f27b68dd3cb952108d71a0593357779b8586",
+        "frequency_mhz": 7489.665985107422
+      },
+      "Ci-b4-f32768": {
+        "sha256": "11b896e8ac6e96f78ecd31187b17299470f2cf7307cee241d3d6ad136202aafe",
+        "frequency_mhz": 7489.654541015625
+      },
+      "Ci-b12-f4096": {
+        "sha256": "ebba5760009a9e554f02f63edc675ca41e1c1204cae1a2c90605df3c8583b098",
+        "frequency_mhz": 7466.297149658203
+      },
+      "Ci-b12-f8192": {
+        "sha256": "1413d8d88cb0cf2e3b6e33ec0671cca4c0434276e2bc75070f70171efad25440",
+        "frequency_mhz": 7466.285705566406
+      },
+      "Ci-b12-f12288": {
+        "sha256": "962e9ded71064e2a45bb4fe995e77850152964e8ff498c7a3d7dab08ba6e7e70",
+        "frequency_mhz": 7466.274261474609
+      },
+      "Ci-b12-f16384": {
+        "sha256": "2da50ca9edf9a00e282e4741d47a902e1b45a866980213c3499bd39763069f22",
+        "frequency_mhz": 7466.2628173828125
+      },
+      "Ci-b12-f20480": {
+        "sha256": "619d63f20a09d5943ba0a2fb159582065db1f940ab9cace2725ef2bedcd70495",
+        "frequency_mhz": 7466.251373291016
+      },
+      "Ci-b12-f24576": {
+        "sha256": "ce9df25833457f3c938916f2255141f65e2a9667f7c20acdbd5bf2576631df8b",
+        "frequency_mhz": 7466.239929199219
+      },
+      "Ci-b12-f28672": {
+        "sha256": "6b5df751859f816df0e1100bed662ef6f12f25d3602c4e638ae6fe048eb9cd9d",
+        "frequency_mhz": 7466.228485107422
+      },
+      "Ci-b12-f32768": {
+        "sha256": "3cc16e1a441964bc7374ab2ef08af81b6aeacdd148eccaef5ef911203e9e532d",
+        "frequency_mhz": 7466.217041015625
+      },
+      "Ci-b20-f4096": {
+        "sha256": "d387f241b6dcc55f4a4142d4c82f9e55f716cd7485a423bcfa4670d1d5fdfa9c",
+        "frequency_mhz": 7442.859649658203
+      },
+      "Ci-b20-f8192": {
+        "sha256": "653bee77a734edae46ec8f2735b58e50c09f85d57411a2029d2cee4ece7d1e13",
+        "frequency_mhz": 7442.848205566406
+      },
+      "Ci-b20-f12288": {
+        "sha256": "c672febe21087099ec0a859d6b678fbacfa2d226a12ca3eb911e947900088040",
+        "frequency_mhz": 7442.836761474609
+      },
+      "Ci-b20-f16384": {
+        "sha256": "01956b23058491ed32baf9c1c94dcd5c326f7e746208fa195704f1f2f3e3ae78",
+        "frequency_mhz": 7442.8253173828125
+      },
+      "Ci-b20-f20480": {
+        "sha256": "829bdf2f0dc0159e746e4bfab5e3b419681bdeb3681512e37ad1d7dbd3514236",
+        "frequency_mhz": 7442.813873291016
+      },
+      "Ci-b20-f24576": {
+        "sha256": "7c59eb7bdaeb5cf3f3d772824446196d4bd0decae494a8de13da0d5a06d4748a",
+        "frequency_mhz": 7442.802429199219
+      },
+      "Ci-b20-f28672": {
+        "sha256": "c215ddf8fabe09bbadeb0ca4c3db0d17e5a49f9787e156d6226450ceba76b570",
+        "frequency_mhz": 7442.790985107422
+      },
+      "Ci-b20-f32768": {
+        "sha256": "47694bfef1efbf3f327b9e0da91fe73e479832420320f221a3998de40afe4f31",
+        "frequency_mhz": 7442.779541015625
+      },
+      "Ci-b28-f4096": {
+        "sha256": "ef4ac0fb241b08edf5353281a102644b73654decdd66a8039cbca90029486725",
+        "frequency_mhz": 7419.422149658203
+      },
+      "Ci-b28-f8192": {
+        "sha256": "6e6c69b14aeda36ecc8ab72f551c897993bf70899b4e6968e9e689c7ba423b9c",
+        "frequency_mhz": 7419.410705566406
+      },
+      "Ci-b28-f12288": {
+        "sha256": "e31c23313c3be48ec2eb6df86b6fd2eff88d680170c94acc5da596e90f2cd552",
+        "frequency_mhz": 7419.399261474609
+      },
+      "Ci-b28-f16384": {
+        "sha256": "50c4f941e15cf70b52775d58d9a696f12fec41ad8c4805df1310d5a411db4454",
+        "frequency_mhz": 7419.3878173828125
+      },
+      "Ci-b28-f20480": {
+        "sha256": "f987b57c0fe959d8ff1ba930a3ced636c5f572e150c70a0565bc3ead0ce9cdb9",
+        "frequency_mhz": 7419.376373291016
+      },
+      "Ci-b28-f24576": {
+        "sha256": "10976be28896861416b50c9c9b5c0cec95183cb6b5f9af64cece756370a60e9c",
+        "frequency_mhz": 7419.364929199219
+      },
+      "Ci-b28-f28672": {
+        "sha256": "568a971d047bcd6fb1ce941f2a4311994a7a77fadafd64de4459a6dac7a5584f",
+        "frequency_mhz": 7419.353485107422
+      },
+      "Ci-b28-f32768": {
+        "sha256": "3f9050a334fb1d99eb9e0a5be62c61d10c23b4a5f9e74a5f66c9b0b15328e0e4",
+        "frequency_mhz": 7419.342041015625
+      },
+      "Ci-b36-f4096": {
+        "sha256": "6d43d09d44a921d4ad9d3659b8206ac2e8b8076d3c892f52a51da80a37c98a83",
+        "frequency_mhz": 7395.984649658203
+      },
+      "Ci-b36-f8192": {
+        "sha256": "7e6cc0c1446110a59ca4d81b43d42ba513f3e590747415f2f6ed4cbc0a2e497d",
+        "frequency_mhz": 7395.973205566406
+      },
+      "Ci-b36-f12288": {
+        "sha256": "ac81c8ae0628791983dfa9ea8ba7c3c889cb6183192020b724bbdb3ea52cc97f",
+        "frequency_mhz": 7395.961761474609
+      },
+      "Ci-b36-f16384": {
+        "sha256": "9a807481828cfc0ceedeef3f6013deb07a1f2fcc2d9cb6e368caca3a4e0ec4c1",
+        "frequency_mhz": 7395.9503173828125
+      },
+      "Ci-b36-f20480": {
+        "sha256": "dc37bd88335b79d6ed352bc244708c2ba8f1ca608eeeabee2182d1f1f5a4d89c",
+        "frequency_mhz": 7395.938873291016
+      },
+      "Ci-b36-f24576": {
+        "sha256": "22375f43abfd3609d599b9aad47c3d689f5ae41d8e12c91d0e3126085e722deb",
+        "frequency_mhz": 7395.927429199219
+      },
+      "Ci-b36-f28672": {
+        "sha256": "b3a255001b40e985c2f0af860fdca8bf7503d1a80ae608333ba4167a13842b6c",
+        "frequency_mhz": 7395.915985107422
+      },
+      "Ci-b36-f32768": {
+        "sha256": "1b25e9e2ce6694c48ab383c25cf52d28306ecbe828703b92207e1de38fb601a9",
+        "frequency_mhz": 7395.904541015625
+      },
+      "Ci-b44-f4096": {
+        "sha256": "c06076a197c5ce52d7d1b255c2d9553a172bd4f751fb9dddeb59d40e08566fd2",
+        "frequency_mhz": 7372.547149658203
+      },
+      "Ci-b44-f8192": {
+        "sha256": "abe99ad355954f1ac6a8e617a5c43d21114b53daeec62cd7d02c626ddfaac499",
+        "frequency_mhz": 7372.535705566406
+      },
+      "Ci-b44-f12288": {
+        "sha256": "747da643c58f8b65b86a2ca1c55a0f6d46212cff9d6f0dafe13fc53f03b17651",
+        "frequency_mhz": 7372.524261474609
+      },
+      "Ci-b44-f16384": {
+        "sha256": "2e6149a726e52d21580b5553b388d316b8e7e723e953cfa9e31d57f425353238",
+        "frequency_mhz": 7372.5128173828125
+      },
+      "Ci-b44-f20480": {
+        "sha256": "df7daec94643eca2b03f5f8af2390065083f44f5e6feae4fb89dec6556f63b17",
+        "frequency_mhz": 7372.501373291016
+      },
+      "Ci-b44-f24576": {
+        "sha256": "a036b18cc6e5dd9559728db241eecb9c4f485a1cfe2eeebb102bb80d0eecebec",
+        "frequency_mhz": 7372.489929199219
+      },
+      "Ci-b44-f28672": {
+        "sha256": "479cf9d7822a463289fbc377961e44904e0bb76f586cf51c1e37b354f6dfb7c9",
+        "frequency_mhz": 7372.478485107422
+      },
+      "Ci-b44-f32768": {
+        "sha256": "a79145569cc610fce6c0aedda522f2f4ef8adbdfa64eebe82d7a8015dd3051ac",
+        "frequency_mhz": 7372.467041015625
+      },
+      "Ci-b52-f4096": {
+        "sha256": "a2595d563d2d7c9793ecaeeb8e237d7b23a99d9464f07f746fa4b602654ddee7",
+        "frequency_mhz": 7349.109649658203
+      },
+      "Ci-b52-f8192": {
+        "sha256": "89888e7101f4b0b7dbaf2be5366f11f045f0a8fdc4f7d6f0dce3548548ea4fb3",
+        "frequency_mhz": 7349.098205566406
+      },
+      "Ci-b52-f12288": {
+        "sha256": "81aae0873f0bc8b6293cc535f195f5e876806d889e45bbc0ac1c29234dbeddf4",
+        "frequency_mhz": 7349.086761474609
+      },
+      "Ci-b52-f16384": {
+        "sha256": "c2bb77adc53faf216839fd2f38883065811e2646cf33192e6bf3e575a1236679",
+        "frequency_mhz": 7349.0753173828125
+      },
+      "Ci-b52-f20480": {
+        "sha256": "d541bbf42eb3fa04733dfd45adc3fdbd6196cdb1eb7e8e6c2797ec99a44c095e",
+        "frequency_mhz": 7349.063873291016
+      },
+      "Ci-b52-f24576": {
+        "sha256": "27f0ddee7d39751ff80f804c57dd21e36bb9c2b222937f8b9771640681323210",
+        "frequency_mhz": 7349.052429199219
+      },
+      "Ci-b52-f28672": {
+        "sha256": "dddcbf2dc2210adfea27c43e6358f248ecb8a7396e7a212d0b06376963b1e073",
+        "frequency_mhz": 7349.040985107422
+      },
+      "Ci-b52-f32768": {
+        "sha256": "fa5c0254183da7e3cca8ad273f5c4f4eccb110e46cc0bed9169ec7f9057b67da",
+        "frequency_mhz": 7349.029541015625
+      },
+      "Ci-b60-f4096": {
+        "sha256": "d53e5f75adeeb7e3761b1d00a28588a77a23808f43a032967b3fba5bea5c963b",
+        "frequency_mhz": 7325.672149658203
+      },
+      "Ci-b60-f8192": {
+        "sha256": "6b7b3fbe513942bcf6f5a9a21c5cde6e18f61bcd65d19fb4cb0eed3196563b1f",
+        "frequency_mhz": 7325.660705566406
+      },
+      "Ci-b60-f12288": {
+        "sha256": "ba97e7462ad577d1fc9dd4ca2275d41dede044eed776c7c5340c25ab2b8be4b0",
+        "frequency_mhz": 7325.649261474609
+      },
+      "Ci-b60-f16384": {
+        "sha256": "05fcae6f368c3df5f4eb56c6daf9d7d6ade4da30eb957504f0bd1a76d7564fe2",
+        "frequency_mhz": 7325.6378173828125
+      },
+      "Ci-b60-f20480": {
+        "sha256": "9ea87f7467bd32bdfdc57dec37e009abb02a2400703c42ff319d1733562501b3",
+        "frequency_mhz": 7325.626373291016
+      },
+      "Ci-b60-f24576": {
+        "sha256": "d02032e81da6088b6e6590bdec9fea719ba033ff682403b9688c03c46202a67f",
+        "frequency_mhz": 7325.614929199219
+      },
+      "Ci-b60-f28672": {
+        "sha256": "2efde0233cd5d8900e860b8ef77ea7e14f17dc517362cd73a2be5e9ff93f33e1",
+        "frequency_mhz": 7325.603485107422
+      },
+      "Ci-b60-f32768": {
+        "sha256": "29a880a4e25c394b8be225dd7a66ed0f85d004f870b608aa72160d4c392b60a9",
+        "frequency_mhz": 7325.592041015625
+      }
+    }
+  }
+}

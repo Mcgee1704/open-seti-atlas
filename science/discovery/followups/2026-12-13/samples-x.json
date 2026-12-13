@@ -1,0 +1,1676 @@
+{
+  "0061": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc21_guppi_61027_31308_DIAG_3I_ATLAS_0061.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10235688703,
+      "etag": "\"69444729-2621836ff\"",
+      "tstart": 61027.36236111111,
+      "tsamp": 6.084537002666661,
+      "fch1": 12188.96484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "X-b4-f4096": {
+        "sha256": "15a7a3b5ed16d360e32f3f6b499211f5f058391d892b073fa5fc347fe99d33eb",
+        "frequency_mhz": 12177.234649658203
+      },
+      "X-b4-f8192": {
+        "sha256": "c2f7aaee96c0a9fd50619db3d0e6fa65b6b43719f570e1ac27015540359c94c1",
+        "frequency_mhz": 12177.223205566406
+      },
+      "X-b4-f12288": {
+        "sha256": "c388bb368dd71ee9481cf006dcfdcf58f877fb9796dddc1ecdffa49c569428b9",
+        "frequency_mhz": 12177.21176147461
+      },
+      "X-b4-f16384": {
+        "sha256": "9013c43df0f65ac6dcce3a89e8bd354ae21d241d1772f841d1c37c9e71bebe89",
+        "frequency_mhz": 12177.200317382812
+      },
+      "X-b4-f20480": {
+        "sha256": "bc8ecaf25f98add883997ea7dc98fdf7bd6eab662e02d72343c8565cef36d5c9",
+        "frequency_mhz": 12177.188873291016
+      },
+      "X-b4-f24576": {
+        "sha256": "1e19be38e9b08cd5ce4b2b64e68cc7cbfb78c03ec3df66bb5e2fb8f8ec89111f",
+        "frequency_mhz": 12177.177429199219
+      },
+      "X-b4-f28672": {
+        "sha256": "ae3bb8df983e3d4b3fba60d4c79cc16612c6b4c7b628b186cac3ca1506923ff2",
+        "frequency_mhz": 12177.165985107422
+      },
+      "X-b4-f32768": {
+        "sha256": "0161a46878102b2a4f3c8d254b6c7622410284322f3223c05c89c7fadfa28cec",
+        "frequency_mhz": 12177.154541015625
+      },
+      "X-b12-f4096": {
+        "sha256": "928b8f57cbcffcbe1e28087404350821c29c4f76c57396a6d96ddd920305ef5a",
+        "frequency_mhz": 12153.797149658203
+      },
+      "X-b12-f8192": {
+        "sha256": "1972f3e2e8ed83700ee2f381a653b5d2d9e75bc55aadd87cf47e090c035231fd",
+        "frequency_mhz": 12153.785705566406
+      },
+      "X-b12-f12288": {
+        "sha256": "843f14a8cf941456bdb7210985eabd8a282ae1821ba731854526d3a13ffa5530",
+        "frequency_mhz": 12153.77426147461
+      },
+      "X-b12-f16384": {
+        "sha256": "781d2217326835aaefdd421283132a7fa373c2e9684f9f916132c146f0021072",
+        "frequency_mhz": 12153.762817382812
+      },
+      "X-b12-f20480": {
+        "sha256": "3c987951df3c26d84c88825ad4982df88439b94bb41e2fd65c18c9b893efccb4",
+        "frequency_mhz": 12153.751373291016
+      },
+      "X-b12-f24576": {
+        "sha256": "f97165a07248db842e01e2c4041e2811d599be65956d671330b69de900bb50ea",
+        "frequency_mhz": 12153.739929199219
+      },
+      "X-b12-f28672": {
+        "sha256": "9a5e5cf179b3656f05ff3af11cb28675337286c303cd2a7f46213f1ece955d5d",
+        "frequency_mhz": 12153.728485107422
+      },
+      "X-b12-f32768": {
+        "sha256": "30ac5b2642a12e4f96ba896ac707eb56a38a021f3b34a7f6aea7f32207c6dff9",
+        "frequency_mhz": 12153.717041015625
+      },
+      "X-b20-f4096": {
+        "sha256": "6793b3da7401cec1d6abb5fc219801ce348a15eb515def7531fa79dac13f4224",
+        "frequency_mhz": 12130.359649658203
+      },
+      "X-b20-f8192": {
+        "sha256": "644d32b0521290892a9f36c22d0bf7576f6a7e67b1baac7abb30d9cfd8ce9df3",
+        "frequency_mhz": 12130.348205566406
+      },
+      "X-b20-f12288": {
+        "sha256": "0cd07314c1f2461022ed271cc9fd3a8f547dc5e8c3eb1fc4332fecd4b33dca55",
+        "frequency_mhz": 12130.33676147461
+      },
+      "X-b20-f16384": {
+        "sha256": "ecebbd05f6bf04d79279fcbdcf13a655de53fe1e1b5e84b5154affd870789f31",
+        "frequency_mhz": 12130.325317382812
+      },
+      "X-b20-f20480": {
+        "sha256": "3a6d75be25c27f355cb720d90578ff1508653f5794b78d013242e98f5b51e287",
+        "frequency_mhz": 12130.313873291016
+      },
+      "X-b20-f24576": {
+        "sha256": "a76be4dade9bb093c93c9222097f8c9f771dd3f1e916dd710bb47d1cd3135fc5",
+        "frequency_mhz": 12130.302429199219
+      },
+      "X-b20-f28672": {
+        "sha256": "3ede994489d0085d589a6b77ab4a92b4004ee3b0fe924e9c927d834461b5819b",
+        "frequency_mhz": 12130.290985107422
+      },
+      "X-b20-f32768": {
+        "sha256": "4891864f45e397ff6d43084085ebaa4a53b0b415c4efffeb2e9e68a8c39c8af3",
+        "frequency_mhz": 12130.279541015625
+      },
+      "X-b28-f4096": {
+        "sha256": "1bfa1124436f07f57051738386dd07a29a1334e182c07fe97239e0252747b762",
+        "frequency_mhz": 12106.922149658203
+      },
+      "X-b28-f8192": {
+        "sha256": "7b29173477e2de8de00c17f52fd591b767ac1e377f19b41dd4ed198eeee03e5d",
+        "frequency_mhz": 12106.910705566406
+      },
+      "X-b28-f12288": {
+        "sha256": "4dcfdec1a9a1da399b50c9337ad773207942edd9e85a641f63afda02a0550f97",
+        "frequency_mhz": 12106.89926147461
+      },
+      "X-b28-f16384": {
+        "sha256": "2f352b5193e7aae09a04a87c485ebbc902a3b7b1e29013b6c34f775bdab11a97",
+        "frequency_mhz": 12106.887817382812
+      },
+      "X-b28-f20480": {
+        "sha256": "985bb5fd6fb06ba8250297473944203abadf8d3813977cd95fbf36d50dd3e3b8",
+        "frequency_mhz": 12106.876373291016
+      },
+      "X-b28-f24576": {
+        "sha256": "afb366839c99eb10cd59a28148771e9abd3dbd114ddce754e800a8809e883549",
+        "frequency_mhz": 12106.864929199219
+      },
+      "X-b28-f28672": {
+        "sha256": "362033376ae251e01074d37b8059318da7c0010ce60268ccbc06de132963f2cd",
+        "frequency_mhz": 12106.853485107422
+      },
+      "X-b28-f32768": {
+        "sha256": "879d2290761db63612e46d4f5099ae43d6ecde6179e29991adf3d584fd9ebbd3",
+        "frequency_mhz": 12106.842041015625
+      },
+      "X-b36-f4096": {
+        "sha256": "95a0120ff1268f78e2204b1e8aa80b522dc1d89d522d84400454fc5503b352fc",
+        "frequency_mhz": 12083.484649658203
+      },
+      "X-b36-f8192": {
+        "sha256": "a6b07c009e28c57d9d4c7bdfac00f4ddf25b57579c5750a830fab6a81be61565",
+        "frequency_mhz": 12083.473205566406
+      },
+      "X-b36-f12288": {
+        "sha256": "f9f92da28cfddfbf1dcb9780d9115c7383075f27f11fb1ec10c7bee4c3fcf00a",
+        "frequency_mhz": 12083.46176147461
+      },
+      "X-b36-f16384": {
+        "sha256": "8340eda585d430bd9f90562276d13a25382f72e37b7a352cecfeeeb5d42585d4",
+        "frequency_mhz": 12083.450317382812
+      },
+      "X-b36-f20480": {
+        "sha256": "630c44f44669e543b765ffe010d1ec5952cc01e197f8594c98740f856e1bd6bf",
+        "frequency_mhz": 12083.438873291016
+      },
+      "X-b36-f24576": {
+        "sha256": "a134d27e0c3f073369b310e666a0cd20bcc4df183e99eae541e7554db46f7c6b",
+        "frequency_mhz": 12083.427429199219
+      },
+      "X-b36-f28672": {
+        "sha256": "036a3db42d8631a96037848bf21b1c1ebdedf81b25975366f3d8fb56515c56fa",
+        "frequency_mhz": 12083.415985107422
+      },
+      "X-b36-f32768": {
+        "sha256": "cdc529dbef2a77a639eddb34d53c40a52dfbf8c77e1eaacb509eb11f4c65f881",
+        "frequency_mhz": 12083.404541015625
+      },
+      "X-b44-f4096": {
+        "sha256": "114eee139790523278ff977947d181bcd7262efec7891938b3573f4c5ebf8eef",
+        "frequency_mhz": 12060.047149658203
+      },
+      "X-b44-f8192": {
+        "sha256": "426fbaeaecbb949e8e5a89ec186b03ca2a70f8c4c1a146e1833dcec2bb8ac3a6",
+        "frequency_mhz": 12060.035705566406
+      },
+      "X-b44-f12288": {
+        "sha256": "8c18d4a74c3b602f7e94190c475fbed8b51f7d230e5d518d44b0cad37f6f3e5c",
+        "frequency_mhz": 12060.02426147461
+      },
+      "X-b44-f16384": {
+        "sha256": "d38ecf67acd900879034731e04d683e2eb28f6c830f013af48ee56e2abf450f0",
+        "frequency_mhz": 12060.012817382812
+      },
+      "X-b44-f20480": {
+        "sha256": "249cdc88cd72e30ec4d24c23a50dabc27c25baca3490ab5066e93a17b9b9c95a",
+        "frequency_mhz": 12060.001373291016
+      },
+      "X-b44-f24576": {
+        "sha256": "8b80017cd854c140aae5eaa35caa20a1a7da983cb60ed0887027a4c4ab77272e",
+        "frequency_mhz": 12059.989929199219
+      },
+      "X-b44-f28672": {
+        "sha256": "26aaa4629b0143a9903d83aafdbbcf9e50f1b0520ad5b474ebcac8f61e0144f5",
+        "frequency_mhz": 12059.978485107422
+      },
+      "X-b44-f32768": {
+        "sha256": "5c0829376e2f668707de9efe02e723ff22d2222b9b926646d19f6f795b6b74fa",
+        "frequency_mhz": 12059.967041015625
+      },
+      "X-b52-f4096": {
+        "sha256": "76ccd07d3e0310700049a16552c15cd7c815a018810e311d4a47d9378947506a",
+        "frequency_mhz": 12036.609649658203
+      },
+      "X-b52-f8192": {
+        "sha256": "c49c2725ba0dcbe6fa892025ac8cfe5fe8a9837c4b2858afb3a394dced8a92bf",
+        "frequency_mhz": 12036.598205566406
+      },
+      "X-b52-f12288": {
+        "sha256": "d6444dfa0b2da536e827f78e675b545e0b098d97f64727357f0b8010b5f37c28",
+        "frequency_mhz": 12036.58676147461
+      },
+      "X-b52-f16384": {
+        "sha256": "a42f88864d3534bc70bdfa78e834be2899866c6355e2fa1e1e81f9b94a006ef0",
+        "frequency_mhz": 12036.575317382812
+      },
+      "X-b52-f20480": {
+        "sha256": "5e36e42c80c48986dafe7b18ede6285ad65461d6bd88c16fc8bfd8a44ebdc55f",
+        "frequency_mhz": 12036.563873291016
+      },
+      "X-b52-f24576": {
+        "sha256": "6153722af4c4816ec69339451901ce38e31204f4a16e857b5415403b4a8792c9",
+        "frequency_mhz": 12036.552429199219
+      },
+      "X-b52-f28672": {
+        "sha256": "8586fb3ec5b3d632c56cd8de5cdca10cb2d0733bf20435dfe3bda32daf7d2099",
+        "frequency_mhz": 12036.540985107422
+      },
+      "X-b52-f32768": {
+        "sha256": "3041e82b23db9dd82bc4a0261141188fe3fc55eb2160128f4ae8f81c6d442c9c",
+        "frequency_mhz": 12036.529541015625
+      },
+      "X-b60-f4096": {
+        "sha256": "cece60b03723782bc3dc9034d767d4727c6285d14b84ba256bf245914031e2f4",
+        "frequency_mhz": 12013.172149658203
+      },
+      "X-b60-f8192": {
+        "sha256": "5a54b4e89d8c299a3738044ccf3ea8155e166faab6953c7873500b83e957230b",
+        "frequency_mhz": 12013.160705566406
+      },
+      "X-b60-f12288": {
+        "sha256": "1f33f0c81648dfd4a1c06512ba6d14952de3253064ca9f32668e4f9237ec54f7",
+        "frequency_mhz": 12013.14926147461
+      },
+      "X-b60-f16384": {
+        "sha256": "7044ad43dc599d6db07807010a14fa302d9b573b636449e98001307a49e8f0f8",
+        "frequency_mhz": 12013.137817382812
+      },
+      "X-b60-f20480": {
+        "sha256": "6223aeb9ba63daacb0f37e6d048a5e49a3da27c8f61c4a86becb41618f2c97d1",
+        "frequency_mhz": 12013.126373291016
+      },
+      "X-b60-f24576": {
+        "sha256": "e4e34931a426a7b2754f6f181b523f751dd5900604c57f8c485d3da1f6c5b549",
+        "frequency_mhz": 12013.114929199219
+      },
+      "X-b60-f28672": {
+        "sha256": "ea17ba8d6cae469f2e905486f199331568dba9c3eeca9c9ca18e7217e300348d",
+        "frequency_mhz": 12013.103485107422
+      },
+      "X-b60-f32768": {
+        "sha256": "428bfab44a2e3296547ce901f1ae1a017156e3ac092f412fe5191d7466ee0493",
+        "frequency_mhz": 12013.092041015625
+      }
+    }
+  },
+  "0062": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc21_guppi_61027_31626_DIAG_3I_ATLAS_OFF_0062.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10233162594,
+      "etag": "\"69444827-261f1ab62\"",
+      "tstart": 61027.36604166667,
+      "tsamp": 6.084537002666661,
+      "fch1": 12188.96484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "X-b4-f4096": {
+        "sha256": "6be2982de39c4fcbb5b7eddf214d206e986b9f59499158c639f4176b04ac6750",
+        "frequency_mhz": 12177.234649658203
+      },
+      "X-b4-f8192": {
+        "sha256": "6bda3d7ff81a66b5fa264c5ac439ae745b666cf0eba1d9868e8a39a3a1a7bcc8",
+        "frequency_mhz": 12177.223205566406
+      },
+      "X-b4-f12288": {
+        "sha256": "824244383d4eb02c6cfd92318465272a6ead0c7f0a2db31d9201f90f2b06792b",
+        "frequency_mhz": 12177.21176147461
+      },
+      "X-b4-f16384": {
+        "sha256": "7a91a21a6fce6f5d4d346045335fa4d7d01f5e09d710586ac79b1fe56de8ca2b",
+        "frequency_mhz": 12177.200317382812
+      },
+      "X-b4-f20480": {
+        "sha256": "dcbe273641e064196eaac9f306b737529275969a507e9531850ae8aa9850097f",
+        "frequency_mhz": 12177.188873291016
+      },
+      "X-b4-f24576": {
+        "sha256": "0a6f3c76fe4af249ec17c9d6eb2c5b799d74a69b4fc7519d1870524f3399fabb",
+        "frequency_mhz": 12177.177429199219
+      },
+      "X-b4-f28672": {
+        "sha256": "c4e3e1f8771ff8e8f2cc5c62a963c08505f1f5c5f4b28a2b9706b45c61166f80",
+        "frequency_mhz": 12177.165985107422
+      },
+      "X-b4-f32768": {
+        "sha256": "908e974969b8f09ecade47bca76115140836ed94ed7c8e9c5164689f5f71f010",
+        "frequency_mhz": 12177.154541015625
+      },
+      "X-b12-f4096": {
+        "sha256": "18fc0409d9f6df930f06e639c6cb39dfe8ce80c0aee9b24b5d2f8ec0b923e3fd",
+        "frequency_mhz": 12153.797149658203
+      },
+      "X-b12-f8192": {
+        "sha256": "eb50e5bb3cff8ad6ec849ba5bdae438ffc3da229b8174e1e368524a6fe2dec6b",
+        "frequency_mhz": 12153.785705566406
+      },
+      "X-b12-f12288": {
+        "sha256": "dee84fbd1ed891c1b38dc485b09bd88b34dc209f711364a96617936cd8cc2ebd",
+        "frequency_mhz": 12153.77426147461
+      },
+      "X-b12-f16384": {
+        "sha256": "5c49b85ec07d5f79d13de470874bb590b8931636e5bb62e67a365112b9194072",
+        "frequency_mhz": 12153.762817382812
+      },
+      "X-b12-f20480": {
+        "sha256": "702bbaf970c00a0934bd9f5a62edc699123d02ea3e14b0a606cec2e131f79ebb",
+        "frequency_mhz": 12153.751373291016
+      },
+      "X-b12-f24576": {
+        "sha256": "201cdbc859bf698536fd3dd36be362c4e24ebc9f66fb0a98896d9ab81316b253",
+        "frequency_mhz": 12153.739929199219
+      },
+      "X-b12-f28672": {
+        "sha256": "e61674b9ad659423769b5e76cac264938d96a53cf621dd91fe7dba15dc33bebb",
+        "frequency_mhz": 12153.728485107422
+      },
+      "X-b12-f32768": {
+        "sha256": "9d251e4daa0f265d2aa73967481bced1996c4c072951d078b87889a6827241a1",
+        "frequency_mhz": 12153.717041015625
+      },
+      "X-b20-f4096": {
+        "sha256": "1e0c943e33b86a9a4f01e9fbed543341f648ff7554317709a0a18cce2c16baf4",
+        "frequency_mhz": 12130.359649658203
+      },
+      "X-b20-f8192": {
+        "sha256": "9f8dfe3e3b3921f084e5746397a35e5c2be52cc37d80bcbd95074db202a27373",
+        "frequency_mhz": 12130.348205566406
+      },
+      "X-b20-f12288": {
+        "sha256": "b371fc1c9871570b1b1d7653e773d1dd27f69fd3be75c5996bd0f34afd296372",
+        "frequency_mhz": 12130.33676147461
+      },
+      "X-b20-f16384": {
+        "sha256": "6d2c18c7398f3a7dbef42755959deac971acef60249b50dab7e41c9981b41686",
+        "frequency_mhz": 12130.325317382812
+      },
+      "X-b20-f20480": {
+        "sha256": "014a83fbde81f1bf9c31205b6c689164cbf51df58d929c0e023b64f21650cd37",
+        "frequency_mhz": 12130.313873291016
+      },
+      "X-b20-f24576": {
+        "sha256": "0c0603f2ec05aeb00e253ec8eb78cca3a43c7ba6281e5c9d5ef5c500406ef76d",
+        "frequency_mhz": 12130.302429199219
+      },
+      "X-b20-f28672": {
+        "sha256": "88cf6a7385c6e46e84d97671d51fa08078c21bb2528ae5248a49e55052955404",
+        "frequency_mhz": 12130.290985107422
+      },
+      "X-b20-f32768": {
+        "sha256": "e4333e440d168ab37e46f7fed6a0e07560413fd25eb813ff962f65bcdbaa5791",
+        "frequency_mhz": 12130.279541015625
+      },
+      "X-b28-f4096": {
+        "sha256": "021dea044ba5cd436cf4bba328216be221da38c118351dc029d36d9956f32eae",
+        "frequency_mhz": 12106.922149658203
+      },
+      "X-b28-f8192": {
+        "sha256": "fa46ba19fb251c0aae9375aa5c289a44f4db1c3ab852fc4eae97f4e2feefdcc7",
+        "frequency_mhz": 12106.910705566406
+      },
+      "X-b28-f12288": {
+        "sha256": "0c1b2a71650b56348c649de1bb808b1bbf86e78dc44c7100c05442815b191639",
+        "frequency_mhz": 12106.89926147461
+      },
+      "X-b28-f16384": {
+        "sha256": "cb9db1a6cc651ce9530f5368e09e63742033d83a0488b7c55472f7586163bd97",
+        "frequency_mhz": 12106.887817382812
+      },
+      "X-b28-f20480": {
+        "sha256": "09aaebea6fdef9635720743379ab8c2f09eab870c891f287f63bc7677695f863",
+        "frequency_mhz": 12106.876373291016
+      },
+      "X-b28-f24576": {
+        "sha256": "81b74e046efffe3054db6c02eb00d96d5c204981cbccd576cbc907f0647e179e",
+        "frequency_mhz": 12106.864929199219
+      },
+      "X-b28-f28672": {
+        "sha256": "eacb6bfcad38c9e2c047710176c72fb58ebf9d1dff7c92c5c27d75c7ba012209",
+        "frequency_mhz": 12106.853485107422
+      },
+      "X-b28-f32768": {
+        "sha256": "4481c3b1aa8205a12dc8a79bf281b3a766b9d59e4d709492c5d0d49bd4d1b4b1",
+        "frequency_mhz": 12106.842041015625
+      },
+      "X-b36-f4096": {
+        "sha256": "7af2acbf4141718ab781c473003fe943bbf5e369dd57bb5826cbde6e5f7e70fc",
+        "frequency_mhz": 12083.484649658203
+      },
+      "X-b36-f8192": {
+        "sha256": "4dc8cb1f2a8f7c0f4ebb5eda2cb8b9d76d1e0d8653fc9c30c3159d6609e97cc5",
+        "frequency_mhz": 12083.473205566406
+      },
+      "X-b36-f12288": {
+        "sha256": "7d6cf8e94c68815020cc7d9fd544d00b3604072fc1e4d3fb7142815870404414",
+        "frequency_mhz": 12083.46176147461
+      },
+      "X-b36-f16384": {
+        "sha256": "657bd29656c96fdd7909c8b78fc17cfd8d9450cd162be5ec435bee8028711920",
+        "frequency_mhz": 12083.450317382812
+      },
+      "X-b36-f20480": {
+        "sha256": "288dc22608001d81b346f247e3583a12251918cff17c0343c5053cc8bf7ac7fa",
+        "frequency_mhz": 12083.438873291016
+      },
+      "X-b36-f24576": {
+        "sha256": "a3068e3722403333a66f19af4261329717ec26cc0592af49d3a8502f8a6a0350",
+        "frequency_mhz": 12083.427429199219
+      },
+      "X-b36-f28672": {
+        "sha256": "32a70e5131ca0d498cea94ad357a077acc5a4c05f5051786b1f2e427afe8f0ec",
+        "frequency_mhz": 12083.415985107422
+      },
+      "X-b36-f32768": {
+        "sha256": "a74b6e01cde5bc8bde61a0829a7a25ad743363a6cc2919755e0d2bdbddcd2883",
+        "frequency_mhz": 12083.404541015625
+      },
+      "X-b44-f4096": {
+        "sha256": "642a8ee315c67094a600477e7e004edbbc130571ca9616c8de3ec28ebc1439c5",
+        "frequency_mhz": 12060.047149658203
+      },
+      "X-b44-f8192": {
+        "sha256": "4c76c32b72d62df1f140bc3a54523d315e657f137f91e15963ff7c29baec292b",
+        "frequency_mhz": 12060.035705566406
+      },
+      "X-b44-f12288": {
+        "sha256": "80d59dc34d39a1c90e8bd1d8ab114ebf56a684ec5a673c463f7535bea3b1082e",
+        "frequency_mhz": 12060.02426147461
+      },
+      "X-b44-f16384": {
+        "sha256": "3981fa8b060710ced51c3ec0d6a963fc5253d3a4a78f29949c9c468bb4b868bc",
+        "frequency_mhz": 12060.012817382812
+      },
+      "X-b44-f20480": {
+        "sha256": "9b271fd0d94dabd7222438a9262c90c4b862c38e91972bdebae4352e621993c6",
+        "frequency_mhz": 12060.001373291016
+      },
+      "X-b44-f24576": {
+        "sha256": "393f88bfeddcd4415ab67b8f66251875753b498a8a63b3e08064bf18e2445524",
+        "frequency_mhz": 12059.989929199219
+      },
+      "X-b44-f28672": {
+        "sha256": "4efd655c7e10987294f6da3d3bdab1be1384051af6bd8263fc9126d2c9a64264",
+        "frequency_mhz": 12059.978485107422
+      },
+      "X-b44-f32768": {
+        "sha256": "d014cb805879c130f76cf5ac1795819267c99b3814cdd54fab706bb58ede9898",
+        "frequency_mhz": 12059.967041015625
+      },
+      "X-b52-f4096": {
+        "sha256": "8c464407322157831a3d5c08d87f45988cdc1774f6183c44bd25cc7fd652774f",
+        "frequency_mhz": 12036.609649658203
+      },
+      "X-b52-f8192": {
+        "sha256": "0c32fd8de9ed5ad3d0cc5db6e4d0ee7da0514d1bb8a36c8bd2755f2a5d99b308",
+        "frequency_mhz": 12036.598205566406
+      },
+      "X-b52-f12288": {
+        "sha256": "b90a299df352415dea1e7e45f7e6003b81083738ab6ce4e793c542e42667cf30",
+        "frequency_mhz": 12036.58676147461
+      },
+      "X-b52-f16384": {
+        "sha256": "66dd3ec02c7c8c7c0cc91cd7d76050cc20d09eef0ad7d322891772b3113d4f84",
+        "frequency_mhz": 12036.575317382812
+      },
+      "X-b52-f20480": {
+        "sha256": "40677897adb2465f41b4aef7853c49cc95ed440138ee3ddc1828a67c40fc606e",
+        "frequency_mhz": 12036.563873291016
+      },
+      "X-b52-f24576": {
+        "sha256": "e09a5897bbddc0f8c48ab7ec5730ddfc4b34b3e1d0dc2f65f9e3b10c3362337f",
+        "frequency_mhz": 12036.552429199219
+      },
+      "X-b52-f28672": {
+        "sha256": "b9e3c89061b8ead6b126478c397993dcdf80025eea0d2ef0dfe3989b6dab9732",
+        "frequency_mhz": 12036.540985107422
+      },
+      "X-b52-f32768": {
+        "sha256": "33faabbefbe8e0a1423f0b01dc9f3961ce3acded796a4a394c074bf3a671cdd2",
+        "frequency_mhz": 12036.529541015625
+      },
+      "X-b60-f4096": {
+        "sha256": "caedc2e63e077ba08561689aae409e923970b61d53b77956706e03c0156ae9bd",
+        "frequency_mhz": 12013.172149658203
+      },
+      "X-b60-f8192": {
+        "sha256": "4c782408bbd46cba67f7cedd2e81fb4697255fdcbb7203cd5fbcdd8dd3bce655",
+        "frequency_mhz": 12013.160705566406
+      },
+      "X-b60-f12288": {
+        "sha256": "11cea63dbd0fa8bc1218303cbe21f178bc670f4a77c06f21793d8468b59dd838",
+        "frequency_mhz": 12013.14926147461
+      },
+      "X-b60-f16384": {
+        "sha256": "d172b6083b40ff85f40394b560777b8156fabd1b5e15c5ea29bb5fa74d0e845f",
+        "frequency_mhz": 12013.137817382812
+      },
+      "X-b60-f20480": {
+        "sha256": "d9ad5ed333c3fd17164a90357be11c5e3757f537d3bd4371251a1d218dfbd619",
+        "frequency_mhz": 12013.126373291016
+      },
+      "X-b60-f24576": {
+        "sha256": "bbf3f9f9cc3f90169c460d344d8c304a2d06cef097868a642d9fb965fdb0a5e7",
+        "frequency_mhz": 12013.114929199219
+      },
+      "X-b60-f28672": {
+        "sha256": "23983b26a789561abe1a98c768c31fa72bc8ae6267213b33285dcc3cbadca730",
+        "frequency_mhz": 12013.103485107422
+      },
+      "X-b60-f32768": {
+        "sha256": "452e8203d6a40f63ea30da13af3ff31309c992d60ebe9547d05d6b15e726ee18",
+        "frequency_mhz": 12013.092041015625
+      }
+    }
+  },
+  "0063": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc21_guppi_61027_31945_DIAG_3I_ATLAS_0063.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10235210718,
+      "etag": "\"69444927-26210ebde\"",
+      "tstart": 61027.369733796295,
+      "tsamp": 6.084537002666661,
+      "fch1": 12188.96484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "X-b4-f4096": {
+        "sha256": "bbe22ed6cecac0305aa3cca53acaca4c4f43b39efba1557c995d518470604fee",
+        "frequency_mhz": 12177.234649658203
+      },
+      "X-b4-f8192": {
+        "sha256": "2634a85b2ee88d323573a56704d271d98c3471f7139164f50a3bb0361bf692d6",
+        "frequency_mhz": 12177.223205566406
+      },
+      "X-b4-f12288": {
+        "sha256": "d7ca82b3e8e670de982292dee107c8cb629325ff1609e3ce0cff4f571882406e",
+        "frequency_mhz": 12177.21176147461
+      },
+      "X-b4-f16384": {
+        "sha256": "10a9ddc530d9e2d0e216954b42868bc3a1c6a57ef8fb756750dcc89c14ac69b7",
+        "frequency_mhz": 12177.200317382812
+      },
+      "X-b4-f20480": {
+        "sha256": "097246c24a78ee08595a460de6fe4d838a2fc5ce50e358202b0631f8f302abfb",
+        "frequency_mhz": 12177.188873291016
+      },
+      "X-b4-f24576": {
+        "sha256": "836c0ba4743a8dcda99c55f5f2cf5cc0382f925c87fc4d66e7f0f9dcf86699b1",
+        "frequency_mhz": 12177.177429199219
+      },
+      "X-b4-f28672": {
+        "sha256": "2993befb121c8fcc097b35ace804629d3fedd2d138548f5237d2abe3eb63cc00",
+        "frequency_mhz": 12177.165985107422
+      },
+      "X-b4-f32768": {
+        "sha256": "23bdb80e5d3eb169e64adc2fffc2eb2708b3f82b80aa3bf670f68b59767525b0",
+        "frequency_mhz": 12177.154541015625
+      },
+      "X-b12-f4096": {
+        "sha256": "755a75453db4b1a24e86eb74fb200466b724f738cfe4856d017cfa3dd48a362e",
+        "frequency_mhz": 12153.797149658203
+      },
+      "X-b12-f8192": {
+        "sha256": "7f7686dce9e0052f662e2dfad04421aebd74ade3ad2e44c43df8256e7c2d43e3",
+        "frequency_mhz": 12153.785705566406
+      },
+      "X-b12-f12288": {
+        "sha256": "7373dea8407ecd4ea2981b3da1152fe4f500bc16a0025650a80da9bab70e0130",
+        "frequency_mhz": 12153.77426147461
+      },
+      "X-b12-f16384": {
+        "sha256": "fa0edad4ab7474932fcf6fa59866d9321e93ed61c6e6cc25a23db4e7de9d7f5c",
+        "frequency_mhz": 12153.762817382812
+      },
+      "X-b12-f20480": {
+        "sha256": "777177316eeb6299dc9206e0ec4dcf7bcdab9861cd3eb66548226609995d69c4",
+        "frequency_mhz": 12153.751373291016
+      },
+      "X-b12-f24576": {
+        "sha256": "c2be1ef9ed6ce3edd851d09e437351f85e08e961f01a18781d5e71af97644f13",
+        "frequency_mhz": 12153.739929199219
+      },
+      "X-b12-f28672": {
+        "sha256": "01dfa572cec37a4d38ae9e113da3081090a4294081f1751e7cd9c7835171a907",
+        "frequency_mhz": 12153.728485107422
+      },
+      "X-b12-f32768": {
+        "sha256": "b8b6abf4975fde63d063f02315d7251ef56180b4206714cff233ea0997996792",
+        "frequency_mhz": 12153.717041015625
+      },
+      "X-b20-f4096": {
+        "sha256": "ad73e52ec3c1e4343a936bb1c1dc5864b9793fd9b97eabc1d256440a899b8450",
+        "frequency_mhz": 12130.359649658203
+      },
+      "X-b20-f8192": {
+        "sha256": "be1f1a9533389d90e84384c13e4f4788df383eeb18754cdc7a9b9592ad151439",
+        "frequency_mhz": 12130.348205566406
+      },
+      "X-b20-f12288": {
+        "sha256": "d49e4a783b0f0ee0ae6c7dcff067e86e06cacb0a2c9b62d4d96f79b68f122cf8",
+        "frequency_mhz": 12130.33676147461
+      },
+      "X-b20-f16384": {
+        "sha256": "2b9dffab2f837113caa90079fe345bdc7b1dc83dfd580c06d99522f5e66563e8",
+        "frequency_mhz": 12130.325317382812
+      },
+      "X-b20-f20480": {
+        "sha256": "1a4aacfb0fae7322cf6904b79b0861d82a9135cfa9430741d96a525899b63220",
+        "frequency_mhz": 12130.313873291016
+      },
+      "X-b20-f24576": {
+        "sha256": "c84c327a50757313705b63128d19f0f6fbe4ff4c48634d52a1f1f6639fd92023",
+        "frequency_mhz": 12130.302429199219
+      },
+      "X-b20-f28672": {
+        "sha256": "200b9cd9fd7f5740efd6faf3b5d71b48cf2bc3e47eb502f089088361928b67c6",
+        "frequency_mhz": 12130.290985107422
+      },
+      "X-b20-f32768": {
+        "sha256": "22305535e10d208e1bf6cb247e1350858b431a596888acfad36c50cd0d91b109",
+        "frequency_mhz": 12130.279541015625
+      },
+      "X-b28-f4096": {
+        "sha256": "f682bf379bbdcb15bb7579d06cb715a435fdfa78f2360993b6cf6d5a0c95a29d",
+        "frequency_mhz": 12106.922149658203
+      },
+      "X-b28-f8192": {
+        "sha256": "48436dd7fc9de7aeb4696ab51ac946b11af3668ec686610bfe7104e32e3a265c",
+        "frequency_mhz": 12106.910705566406
+      },
+      "X-b28-f12288": {
+        "sha256": "a608dd654a8ee3a7ad94278d9934a5552af60843dbbe62576c6f6e7e9fc3e229",
+        "frequency_mhz": 12106.89926147461
+      },
+      "X-b28-f16384": {
+        "sha256": "9fe49b3c2698ec764530d69d2535f12ac9e77fdc49727413b0372731ff3fd590",
+        "frequency_mhz": 12106.887817382812
+      },
+      "X-b28-f20480": {
+        "sha256": "31d88162e3647cc8753b03cf0b50bf936e97d3055c2377630e7c13b196d29789",
+        "frequency_mhz": 12106.876373291016
+      },
+      "X-b28-f24576": {
+        "sha256": "686bcfb91cf0b7559411cfec5b8cdcdd4a89b913f4cde09634267d694e9176de",
+        "frequency_mhz": 12106.864929199219
+      },
+      "X-b28-f28672": {
+        "sha256": "355d43ca243786290b51b95c0108e60d772b269925aca797fc366d2ab9e9c741",
+        "frequency_mhz": 12106.853485107422
+      },
+      "X-b28-f32768": {
+        "sha256": "45dbfd9478f5c0eda3f6d07c3ab7c51e4cccb7507625325a8ed45922a8d017cd",
+        "frequency_mhz": 12106.842041015625
+      },
+      "X-b36-f4096": {
+        "sha256": "a67c81a55ca935c995ce6e9814d9211aaf57d588a8ea468818f90a0c1cff3301",
+        "frequency_mhz": 12083.484649658203
+      },
+      "X-b36-f8192": {
+        "sha256": "9b1549d673e155f87301693322771b472cd4d75b0963b5e6a407f39a670929de",
+        "frequency_mhz": 12083.473205566406
+      },
+      "X-b36-f12288": {
+        "sha256": "2f2716517968e868b279411c554179eba31678253c74f70036b4824848c6f522",
+        "frequency_mhz": 12083.46176147461
+      },
+      "X-b36-f16384": {
+        "sha256": "1568a71fef882cd188e292b64dd894993a6ca08ced6b079a621d1cee3b39cc3e",
+        "frequency_mhz": 12083.450317382812
+      },
+      "X-b36-f20480": {
+        "sha256": "1eef0def9269f1da01b8b2954775d3a54907300dd41729436a1dbea37e504913",
+        "frequency_mhz": 12083.438873291016
+      },
+      "X-b36-f24576": {
+        "sha256": "c28b8d4f48215aa97ee93e15d6f16471f1bdac3a9d81cab995c7e2fc062ad66f",
+        "frequency_mhz": 12083.427429199219
+      },
+      "X-b36-f28672": {
+        "sha256": "37af4f5e6388c90f5b99cf95710875993002ed9c3484993ec770dbe23daa504e",
+        "frequency_mhz": 12083.415985107422
+      },
+      "X-b36-f32768": {
+        "sha256": "8106524a2a4ac31014e3a3a4bee3b0dac99b634985a39adf4a4ea890299c8fc3",
+        "frequency_mhz": 12083.404541015625
+      },
+      "X-b44-f4096": {
+        "sha256": "3e16eb4edb0c91bbc0996d0513d7a9a5ce6a86e2eaab9ca19d928d8c145d9957",
+        "frequency_mhz": 12060.047149658203
+      },
+      "X-b44-f8192": {
+        "sha256": "740a25bd3c5f869a4f37ec57bba8ee169acb1a7a0942028d075e9a09df98e1c1",
+        "frequency_mhz": 12060.035705566406
+      },
+      "X-b44-f12288": {
+        "sha256": "ff51fcb06bbbfb8778f09eda5f3134fd37828441d81ad88fa6dd5f46b15e7293",
+        "frequency_mhz": 12060.02426147461
+      },
+      "X-b44-f16384": {
+        "sha256": "d9735a88638f7a4542fce083ab0cc6069b2ff2641c4ae350985945ee142d9f9d",
+        "frequency_mhz": 12060.012817382812
+      },
+      "X-b44-f20480": {
+        "sha256": "cf508177e284aec6b156ad2c5dbe2196ed28b6f5aa2618380d2b1eed4f662e67",
+        "frequency_mhz": 12060.001373291016
+      },
+      "X-b44-f24576": {
+        "sha256": "778c7e2dcf108246ac74332fa49a4d2d01d5021c491458acd45997cb6dfc9f41",
+        "frequency_mhz": 12059.989929199219
+      },
+      "X-b44-f28672": {
+        "sha256": "848e4b1829b19f2cd2622a019bedba1f258c74b60db1676c6398cbc87e7d9944",
+        "frequency_mhz": 12059.978485107422
+      },
+      "X-b44-f32768": {
+        "sha256": "c53bb2cd5a8657434ca96a048f5859903db590ab052beeeb3bc2fdc7e5fbb017",
+        "frequency_mhz": 12059.967041015625
+      },
+      "X-b52-f4096": {
+        "sha256": "78ae38af48a40d998c0c45670066166c1eeeccd9b09c028083a3bec94e59a602",
+        "frequency_mhz": 12036.609649658203
+      },
+      "X-b52-f8192": {
+        "sha256": "d0a032e1145f2982cf55ccb4d3fd1906a6304a1ce656bd2f65181d02fefe940d",
+        "frequency_mhz": 12036.598205566406
+      },
+      "X-b52-f12288": {
+        "sha256": "0d1949777ea8687e9f7099e1709e61d9b2b3bfe4e9bcc20a9fae950ff074c797",
+        "frequency_mhz": 12036.58676147461
+      },
+      "X-b52-f16384": {
+        "sha256": "06777fe4999b87f4cc3e469af27634ebfe31255ed6c6ac9f920dbbca4dd7b0fd",
+        "frequency_mhz": 12036.575317382812
+      },
+      "X-b52-f20480": {
+        "sha256": "86ace837bed875ac4601f0a382b37dd57b3a3c905385af0b6c9c887cc37d9247",
+        "frequency_mhz": 12036.563873291016
+      },
+      "X-b52-f24576": {
+        "sha256": "15950ddc8693a55c2914771a5dedb8517c43dfd3b790a09246fc08eb8bdadec4",
+        "frequency_mhz": 12036.552429199219
+      },
+      "X-b52-f28672": {
+        "sha256": "127fe57bff3a15241dc71c2e57526274ed2ac7f7ef8494c7d5f0e9977f63a711",
+        "frequency_mhz": 12036.540985107422
+      },
+      "X-b52-f32768": {
+        "sha256": "4bfc76dc7ca912306f95e572c09530278279bce257a0b727e13d5a660fb87403",
+        "frequency_mhz": 12036.529541015625
+      },
+      "X-b60-f4096": {
+        "sha256": "86bc2b0e990a288b5bf0782ab797f81aa4ef25b474fb76a44ec493e89a7df670",
+        "frequency_mhz": 12013.172149658203
+      },
+      "X-b60-f8192": {
+        "sha256": "2f0bfee3c3adf84e208a1a1a499feeaa4d42ae78814461f7a9b34d32f7871497",
+        "frequency_mhz": 12013.160705566406
+      },
+      "X-b60-f12288": {
+        "sha256": "5bd65be1acfc3d665ab1eb5bd5b4debe3fdd5d062f34183992241bea1d55bc66",
+        "frequency_mhz": 12013.14926147461
+      },
+      "X-b60-f16384": {
+        "sha256": "fb95967c43b1e6f14c886a10c9a5340b14794d8105b8f1d080fd0049c35f5102",
+        "frequency_mhz": 12013.137817382812
+      },
+      "X-b60-f20480": {
+        "sha256": "d6fe453cddcb99fdb2df2350e978c31f8807febc690b1e7895d3ff5e53972fad",
+        "frequency_mhz": 12013.126373291016
+      },
+      "X-b60-f24576": {
+        "sha256": "fb3a46f2690645ecf00d395f697b5b285e841cecdbf52c213dbf6b1bfa9e9719",
+        "frequency_mhz": 12013.114929199219
+      },
+      "X-b60-f28672": {
+        "sha256": "d67d011f97fc8b010075d31eda93a2857442772cdb9407bd1ec15d9abaf331b9",
+        "frequency_mhz": 12013.103485107422
+      },
+      "X-b60-f32768": {
+        "sha256": "0c9117c87bc6ddd274e08b22b8d1af230c793133197806a789a8ebbf1c70f7ec",
+        "frequency_mhz": 12013.092041015625
+      }
+    }
+  },
+  "0064": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc21_guppi_61027_32266_DIAG_3I_ATLAS_OFF_0064.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10233784047,
+      "etag": "\"69444a28-261fb26ef\"",
+      "tstart": 61027.373449074075,
+      "tsamp": 6.084537002666661,
+      "fch1": 12188.96484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "X-b4-f4096": {
+        "sha256": "cd90b4be062e3d2df724460757cc78a6dd10775c4311e34e568f910381dcc829",
+        "frequency_mhz": 12177.234649658203
+      },
+      "X-b4-f8192": {
+        "sha256": "8b7367b50bca38b90f50e3de73690534904e78ccae6c3548c15eea514b1c54dc",
+        "frequency_mhz": 12177.223205566406
+      },
+      "X-b4-f12288": {
+        "sha256": "2e40a9aa0ee379dd7bbcb07a8b1154af391839841705a8bcfadd23accfe916fb",
+        "frequency_mhz": 12177.21176147461
+      },
+      "X-b4-f16384": {
+        "sha256": "0b8318c9b22f966f6a9dac5e4df24f22b661b50a7e8ffa33ec82ca8def204793",
+        "frequency_mhz": 12177.200317382812
+      },
+      "X-b4-f20480": {
+        "sha256": "f8806ba929831cb4889c4e8dd0110b6a0acae5fecb633bb8f6132a828ba4507c",
+        "frequency_mhz": 12177.188873291016
+      },
+      "X-b4-f24576": {
+        "sha256": "5576db3e5bb1c8cb846965e23c0621ffcf8ae96cf757e837475869dd364db32d",
+        "frequency_mhz": 12177.177429199219
+      },
+      "X-b4-f28672": {
+        "sha256": "5b6e074b8d0afdb69e1e18494153c3944d6093644003e6e3808d13ceb607e460",
+        "frequency_mhz": 12177.165985107422
+      },
+      "X-b4-f32768": {
+        "sha256": "f6c0af19f2b8589b676558b277fb10e77c038d986eecf0df98eecd1e096ca078",
+        "frequency_mhz": 12177.154541015625
+      },
+      "X-b12-f4096": {
+        "sha256": "9c1e7ac8fa543cd9a8cda1f53b4938ed8d2d8d4488bd3a4fbabe038d96c3d921",
+        "frequency_mhz": 12153.797149658203
+      },
+      "X-b12-f8192": {
+        "sha256": "f37ae12ca127e2370f2fde9331ff5e11610d1fd6170d42d754f4cb462b351ce6",
+        "frequency_mhz": 12153.785705566406
+      },
+      "X-b12-f12288": {
+        "sha256": "4dcde52b80c00d7ed496fa9710670583f29a2fd6071c24a08143290bd0879040",
+        "frequency_mhz": 12153.77426147461
+      },
+      "X-b12-f16384": {
+        "sha256": "63021bf2134cf2eae340addb174fa1379ffd7a98336210c0fdcfbdcfbe0f1d98",
+        "frequency_mhz": 12153.762817382812
+      },
+      "X-b12-f20480": {
+        "sha256": "76cbb1a921ca356879d32e3ca588a2c844778cf68f0dea9d5e5f3849ac9ca81c",
+        "frequency_mhz": 12153.751373291016
+      },
+      "X-b12-f24576": {
+        "sha256": "0a4342e8d417cced4c99746964b64ebf1c35cd35c61638abc6068b926759c70e",
+        "frequency_mhz": 12153.739929199219
+      },
+      "X-b12-f28672": {
+        "sha256": "6d50c51e97a0c36ba6d44dbd2b71be3e394729a8bd7bd6253c2978d4c64dd3b8",
+        "frequency_mhz": 12153.728485107422
+      },
+      "X-b12-f32768": {
+        "sha256": "d676fdeaa3d40d57a6b920c769dbfc2318224ecacbc7a71f33e96e9280c770c8",
+        "frequency_mhz": 12153.717041015625
+      },
+      "X-b20-f4096": {
+        "sha256": "996f8049191d6b364ad3f17554c6f03e7940b4a3e9344309ec96b0872353d32d",
+        "frequency_mhz": 12130.359649658203
+      },
+      "X-b20-f8192": {
+        "sha256": "d1d8fdf313620dee6860c6544f75029e1d3b2cbb7232204b9623cabab0aa931e",
+        "frequency_mhz": 12130.348205566406
+      },
+      "X-b20-f12288": {
+        "sha256": "7183aee638c45a1f3005bb0781572d1e77867aac10e72a84337f6f2ce118eb44",
+        "frequency_mhz": 12130.33676147461
+      },
+      "X-b20-f16384": {
+        "sha256": "46e9e955f3893c2c251c0a690067779740ffc82346c604e1e7697347b2144b59",
+        "frequency_mhz": 12130.325317382812
+      },
+      "X-b20-f20480": {
+        "sha256": "e3fa80acd94e18d72dbe76202e3b72515f553b4cc51cdb6c90d399d9f3365b10",
+        "frequency_mhz": 12130.313873291016
+      },
+      "X-b20-f24576": {
+        "sha256": "d57a3464040dd5d6399bd81c3ecc8fb7d9d30f63b1cc49b3bf7aafa5759419b5",
+        "frequency_mhz": 12130.302429199219
+      },
+      "X-b20-f28672": {
+        "sha256": "db0588c5ad8fcb67c8a7344f7ac0d70105d31181f5e88d4c7fb9016c1f30bc39",
+        "frequency_mhz": 12130.290985107422
+      },
+      "X-b20-f32768": {
+        "sha256": "845df8f5a07b310e814e98d491bac9d639dbe8132942aa8725ad7c6154d354f8",
+        "frequency_mhz": 12130.279541015625
+      },
+      "X-b28-f4096": {
+        "sha256": "f8a151d6e29cc02951215c3e47cfc225868aaff529caca16233c073744979cd9",
+        "frequency_mhz": 12106.922149658203
+      },
+      "X-b28-f8192": {
+        "sha256": "10910ecb2eefdeec67dd01e6b22aff909998d24325302cc083164904cd123dbd",
+        "frequency_mhz": 12106.910705566406
+      },
+      "X-b28-f12288": {
+        "sha256": "f8b6b6fbd3d568d49528731973f87a7380ed9ec17c803f357543c15df749fc82",
+        "frequency_mhz": 12106.89926147461
+      },
+      "X-b28-f16384": {
+        "sha256": "27b344b574c6150f12e1411c4b09135a61a30f34db626bd3baead02d91344533",
+        "frequency_mhz": 12106.887817382812
+      },
+      "X-b28-f20480": {
+        "sha256": "122e4eafc6dc413deb1f89fa56b08afd084b542ceb4f29c7853fc34713ed04df",
+        "frequency_mhz": 12106.876373291016
+      },
+      "X-b28-f24576": {
+        "sha256": "6754306c420dcf89444a8d4e092d8f0443149f7d5407436aa56e8ea20d4268fd",
+        "frequency_mhz": 12106.864929199219
+      },
+      "X-b28-f28672": {
+        "sha256": "771761bd4e27ce59b3721b2e5cf216e6cf32181bd3a872d8eba3efccbc1423bf",
+        "frequency_mhz": 12106.853485107422
+      },
+      "X-b28-f32768": {
+        "sha256": "dde859ad2fabb777a495eeff6eb5cbd209b888d0eec16e193fc23402edd4159d",
+        "frequency_mhz": 12106.842041015625
+      },
+      "X-b36-f4096": {
+        "sha256": "d41f4fc080a38ab7f90c6391d92ee991ba30a6e1cf722334a630b1fc5494eb96",
+        "frequency_mhz": 12083.484649658203
+      },
+      "X-b36-f8192": {
+        "sha256": "f234e68db6bb27c83f913672bbdcf2dedd2c183eb7864eca4e7fc5474569614d",
+        "frequency_mhz": 12083.473205566406
+      },
+      "X-b36-f12288": {
+        "sha256": "3d3e8d42e9c86f84d9a90612616d52c2964f3d7d67305eedd6f2712f4d601668",
+        "frequency_mhz": 12083.46176147461
+      },
+      "X-b36-f16384": {
+        "sha256": "c5878ba42329dca3c1ee9f352b46fe770fb3e721c3ea9e0a9d1419a54e656760",
+        "frequency_mhz": 12083.450317382812
+      },
+      "X-b36-f20480": {
+        "sha256": "2f3b0dc7de3a2e53cb3015bdfe9aca6faffae7b4808f877ef5f0f297f00c1a2f",
+        "frequency_mhz": 12083.438873291016
+      },
+      "X-b36-f24576": {
+        "sha256": "c7a237ceeb35fc90bdc42c8a39b27db2d625e7f64c418bd4ff4df015dcf38b4d",
+        "frequency_mhz": 12083.427429199219
+      },
+      "X-b36-f28672": {
+        "sha256": "4c0a38804dc49e55a2095ed9e0409a3bb660ee98b9749499a8819416e16eb1b3",
+        "frequency_mhz": 12083.415985107422
+      },
+      "X-b36-f32768": {
+        "sha256": "b3f7464a54d52251bed46df4635ba938a4b070ee51c5e7fb08c4cc2702a6d449",
+        "frequency_mhz": 12083.404541015625
+      },
+      "X-b44-f4096": {
+        "sha256": "04520ec9a971dfe5e73fb1a353a12f1988c7530b3fa0baa42c8d2c8e72796632",
+        "frequency_mhz": 12060.047149658203
+      },
+      "X-b44-f8192": {
+        "sha256": "9837cdc3adab304b259da8baa31a866c9592d7bfc6e248295b8ca4e97e80d142",
+        "frequency_mhz": 12060.035705566406
+      },
+      "X-b44-f12288": {
+        "sha256": "cee992ccd714034fa15a7afbaeece73d4796c5cc58f710a1800792188be042d2",
+        "frequency_mhz": 12060.02426147461
+      },
+      "X-b44-f16384": {
+        "sha256": "58516375264bad7989b5468698baf730ee83b8521300e3a4559507067be8e16b",
+        "frequency_mhz": 12060.012817382812
+      },
+      "X-b44-f20480": {
+        "sha256": "5b777145aac9cb1487d209547b9e9897c63d2b8bcff7aa25cb92228f1f482afa",
+        "frequency_mhz": 12060.001373291016
+      },
+      "X-b44-f24576": {
+        "sha256": "8e221135fe5a84731d3842bdfe6952ac9b4095f8522ea7c4a74b3006dea70a05",
+        "frequency_mhz": 12059.989929199219
+      },
+      "X-b44-f28672": {
+        "sha256": "30472fe801293b65d0ded0b2fdbfbcf86db3e80e14b8b7cfb669c554cd0f9169",
+        "frequency_mhz": 12059.978485107422
+      },
+      "X-b44-f32768": {
+        "sha256": "294f1dcd42c8664a009dcef8ba2729bfe3ff090eeb511ccf63e86d6b0c160544",
+        "frequency_mhz": 12059.967041015625
+      },
+      "X-b52-f4096": {
+        "sha256": "ccdd6dc58c6b823acc002941f8e77aa16b1802fb4f08c33e289148b4da89f06a",
+        "frequency_mhz": 12036.609649658203
+      },
+      "X-b52-f8192": {
+        "sha256": "660043bd95f657f63462cf84e6cd80550ec8951e92f6d564e2b3768a1c8f8ba5",
+        "frequency_mhz": 12036.598205566406
+      },
+      "X-b52-f12288": {
+        "sha256": "6371b94b918140fec2671fd05d18674b3f42d0ff8e369cca909b069679b7b29d",
+        "frequency_mhz": 12036.58676147461
+      },
+      "X-b52-f16384": {
+        "sha256": "4846b7f9cdb0dd07dcf76a0ea6f1721efe70f564b1ff81e7d5c3c10613d57bce",
+        "frequency_mhz": 12036.575317382812
+      },
+      "X-b52-f20480": {
+        "sha256": "ca3ecd785781cdc7ea15e49a5ccb44b35836da84274c835fb2cb02f147cd1e7a",
+        "frequency_mhz": 12036.563873291016
+      },
+      "X-b52-f24576": {
+        "sha256": "ce09ad2ce00d682544b68a5c058086d6766606ebcab7f719155b0af3cb35ff4b",
+        "frequency_mhz": 12036.552429199219
+      },
+      "X-b52-f28672": {
+        "sha256": "84c994f4199181b98218e9b379be55241c5f5f0f3d23955fe4394ddd4eed12a5",
+        "frequency_mhz": 12036.540985107422
+      },
+      "X-b52-f32768": {
+        "sha256": "a2a06052bb447dd0ca628a30f4d4416e3d8a51cb6bd3e76d05c033dd4770b1fd",
+        "frequency_mhz": 12036.529541015625
+      },
+      "X-b60-f4096": {
+        "sha256": "54ab6494880f2a5b06ff48a19c3309ea2f5c9bafc8f6c3c44cd9169d86bbd85e",
+        "frequency_mhz": 12013.172149658203
+      },
+      "X-b60-f8192": {
+        "sha256": "dcfa359c2be44a01b54d5a72f4529727d0b90b74f4c0de6221f2c7bce6a0589e",
+        "frequency_mhz": 12013.160705566406
+      },
+      "X-b60-f12288": {
+        "sha256": "9bfe3ae6a44bf1bf0e0680d5534ad02b8231bd66346061ec947c54f4499244d5",
+        "frequency_mhz": 12013.14926147461
+      },
+      "X-b60-f16384": {
+        "sha256": "373f5f5c1f49d9c965eebf94514831900316f4fcab294231e86f5a342c6751ff",
+        "frequency_mhz": 12013.137817382812
+      },
+      "X-b60-f20480": {
+        "sha256": "872bebcc53e3132f0b1450cbfc5d181de542a4d92bd89f39eb1571e1cdc5a549",
+        "frequency_mhz": 12013.126373291016
+      },
+      "X-b60-f24576": {
+        "sha256": "2102b3943a4aca7bdb67bcbcd7eb5282882f5b3d8bd7c64740d7b4ca9cdc6942",
+        "frequency_mhz": 12013.114929199219
+      },
+      "X-b60-f28672": {
+        "sha256": "84eeb2c2f3f3943fbd16e960c19383f220ba599f85b2815698a54a8f8e07cf7f",
+        "frequency_mhz": 12013.103485107422
+      },
+      "X-b60-f32768": {
+        "sha256": "92445f3b7fd95ed4f08e086d51d373298390766a4be75510ea516108d66bef3d",
+        "frequency_mhz": 12013.092041015625
+      }
+    }
+  },
+  "0065": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc21_guppi_61027_32588_DIAG_3I_ATLAS_0065.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10233374646,
+      "etag": "\"69444b29-261f4e7b6\"",
+      "tstart": 61027.377175925925,
+      "tsamp": 6.084537002666661,
+      "fch1": 12188.96484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "X-b4-f4096": {
+        "sha256": "1c42d8cb194b310a0c912a7f2dea4cac28a928d92bd43619dcbcea7a2a08d0f5",
+        "frequency_mhz": 12177.234649658203
+      },
+      "X-b4-f8192": {
+        "sha256": "1276ea492c937c01e20ee65fb0d0c11b35a1754a92d022b567c1a39d9c9d0f93",
+        "frequency_mhz": 12177.223205566406
+      },
+      "X-b4-f12288": {
+        "sha256": "bc2eb1111094d9cab9c770827e76501198d9bbe582fe845703c93557c6ed91e9",
+        "frequency_mhz": 12177.21176147461
+      },
+      "X-b4-f16384": {
+        "sha256": "5160259364062fcaf214b3fbe6332f91706d8c94323f48b796b64179144a04b0",
+        "frequency_mhz": 12177.200317382812
+      },
+      "X-b4-f20480": {
+        "sha256": "74317a9b199becfcebd44217425b1498d031034a9e84f306e443a66dab45d653",
+        "frequency_mhz": 12177.188873291016
+      },
+      "X-b4-f24576": {
+        "sha256": "f6406ed9773915b55020918ab7092f6abc03165b7783fafc2de77df0ebf7dbb0",
+        "frequency_mhz": 12177.177429199219
+      },
+      "X-b4-f28672": {
+        "sha256": "d523f0293ccda12b748c5728b5a25f41f76af2cc594bcc243c4a38070014316a",
+        "frequency_mhz": 12177.165985107422
+      },
+      "X-b4-f32768": {
+        "sha256": "ec112df6f3ced50d7a6656577ebb69018fe93e09cc39b336b9edbe3a80089e6a",
+        "frequency_mhz": 12177.154541015625
+      },
+      "X-b12-f4096": {
+        "sha256": "b6e6261741003125e6c780145c2f9b625aabfcce7a9e9b33c3a99ecdec3934e7",
+        "frequency_mhz": 12153.797149658203
+      },
+      "X-b12-f8192": {
+        "sha256": "2ff23e94b6842b7c9c48b68cd735afd318851d095b40314a8a731893c00686db",
+        "frequency_mhz": 12153.785705566406
+      },
+      "X-b12-f12288": {
+        "sha256": "8d9b662e0e8542bfb717eadb9b65f8bea5a59c7f15b877ee30558359ba9ea647",
+        "frequency_mhz": 12153.77426147461
+      },
+      "X-b12-f16384": {
+        "sha256": "9cebb4b14152e876158772fb5d92a6809bab738a44505bec18f079d420e08e3b",
+        "frequency_mhz": 12153.762817382812
+      },
+      "X-b12-f20480": {
+        "sha256": "fb838e66da6b697604a3aff8eaad34e4908206c04bc8d74cbcec5b057bd1939a",
+        "frequency_mhz": 12153.751373291016
+      },
+      "X-b12-f24576": {
+        "sha256": "78504e41d91eb74cba670d8da455fedef1aa64ff0ccaf161e79082e86cead93c",
+        "frequency_mhz": 12153.739929199219
+      },
+      "X-b12-f28672": {
+        "sha256": "ce4961a0eeffd9705993e56b473dbea6164eca158d675ea14e533b6379bd5ccd",
+        "frequency_mhz": 12153.728485107422
+      },
+      "X-b12-f32768": {
+        "sha256": "a119a82020a5a0ad28bf7e4add39eeae33e9e915159b105c803634462e967ab7",
+        "frequency_mhz": 12153.717041015625
+      },
+      "X-b20-f4096": {
+        "sha256": "8ad8933f256f1d763b123caa92ebc23e4a2873029aa80acc20eedb4e8c1a761b",
+        "frequency_mhz": 12130.359649658203
+      },
+      "X-b20-f8192": {
+        "sha256": "fca9b19bc1e712d676dd9ab610a3e8ae5eadd8536cd93b0ec75347fb31f4f6e5",
+        "frequency_mhz": 12130.348205566406
+      },
+      "X-b20-f12288": {
+        "sha256": "2631969fcdcd81ebe405f0b93e47e36ee65e1d74bac6b6102bf62ee32e1a9ffe",
+        "frequency_mhz": 12130.33676147461
+      },
+      "X-b20-f16384": {
+        "sha256": "50810f7ac64bb9e9ba182c57521a53b823e0b0a7603225febdfba6f1fa329318",
+        "frequency_mhz": 12130.325317382812
+      },
+      "X-b20-f20480": {
+        "sha256": "58d3aa7d3597948c88515c5e0cdfc8983c0fd79797276b697873f4c059f44915",
+        "frequency_mhz": 12130.313873291016
+      },
+      "X-b20-f24576": {
+        "sha256": "c85e0962eb2059ad1f1eb7aebb693e80ae4b58449dbe3bcb055126af45426ef4",
+        "frequency_mhz": 12130.302429199219
+      },
+      "X-b20-f28672": {
+        "sha256": "86168541e0263b63dd116fd6e521338b299824074232a605b43480bb438cc6be",
+        "frequency_mhz": 12130.290985107422
+      },
+      "X-b20-f32768": {
+        "sha256": "1294f98ec0dd3c0c5ccd9c59ea518d500650699afcdac510d60632b49755119d",
+        "frequency_mhz": 12130.279541015625
+      },
+      "X-b28-f4096": {
+        "sha256": "1d49f8ec6f8ad2f900deaa3d44934f65e3ae3c7f4606ac68f3f09982ffcfa1c5",
+        "frequency_mhz": 12106.922149658203
+      },
+      "X-b28-f8192": {
+        "sha256": "eec5f57d1e563a583c9cb3457f7a400377a19b1c5f2e56d33b21e3bbccaf7b4c",
+        "frequency_mhz": 12106.910705566406
+      },
+      "X-b28-f12288": {
+        "sha256": "b226a6e072cb27406c98ddee982e2adbc27aa00eba004b46b86b6f3052d55506",
+        "frequency_mhz": 12106.89926147461
+      },
+      "X-b28-f16384": {
+        "sha256": "f6a37221b12905f38a63bd8a4660d7d8ea152bb63d4f58439dcc421b6f50631c",
+        "frequency_mhz": 12106.887817382812
+      },
+      "X-b28-f20480": {
+        "sha256": "68ccb664c83b85f8c7d4e25976db6defe27f678be4f4f320e4c9377c0ed2cc9e",
+        "frequency_mhz": 12106.876373291016
+      },
+      "X-b28-f24576": {
+        "sha256": "d6e52e9b3e68a96db0bbe5b0124bbb4695c771bdb245e38ce310f3e9dd9911e9",
+        "frequency_mhz": 12106.864929199219
+      },
+      "X-b28-f28672": {
+        "sha256": "4f1547849f8ac8a6320b0e4367156be3ff592446e803ce7921fa91c9929816af",
+        "frequency_mhz": 12106.853485107422
+      },
+      "X-b28-f32768": {
+        "sha256": "7e047e8ddd9ccdda3c241bfdaec56695e36943d08872a9db3e22e2123fae3739",
+        "frequency_mhz": 12106.842041015625
+      },
+      "X-b36-f4096": {
+        "sha256": "026ba3484afd85ca95a58101cbf2b91d30fbda5bcf041a4fb02d17de3bb9cb92",
+        "frequency_mhz": 12083.484649658203
+      },
+      "X-b36-f8192": {
+        "sha256": "37f7c30f42724071b90079c6ceb77cbe1f05aa6815111137b347ac0dea62c022",
+        "frequency_mhz": 12083.473205566406
+      },
+      "X-b36-f12288": {
+        "sha256": "fa5f40d4fbfc3f54f347e254d76d824b65186233965b1855d4a171180f2d9b5d",
+        "frequency_mhz": 12083.46176147461
+      },
+      "X-b36-f16384": {
+        "sha256": "8e60e97247856aef8449b6f1f0717a18e2b6cafef61a9dd2cfc1faf8656ed728",
+        "frequency_mhz": 12083.450317382812
+      },
+      "X-b36-f20480": {
+        "sha256": "a8e4feb62528525fbfd53ee20ba08ced5aa759b1dc6ee519d292e82d2c29bac6",
+        "frequency_mhz": 12083.438873291016
+      },
+      "X-b36-f24576": {
+        "sha256": "bdae6056593ca3120b98a2f0fd91f63950d783adc2c21f2e7d99caecc530cad4",
+        "frequency_mhz": 12083.427429199219
+      },
+      "X-b36-f28672": {
+        "sha256": "a2b9fc599c55b2aa75b05fc1271b32b19e6d4fcbd4b049f46115db3f5ebd5fdc",
+        "frequency_mhz": 12083.415985107422
+      },
+      "X-b36-f32768": {
+        "sha256": "178a58655eaeabfc38a94d9c3de042db3e22c9518a160d7b05492e3d77406fb0",
+        "frequency_mhz": 12083.404541015625
+      },
+      "X-b44-f4096": {
+        "sha256": "66022e16b956c30ecbe92532ff7ef83eecea5277e2da423f26a72dbd9eae6fcf",
+        "frequency_mhz": 12060.047149658203
+      },
+      "X-b44-f8192": {
+        "sha256": "04690446c093661fcff2a5d046799bd3de290ee2d027c1bcc34821a1b2e67d8a",
+        "frequency_mhz": 12060.035705566406
+      },
+      "X-b44-f12288": {
+        "sha256": "1477f7fece3d5626d33aa7fba73b371f2b33089d17a09a9da95f11555c6d4d0a",
+        "frequency_mhz": 12060.02426147461
+      },
+      "X-b44-f16384": {
+        "sha256": "33c4d36a3255918f8d9d533a64e8d80e7664a734687c1e8ed5ddb8b812f36aaf",
+        "frequency_mhz": 12060.012817382812
+      },
+      "X-b44-f20480": {
+        "sha256": "2ee0130624382ef9d467c4886f601fe6b36182838a67677e20508e410805805d",
+        "frequency_mhz": 12060.001373291016
+      },
+      "X-b44-f24576": {
+        "sha256": "bbb957d4289fe614fdac7a83a05eb1bd8d91470a3d87dfc58766b5c39c0b5fdd",
+        "frequency_mhz": 12059.989929199219
+      },
+      "X-b44-f28672": {
+        "sha256": "806c483073acc60aa09f2ce6381a864f5c365a3f9dc2c3b2ef99ac5a4fc699e5",
+        "frequency_mhz": 12059.978485107422
+      },
+      "X-b44-f32768": {
+        "sha256": "b5ebceebce383803d2c7e0938f39daa9fb43ccaa5174ebf5ce066b21ea3201b3",
+        "frequency_mhz": 12059.967041015625
+      },
+      "X-b52-f4096": {
+        "sha256": "d9123e9565d541a6cef5a36c08677c45f043e2cf37ce1d89662d978f2b3dae31",
+        "frequency_mhz": 12036.609649658203
+      },
+      "X-b52-f8192": {
+        "sha256": "1b180c595af2b179dfdf33bde20999d7182889aadbf74cc4d1899d5f075bd8b2",
+        "frequency_mhz": 12036.598205566406
+      },
+      "X-b52-f12288": {
+        "sha256": "4b7ee21877df7d1f636a377daf2e48adab0dc73c5b7ef9c0cfc08c016e4211ec",
+        "frequency_mhz": 12036.58676147461
+      },
+      "X-b52-f16384": {
+        "sha256": "bce8ca3685cc7f911431f686deb3f08c44e74f65f68feb532f5594e258ed305c",
+        "frequency_mhz": 12036.575317382812
+      },
+      "X-b52-f20480": {
+        "sha256": "eb294c9e8159d6eb6e66f9a6dd3ae8edbffd5d7cdb5d9cdf8698a5bc6de83a60",
+        "frequency_mhz": 12036.563873291016
+      },
+      "X-b52-f24576": {
+        "sha256": "517bdf89320beea10ddb96ea0a4bfceb73f664e6b9be2b08abf8e50c12306dc9",
+        "frequency_mhz": 12036.552429199219
+      },
+      "X-b52-f28672": {
+        "sha256": "2b22139965b4fee6904b3282071a01924a0cc15a0f455ef05adabe47f947092c",
+        "frequency_mhz": 12036.540985107422
+      },
+      "X-b52-f32768": {
+        "sha256": "7d8243ad509668fcf6354309e5404f1b7da128a8f03c893d5c4ef44c3164387e",
+        "frequency_mhz": 12036.529541015625
+      },
+      "X-b60-f4096": {
+        "sha256": "25830ade137c1a161389313eff0ada5bd537afb424844387c29687aa01f5b972",
+        "frequency_mhz": 12013.172149658203
+      },
+      "X-b60-f8192": {
+        "sha256": "09aa4224a01c100b483f94efb54ea7713f86e278a83df59798499e849a4d013c",
+        "frequency_mhz": 12013.160705566406
+      },
+      "X-b60-f12288": {
+        "sha256": "a87370bf0891aa01fa2d44e5b8283bf14e674b1f6f212af3f73bca0be527d97b",
+        "frequency_mhz": 12013.14926147461
+      },
+      "X-b60-f16384": {
+        "sha256": "1d689c1e1a74ce9e2bc9430e5989fbd4abc3b88e0bad31bc8bf114f1ba5cd78f",
+        "frequency_mhz": 12013.137817382812
+      },
+      "X-b60-f20480": {
+        "sha256": "0c08cb82b4adc8a51acd360208975e333ad88b817e71256af492bad9fd732c4e",
+        "frequency_mhz": 12013.126373291016
+      },
+      "X-b60-f24576": {
+        "sha256": "caa2e0d534744f7d0f758e7eb1a6a61f4ea6e0f747fd1f4f2f5b13bd824a17e0",
+        "frequency_mhz": 12013.114929199219
+      },
+      "X-b60-f28672": {
+        "sha256": "8d5b6e2f90a5c83ada30988329a7cf1f3fe586d61b06d34ec4b821eb3f145364",
+        "frequency_mhz": 12013.103485107422
+      },
+      "X-b60-f32768": {
+        "sha256": "d3702c46055e6cdadfa57d766c1b71c7811f9d8d062f7fb5b19d44648d8ee9e5",
+        "frequency_mhz": 12013.092041015625
+      }
+    }
+  },
+  "0066": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc21_guppi_61027_32906_DIAG_3I_ATLAS_OFF_0066.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10232085476,
+      "etag": "\"69444c2d-261e13be4\"",
+      "tstart": 61027.38085648148,
+      "tsamp": 6.084537002666661,
+      "fch1": 12188.96484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "X-b4-f4096": {
+        "sha256": "5b07bfb84447ee10d6019c007e666cb6012084c3e021dca0f5889b724a9561e6",
+        "frequency_mhz": 12177.234649658203
+      },
+      "X-b4-f8192": {
+        "sha256": "85facbe0e711379f52cce825f0afc177ab569d61ac2be6cd3a78d3d9a64fed70",
+        "frequency_mhz": 12177.223205566406
+      },
+      "X-b4-f12288": {
+        "sha256": "c16d486fc442e09546761b9f405304d0c018aeccb259d2a7a11aebd9ba97863d",
+        "frequency_mhz": 12177.21176147461
+      },
+      "X-b4-f16384": {
+        "sha256": "dc92d8081964f95d35f1996bc101cb88a7536dafd31a3c3c37c14be3299d737d",
+        "frequency_mhz": 12177.200317382812
+      },
+      "X-b4-f20480": {
+        "sha256": "769986d80a3d13a09af84cf197cfcc244c5d62e53352d8f2bb16f92ba27d3011",
+        "frequency_mhz": 12177.188873291016
+      },
+      "X-b4-f24576": {
+        "sha256": "7f1f0122bf1ee1bc555b246375c022e9e4d6d09a50ea206216b814e5748deeae",
+        "frequency_mhz": 12177.177429199219
+      },
+      "X-b4-f28672": {
+        "sha256": "aefda9740a6c46e7efd0ae7892f49d6d5a15d48bf6164f9d1f2185eb3a0ce9fc",
+        "frequency_mhz": 12177.165985107422
+      },
+      "X-b4-f32768": {
+        "sha256": "d8be1663a05e4eb3ad4ccebdc929ee0a859e4f633088f28f7747618e6c9f7dc7",
+        "frequency_mhz": 12177.154541015625
+      },
+      "X-b12-f4096": {
+        "sha256": "f1f25034256488dd60ef0a6b6f43143aaa313dbf6041d0abd6e460193abde899",
+        "frequency_mhz": 12153.797149658203
+      },
+      "X-b12-f8192": {
+        "sha256": "0df312b1069f6578dad134710c9e252268e9e71547aeb784c027f122a9a264b3",
+        "frequency_mhz": 12153.785705566406
+      },
+      "X-b12-f12288": {
+        "sha256": "6ce0fb3086c8ca36496acd41a3799fda19ad74993aae5726803523236833bc2c",
+        "frequency_mhz": 12153.77426147461
+      },
+      "X-b12-f16384": {
+        "sha256": "12053acff3fb855b50241fa784d644c752665e8799573abd16f55c2ae3081961",
+        "frequency_mhz": 12153.762817382812
+      },
+      "X-b12-f20480": {
+        "sha256": "7357df42382ec0c2356bdcce18ab9879700a868445acfa28a3c522c6619e070a",
+        "frequency_mhz": 12153.751373291016
+      },
+      "X-b12-f24576": {
+        "sha256": "4a8c08fa1df6077782193a7140dc3cd747216f1867996766b304c9cbac23f021",
+        "frequency_mhz": 12153.739929199219
+      },
+      "X-b12-f28672": {
+        "sha256": "ebac46a5d94f39e779c359d11cfc5910676f9e2b8880b39bf6063def171233c8",
+        "frequency_mhz": 12153.728485107422
+      },
+      "X-b12-f32768": {
+        "sha256": "e368240c33c59f0eed98f0789f81a66faff1152ebbc5aeef9ca5902af66b2ee7",
+        "frequency_mhz": 12153.717041015625
+      },
+      "X-b20-f4096": {
+        "sha256": "227dfe38cd494f8c9577894efa62d371f1cc8aa5a1301d61d4b74eb1f447854f",
+        "frequency_mhz": 12130.359649658203
+      },
+      "X-b20-f8192": {
+        "sha256": "5a846087db2afd57745c941f95d16532d97700fd028cee9b61c3a2969e2ae6d8",
+        "frequency_mhz": 12130.348205566406
+      },
+      "X-b20-f12288": {
+        "sha256": "0c888f3cbf3606b1f3549430ba7df74f8c615e187b15017699d0a444f5d970b8",
+        "frequency_mhz": 12130.33676147461
+      },
+      "X-b20-f16384": {
+        "sha256": "122ba1797c21568bc5b52d6e89b7cd8ae3c2e29344f62354a7db1ca02b2d3c8d",
+        "frequency_mhz": 12130.325317382812
+      },
+      "X-b20-f20480": {
+        "sha256": "267915c8a47ef9346318184bedf4c4798521c3f16d4d176a132ce176cad30437",
+        "frequency_mhz": 12130.313873291016
+      },
+      "X-b20-f24576": {
+        "sha256": "076323aa19462ad6cbd4cc386ce732abc856a612498b12b82b296d5244cb92c8",
+        "frequency_mhz": 12130.302429199219
+      },
+      "X-b20-f28672": {
+        "sha256": "1620173fedf104ea93e5ba7c745ee4705f4984cb956d7b51c4ac4f41250f1912",
+        "frequency_mhz": 12130.290985107422
+      },
+      "X-b20-f32768": {
+        "sha256": "03780ab1eac38275094f880e0656ca68d981a34f3b451f1c89cd393f93a06005",
+        "frequency_mhz": 12130.279541015625
+      },
+      "X-b28-f4096": {
+        "sha256": "3d94fbf87c139c899cf96b266f45d05b0859547f8e213c039a40597c1eef657e",
+        "frequency_mhz": 12106.922149658203
+      },
+      "X-b28-f8192": {
+        "sha256": "c7851c0871eb7f3184ef7bbe59380b505654e0d61a82cef0fe5e540ded23e8cb",
+        "frequency_mhz": 12106.910705566406
+      },
+      "X-b28-f12288": {
+        "sha256": "cbba9f7ac921ec8b3f56b203ffb17bc527a28c624f1dcccf9ed87e0c6c93e738",
+        "frequency_mhz": 12106.89926147461
+      },
+      "X-b28-f16384": {
+        "sha256": "05b24ea9c782adb830b3aefe02bc04ec20c7ab8a9f22abe04f13c66affb7fc92",
+        "frequency_mhz": 12106.887817382812
+      },
+      "X-b28-f20480": {
+        "sha256": "9d6dd33a0e0729505539760a2de67b606f1694531f6ea5d4f2d61488d1a0f0a4",
+        "frequency_mhz": 12106.876373291016
+      },
+      "X-b28-f24576": {
+        "sha256": "84f78904ab476c9904e1cbdb9bf953db5ebe11a59dc4ff37563621046d2f1f72",
+        "frequency_mhz": 12106.864929199219
+      },
+      "X-b28-f28672": {
+        "sha256": "d0920bcfb4088bf2b9661a23e14561bd353523f1ff51d75014ff8ea8d4ae6866",
+        "frequency_mhz": 12106.853485107422
+      },
+      "X-b28-f32768": {
+        "sha256": "d0889188b624a3d8b53d2ad471bcff342598f3902ab33b40d5b02946d9f8ca3c",
+        "frequency_mhz": 12106.842041015625
+      },
+      "X-b36-f4096": {
+        "sha256": "aea076ac1155e6e8d783f71f122885f5e996ca85728d7e3a0438efcc6efbe33c",
+        "frequency_mhz": 12083.484649658203
+      },
+      "X-b36-f8192": {
+        "sha256": "bbc9bfaf3675ff3d0e3d911bdcc1a8fcc999573c21a393bbc2013b6e3d969c48",
+        "frequency_mhz": 12083.473205566406
+      },
+      "X-b36-f12288": {
+        "sha256": "add08479f27938e35264cc7d57379c205132f02a51182faf2f6c0e27e5e16d39",
+        "frequency_mhz": 12083.46176147461
+      },
+      "X-b36-f16384": {
+        "sha256": "c2ee47bbd021acb42707b4f35bc93b93bdcbab98c9c051c40e5a6ce9dd5f80b9",
+        "frequency_mhz": 12083.450317382812
+      },
+      "X-b36-f20480": {
+        "sha256": "082e443050d39dc293621eb003e0daa7dbb84bb1c9d57032a4dfff7a4ebc7be4",
+        "frequency_mhz": 12083.438873291016
+      },
+      "X-b36-f24576": {
+        "sha256": "9230329d7db8dc817dca06a77eaf08d4f165e72ffd1c4085e474f1218f219c89",
+        "frequency_mhz": 12083.427429199219
+      },
+      "X-b36-f28672": {
+        "sha256": "a222686813f95f8868480317f4c6d00e6e86b1c4a8ffc1261cc606e79535fdbd",
+        "frequency_mhz": 12083.415985107422
+      },
+      "X-b36-f32768": {
+        "sha256": "511b46113859c2b9d562cc996f9b167da699fda5fe13bf99de5e65e9260500e0",
+        "frequency_mhz": 12083.404541015625
+      },
+      "X-b44-f4096": {
+        "sha256": "d0cf181e35e17c9973638215591fc744995ed4f66b0a79d1ae4db15b4093d273",
+        "frequency_mhz": 12060.047149658203
+      },
+      "X-b44-f8192": {
+        "sha256": "a88b56f958c7f59593336644675d6c4199dddbed7b3e6c83fce8295e2efe6efd",
+        "frequency_mhz": 12060.035705566406
+      },
+      "X-b44-f12288": {
+        "sha256": "861b37a7c1545dcd1ffae7628ecde6874826a093aac97af3a1522ff1d9f6aa5e",
+        "frequency_mhz": 12060.02426147461
+      },
+      "X-b44-f16384": {
+        "sha256": "b76a6bea5fc874e8b521aea95ccf9ee4b278fe62e1c114ea0d8819001b99edfa",
+        "frequency_mhz": 12060.012817382812
+      },
+      "X-b44-f20480": {
+        "sha256": "dc37061def6db938f05017c7a03892b58eb5ae04e58429bc34829baf593d8404",
+        "frequency_mhz": 12060.001373291016
+      },
+      "X-b44-f24576": {
+        "sha256": "46ef92b7d9db904cc56e405dc282dca4ed89deb3e1125723d4a64f8b9c1b8696",
+        "frequency_mhz": 12059.989929199219
+      },
+      "X-b44-f28672": {
+        "sha256": "e0f74d8a431788869d576ffdaff2611575df27919d065629e86ea454258ce205",
+        "frequency_mhz": 12059.978485107422
+      },
+      "X-b44-f32768": {
+        "sha256": "66f8a08979e84dec0b6f1b8919fddfdf5682d38d2e1457e032f9d4385f921980",
+        "frequency_mhz": 12059.967041015625
+      },
+      "X-b52-f4096": {
+        "sha256": "6303e36846d97e757a730437f483420bfe4be89f6e8ce68045277f4ac40fd625",
+        "frequency_mhz": 12036.609649658203
+      },
+      "X-b52-f8192": {
+        "sha256": "6c5114755cbf58870ff22328548e6695a666186088d8c3d9ac97544ecd18bea6",
+        "frequency_mhz": 12036.598205566406
+      },
+      "X-b52-f12288": {
+        "sha256": "a53f305796c898c39da403f6d71bae8f50ae909a2c82a714072a8e7c78c6dec3",
+        "frequency_mhz": 12036.58676147461
+      },
+      "X-b52-f16384": {
+        "sha256": "7d04026342a23ebe12c5efdc4f9500bec45e92e64c0b2610e1fe723ded458230",
+        "frequency_mhz": 12036.575317382812
+      },
+      "X-b52-f20480": {
+        "sha256": "efb95377823cd11176f9be8e314b4375f28faef064e9fa430f828c63497128b1",
+        "frequency_mhz": 12036.563873291016
+      },
+      "X-b52-f24576": {
+        "sha256": "164b30e67c7dec7e940912e6089df2e4e40a61ce985368cad8cd4682243d895a",
+        "frequency_mhz": 12036.552429199219
+      },
+      "X-b52-f28672": {
+        "sha256": "b4d162007b2301ad153a5f1d82211dc4d541548e735a5b10879e8c9ff0628e4b",
+        "frequency_mhz": 12036.540985107422
+      },
+      "X-b52-f32768": {
+        "sha256": "3b0b78e22d12a350cdeb50a0895d78bcf919b6676d1b3ff107cbb231805469af",
+        "frequency_mhz": 12036.529541015625
+      },
+      "X-b60-f4096": {
+        "sha256": "f9b05a1da33e206d953dbb600fe1de9064b76952350f2ed18c0795b3d4e61056",
+        "frequency_mhz": 12013.172149658203
+      },
+      "X-b60-f8192": {
+        "sha256": "513aad65cbacb716dbcd957ccb0301bc295efda29d46ba21319c4b5efa32165b",
+        "frequency_mhz": 12013.160705566406
+      },
+      "X-b60-f12288": {
+        "sha256": "4baf80c5ff2033453aca1c709f54bb945361e2629414a6b6579c528c454ab7cb",
+        "frequency_mhz": 12013.14926147461
+      },
+      "X-b60-f16384": {
+        "sha256": "a7383468d6713e4901da6fca33fc1f12060962491f1f3df0b8dfdcec28385372",
+        "frequency_mhz": 12013.137817382812
+      },
+      "X-b60-f20480": {
+        "sha256": "5a82566f582ee30d94516b92528ad3321f0ac5322cb7e777b9f60657d41c95c3",
+        "frequency_mhz": 12013.126373291016
+      },
+      "X-b60-f24576": {
+        "sha256": "a1b309d4c20b5e5e10705972efa0c0a86dc01ecaa26a4754ec5cec11ac939a52",
+        "frequency_mhz": 12013.114929199219
+      },
+      "X-b60-f28672": {
+        "sha256": "a27c0b07311dcea2ae4121fdcdbb0530f45e9626510b5ff29ca293e7e122e95a",
+        "frequency_mhz": 12013.103485107422
+      },
+      "X-b60-f32768": {
+        "sha256": "2b464e1159ab82793f1665b1c6edb7fa76625b278305488cdab10411812bfaa7",
+        "frequency_mhz": 12013.092041015625
+      }
+    }
+  }
+}

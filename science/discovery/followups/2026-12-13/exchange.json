@@ -1,0 +1,1922 @@
+{
+  "C": {
+    "observed": {
+      "on_scans": [
+        "0045",
+        "0047",
+        "0049"
+      ],
+      "margin": 1.0909656545134423,
+      "window_id": "C-b4-f8192",
+      "scan": "0045",
+      "other_on_scan": "0049",
+      "other_on_score": 3.684292308501977,
+      "strongest_off_scan": "0046",
+      "strongest_off_score": 2.5933266539885347,
+      "anchor_mhz": 8239.721840228869,
+      "rate_hz_s": -0.3,
+      "duration_rows": 12,
+      "source_score": 5.026356679350607
+    },
+    "rank_of_20": 18,
+    "rank_of_8_paired": 8,
+    "allocations": [
+      {
+        "on_scans": [
+          "0045",
+          "0046",
+          "0047"
+        ],
+        "margin": 1.2919875075728773,
+        "window_id": "C-b52-f8192",
+        "scan": "0046",
+        "other_on_scan": "0047",
+        "other_on_score": 3.927863016447222,
+        "strongest_off_scan": "0049",
+        "strongest_off_score": 2.635875508874345,
+        "anchor_mhz": 8099.097964272947,
+        "rate_hz_s": 0.2,
+        "duration_rows": 8,
+        "source_score": 5.013879314340226
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0046",
+          "0048"
+        ],
+        "margin": 1.5322585559601327,
+        "window_id": "C-b20-f28672",
+        "scan": "0048",
+        "other_on_scan": "0045",
+        "other_on_score": 4.130903878973754,
+        "strongest_off_scan": "0050",
+        "strongest_off_score": 2.5986453230136215,
+        "anchor_mhz": 8192.79196138217,
+        "rate_hz_s": 1.3,
+        "duration_rows": 16,
+        "source_score": 4.6368234787863205
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0046",
+          "0049"
+        ],
+        "margin": 1.2884523460234316,
+        "window_id": "C-b4-f8192",
+        "scan": "0045",
+        "other_on_scan": "0049",
+        "other_on_score": 3.684292308501977,
+        "strongest_off_scan": "0050",
+        "strongest_off_score": 2.3958399624785454,
+        "anchor_mhz": 8239.721840228869,
+        "rate_hz_s": -0.3,
+        "duration_rows": 12,
+        "source_score": 5.026356679350607
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0046",
+          "0050"
+        ],
+        "margin": 1.4792463780410525,
+        "window_id": "C-b36-f24576",
+        "scan": "0050",
+        "other_on_scan": "0045",
+        "other_on_score": 3.6641216003566366,
+        "strongest_off_scan": "0047",
+        "strongest_off_score": 2.184875222315584,
+        "anchor_mhz": 8145.928135951239,
+        "rate_hz_s": -1.3,
+        "duration_rows": 12,
+        "source_score": 4.951468124788914
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0047",
+          "0048"
+        ],
+        "margin": 1.5322585559601327,
+        "window_id": "C-b20-f28672",
+        "scan": "0048",
+        "other_on_scan": "0045",
+        "other_on_score": 4.130903878973754,
+        "strongest_off_scan": "0050",
+        "strongest_off_score": 2.5986453230136215,
+        "anchor_mhz": 8192.79196138217,
+        "rate_hz_s": 1.3,
+        "duration_rows": 16,
+        "source_score": 4.6368234787863205
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0047",
+          "0049"
+        ],
+        "margin": 1.0909656545134423,
+        "window_id": "C-b4-f8192",
+        "scan": "0045",
+        "other_on_scan": "0049",
+        "other_on_score": 3.684292308501977,
+        "strongest_off_scan": "0046",
+        "strongest_off_score": 2.5933266539885347,
+        "anchor_mhz": 8239.721840228869,
+        "rate_hz_s": -0.3,
+        "duration_rows": 12,
+        "source_score": 5.026356679350607
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0047",
+          "0050"
+        ],
+        "margin": 1.7574403307046813,
+        "window_id": "C-b36-f24576",
+        "scan": "0050",
+        "other_on_scan": "0045",
+        "other_on_score": 3.6641216003566366,
+        "strongest_off_scan": "0046",
+        "strongest_off_score": 1.9066812696519553,
+        "anchor_mhz": 8145.928135951239,
+        "rate_hz_s": -1.3,
+        "duration_rows": 12,
+        "source_score": 4.951468124788914
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0048",
+          "0049"
+        ],
+        "margin": 1.8377046517158933,
+        "window_id": "C-b4-f32768",
+        "scan": "0048",
+        "other_on_scan": "0045",
+        "other_on_score": 4.093548147376076,
+        "strongest_off_scan": "0047",
+        "strongest_off_score": 2.2558434956601827,
+        "anchor_mhz": 8239.65427659536,
+        "rate_hz_s": 0.6,
+        "duration_rows": 16,
+        "source_score": 5.065928711040173
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0048",
+          "0050"
+        ],
+        "margin": 1.8804149328217346,
+        "window_id": "C-b20-f28672",
+        "scan": "0048",
+        "other_on_scan": "0045",
+        "other_on_score": 4.130903878973754,
+        "strongest_off_scan": "0046",
+        "strongest_off_score": 2.2504889461520197,
+        "anchor_mhz": 8192.79196138217,
+        "rate_hz_s": 1.3,
+        "duration_rows": 16,
+        "source_score": 4.6368234787863205
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0049",
+          "0050"
+        ],
+        "margin": 1.516058369906447,
+        "window_id": "C-b60-f28672",
+        "scan": "0049",
+        "other_on_scan": "0050",
+        "other_on_score": 3.7383268901233473,
+        "strongest_off_scan": "0046",
+        "strongest_off_score": 2.2222685202169004,
+        "anchor_mhz": 8075.6026544825145,
+        "rate_hz_s": -0.65,
+        "duration_rows": 12,
+        "source_score": 4.807100623399321
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0047",
+          "0048"
+        ],
+        "margin": 1.392099611156171,
+        "window_id": "C-b28-f4096",
+        "scan": "0046",
+        "other_on_scan": "0048",
+        "other_on_score": 3.8389376781007343,
+        "strongest_off_scan": "0050",
+        "strongest_off_score": 2.4468380669445633,
+        "anchor_mhz": 8169.421384455535,
+        "rate_hz_s": -0.15,
+        "duration_rows": 12,
+        "source_score": 4.771920342872061
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0047",
+          "0049"
+        ],
+        "margin": 1.6904995849660054,
+        "window_id": "C-b52-f8192",
+        "scan": "0046",
+        "other_on_scan": "0047",
+        "other_on_score": 3.927863016447222,
+        "strongest_off_scan": "0048",
+        "strongest_off_score": 2.2373634314812167,
+        "anchor_mhz": 8099.097964272947,
+        "rate_hz_s": 0.2,
+        "duration_rows": 8,
+        "source_score": 5.013879314340226
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0047",
+          "0050"
+        ],
+        "margin": 1.2919875075728773,
+        "window_id": "C-b52-f8192",
+        "scan": "0046",
+        "other_on_scan": "0047",
+        "other_on_score": 3.927863016447222,
+        "strongest_off_scan": "0049",
+        "strongest_off_score": 2.635875508874345,
+        "anchor_mhz": 8099.097964272947,
+        "rate_hz_s": 0.2,
+        "duration_rows": 8,
+        "source_score": 5.013879314340226
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0048",
+          "0049"
+        ],
+        "margin": 1.6440181049274845,
+        "window_id": "C-b44-f32768",
+        "scan": "0048",
+        "other_on_scan": "0046",
+        "other_on_score": 4.176065103282974,
+        "strongest_off_scan": "0045",
+        "strongest_off_score": 2.532046998355489,
+        "anchor_mhz": 8122.46642773971,
+        "rate_hz_s": 0.0,
+        "duration_rows": 4,
+        "source_score": 4.834067274620173
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0048",
+          "0050"
+        ],
+        "margin": 1.3425588760782468,
+        "window_id": "C-b44-f32768",
+        "scan": "0048",
+        "other_on_scan": "0046",
+        "other_on_score": 4.176065103282974,
+        "strongest_off_scan": "0049",
+        "strongest_off_score": 2.833506227204727,
+        "anchor_mhz": 8122.46642773971,
+        "rate_hz_s": 0.0,
+        "duration_rows": 4,
+        "source_score": 4.834067274620173
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0049",
+          "0050"
+        ],
+        "margin": 1.1630568087489261,
+        "window_id": "C-b28-f4096",
+        "scan": "0050",
+        "other_on_scan": "0049",
+        "other_on_score": 3.146323121132758,
+        "strongest_off_scan": "0048",
+        "strongest_off_score": 1.9832663123838317,
+        "anchor_mhz": 8169.421295485877,
+        "rate_hz_s": -0.3,
+        "duration_rows": 16,
+        "source_score": 4.744804646140936
+      },
+      {
+        "on_scans": [
+          "0047",
+          "0048",
+          "0049"
+        ],
+        "margin": 1.0752229767981776,
+        "window_id": "C-b20-f16384",
+        "scan": "0049",
+        "other_on_scan": "0048",
+        "other_on_score": 3.570634405462253,
+        "strongest_off_scan": "0050",
+        "strongest_off_score": 2.4954114286640756,
+        "anchor_mhz": 8192.82424001296,
+        "rate_hz_s": -0.25,
+        "duration_rows": 12,
+        "source_score": 5.058771530314487
+      },
+      {
+        "on_scans": [
+          "0047",
+          "0048",
+          "0050"
+        ],
+        "margin": 1.0912978671504736,
+        "window_id": "C-b20-f20480",
+        "scan": "0047",
+        "other_on_scan": "0050",
+        "other_on_score": 3.403312622029991,
+        "strongest_off_scan": "0045",
+        "strongest_off_score": 2.3120147548795176,
+        "anchor_mhz": 8192.815104694811,
+        "rate_hz_s": -0.15,
+        "duration_rows": 12,
+        "source_score": 5.004416340451015
+      },
+      {
+        "on_scans": [
+          "0047",
+          "0049",
+          "0050"
+        ],
+        "margin": 1.0912978671504736,
+        "window_id": "C-b20-f20480",
+        "scan": "0047",
+        "other_on_scan": "0050",
+        "other_on_score": 3.403312622029991,
+        "strongest_off_scan": "0045",
+        "strongest_off_score": 2.3120147548795176,
+        "anchor_mhz": 8192.815104694811,
+        "rate_hz_s": -0.15,
+        "duration_rows": 12,
+        "source_score": 5.004416340451015
+      },
+      {
+        "on_scans": [
+          "0048",
+          "0049",
+          "0050"
+        ],
+        "margin": 1.059785108232644,
+        "window_id": "C-b60-f28672",
+        "scan": "0049",
+        "other_on_scan": "0050",
+        "other_on_score": 3.7383268901233473,
+        "strongest_off_scan": "0045",
+        "strongest_off_score": 2.6785417818907034,
+        "anchor_mhz": 8075.6026544825145,
+        "rate_hz_s": -0.65,
+        "duration_rows": 12,
+        "source_score": 4.807100623399321
+      }
+    ]
+  },
+  "Ci": {
+    "observed": {
+      "on_scans": [
+        "0045",
+        "0047",
+        "0049"
+      ],
+      "margin": 1.4769143440758512,
+      "window_id": "Ci-b44-f28672",
+      "scan": "0047",
+      "other_on_scan": "0045",
+      "other_on_score": 3.9018809778982493,
+      "strongest_off_scan": "0048",
+      "strongest_off_score": 2.424966633822398,
+      "anchor_mhz": 7372.478546577047,
+      "rate_hz_s": -1.8,
+      "duration_rows": 8,
+      "source_score": 5.079194937130472
+    },
+    "rank_of_20": 14,
+    "rank_of_8_paired": 6,
+    "allocations": [
+      {
+        "on_scans": [
+          "0045",
+          "0046",
+          "0047"
+        ],
+        "margin": 0.9580069592190186,
+        "window_id": "Ci-b52-f24576",
+        "scan": "0045",
+        "other_on_scan": "0046",
+        "other_on_score": 2.9739518263497704,
+        "strongest_off_scan": "0049",
+        "strongest_off_score": 2.015944867130752,
+        "anchor_mhz": 7349.052410564225,
+        "rate_hz_s": 0.45,
+        "duration_rows": 12,
+        "source_score": 4.955899604186166
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0046",
+          "0048"
+        ],
+        "margin": 1.6790071830574989,
+        "window_id": "Ci-b60-f20480",
+        "scan": "0048",
+        "other_on_scan": "0045",
+        "other_on_score": 3.9814915641454753,
+        "strongest_off_scan": "0050",
+        "strongest_off_score": 2.3024843810879765,
+        "anchor_mhz": 7325.626941583817,
+        "rate_hz_s": -0.5,
+        "duration_rows": 12,
+        "source_score": 4.952293297310032
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0046",
+          "0049"
+        ],
+        "margin": 1.2911365753370094,
+        "window_id": "Ci-b44-f8192",
+        "scan": "0049",
+        "other_on_scan": "0046",
+        "other_on_score": 4.107394212560002,
+        "strongest_off_scan": "0047",
+        "strongest_off_score": 2.8162576372229924,
+        "anchor_mhz": 7372.536729784846,
+        "rate_hz_s": -0.8,
+        "duration_rows": 2,
+        "source_score": 4.793001615513893
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0046",
+          "0050"
+        ],
+        "margin": 1.8210415720556672,
+        "window_id": "Ci-b12-f24576",
+        "scan": "0050",
+        "other_on_scan": "0046",
+        "other_on_score": 3.803421019601356,
+        "strongest_off_scan": "0047",
+        "strongest_off_score": 1.9823794475456886,
+        "anchor_mhz": 7466.238574063382,
+        "rate_hz_s": 0.5,
+        "duration_rows": 8,
+        "source_score": 5.0610555951223235
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0047",
+          "0048"
+        ],
+        "margin": 1.6790071830574989,
+        "window_id": "Ci-b60-f20480",
+        "scan": "0048",
+        "other_on_scan": "0045",
+        "other_on_score": 3.9814915641454753,
+        "strongest_off_scan": "0050",
+        "strongest_off_score": 2.3024843810879765,
+        "anchor_mhz": 7325.626941583817,
+        "rate_hz_s": -0.5,
+        "duration_rows": 12,
+        "source_score": 4.952293297310032
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0047",
+          "0049"
+        ],
+        "margin": 1.4769143440758512,
+        "window_id": "Ci-b44-f28672",
+        "scan": "0047",
+        "other_on_scan": "0045",
+        "other_on_score": 3.9018809778982493,
+        "strongest_off_scan": "0048",
+        "strongest_off_score": 2.424966633822398,
+        "anchor_mhz": 7372.478546577047,
+        "rate_hz_s": -1.8,
+        "duration_rows": 8,
+        "source_score": 5.079194937130472
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0047",
+          "0050"
+        ],
+        "margin": 1.5134110151273577,
+        "window_id": "Ci-b4-f32768",
+        "scan": "0050",
+        "other_on_scan": "0047",
+        "other_on_score": 3.904667658357737,
+        "strongest_off_scan": "0046",
+        "strongest_off_score": 2.3912566432303795,
+        "anchor_mhz": 7489.655125094694,
+        "rate_hz_s": 0.75,
+        "duration_rows": 2,
+        "source_score": 4.550353979380497
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0048",
+          "0049"
+        ],
+        "margin": 1.6790071830574989,
+        "window_id": "Ci-b60-f20480",
+        "scan": "0048",
+        "other_on_scan": "0045",
+        "other_on_score": 3.9814915641454753,
+        "strongest_off_scan": "0050",
+        "strongest_off_score": 2.3024843810879765,
+        "anchor_mhz": 7325.626941583817,
+        "rate_hz_s": -0.5,
+        "duration_rows": 12,
+        "source_score": 4.952293297310032
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0048",
+          "0050"
+        ],
+        "margin": 1.8449362561333595,
+        "window_id": "Ci-b28-f8192",
+        "scan": "0050",
+        "other_on_scan": "0048",
+        "other_on_score": 3.935799859870497,
+        "strongest_off_scan": "0047",
+        "strongest_off_score": 2.0908636037371373,
+        "anchor_mhz": 7419.412053965625,
+        "rate_hz_s": -0.5,
+        "duration_rows": 16,
+        "source_score": 5.412018676035673
+      },
+      {
+        "on_scans": [
+          "0045",
+          "0049",
+          "0050"
+        ],
+        "margin": 2.0577967471496335,
+        "window_id": "Ci-b28-f12288",
+        "scan": "0050",
+        "other_on_scan": "0049",
+        "other_on_score": 4.160954092554865,
+        "strongest_off_scan": "0047",
+        "strongest_off_score": 2.103157345405232,
+        "anchor_mhz": 7419.39984313333,
+        "rate_hz_s": 1.55,
+        "duration_rows": 12,
+        "source_score": 4.9715150649657085
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0047",
+          "0048"
+        ],
+        "margin": 1.5198342437922046,
+        "window_id": "Ci-b44-f4096",
+        "scan": "0047",
+        "other_on_scan": "0048",
+        "other_on_score": 3.7505009238961855,
+        "strongest_off_scan": "0050",
+        "strongest_off_score": 2.230666680103981,
+        "anchor_mhz": 7372.546022400849,
+        "rate_hz_s": 1.6,
+        "duration_rows": 6,
+        "source_score": 5.215744553511676
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0047",
+          "0049"
+        ],
+        "margin": 1.1560624378784345,
+        "window_id": "Ci-b20-f24576",
+        "scan": "0047",
+        "other_on_scan": "0049",
+        "other_on_score": 3.102348620906258,
+        "strongest_off_scan": "0048",
+        "strongest_off_score": 1.9462861830278235,
+        "anchor_mhz": 7442.802553791382,
+        "rate_hz_s": -0.3,
+        "duration_rows": 16,
+        "source_score": 4.764362198002254
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0047",
+          "0050"
+        ],
+        "margin": 1.5555844844000655,
+        "window_id": "Ci-b12-f24576",
+        "scan": "0050",
+        "other_on_scan": "0046",
+        "other_on_score": 3.803421019601356,
+        "strongest_off_scan": "0045",
+        "strongest_off_score": 2.2478365352012903,
+        "anchor_mhz": 7466.238574063382,
+        "rate_hz_s": 0.5,
+        "duration_rows": 8,
+        "source_score": 5.0610555951223235
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0048",
+          "0049"
+        ],
+        "margin": 1.12389852585674,
+        "window_id": "Ci-b28-f8192",
+        "scan": "0046",
+        "other_on_scan": "0048",
+        "other_on_score": 3.2324936529566095,
+        "strongest_off_scan": "0045",
+        "strongest_off_score": 2.1085951270998695,
+        "anchor_mhz": 7419.411284045242,
+        "rate_hz_s": -0.65,
+        "duration_rows": 8,
+        "source_score": 5.063047497062375
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0048",
+          "0050"
+        ],
+        "margin": 1.8449362561333595,
+        "window_id": "Ci-b28-f8192",
+        "scan": "0050",
+        "other_on_scan": "0048",
+        "other_on_score": 3.935799859870497,
+        "strongest_off_scan": "0047",
+        "strongest_off_score": 2.0908636037371373,
+        "anchor_mhz": 7419.412053965625,
+        "rate_hz_s": -0.5,
+        "duration_rows": 16,
+        "source_score": 5.412018676035673
+      },
+      {
+        "on_scans": [
+          "0046",
+          "0049",
+          "0050"
+        ],
+        "margin": 1.5555844844000655,
+        "window_id": "Ci-b12-f24576",
+        "scan": "0050",
+        "other_on_scan": "0046",
+        "other_on_score": 3.803421019601356,
+        "strongest_off_scan": "0045",
+        "strongest_off_score": 2.2478365352012903,
+        "anchor_mhz": 7466.238574063382,
+        "rate_hz_s": 0.5,
+        "duration_rows": 8,
+        "source_score": 5.0610555951223235
+      },
+      {
+        "on_scans": [
+          "0047",
+          "0048",
+          "0049"
+        ],
+        "margin": 1.4173143228618748,
+        "window_id": "Ci-b12-f16384",
+        "scan": "0047",
+        "other_on_scan": "0048",
+        "other_on_score": 3.592212001034515,
+        "strongest_off_scan": "0045",
+        "strongest_off_score": 2.1748976781726403,
+        "anchor_mhz": 7466.263714774383,
+        "rate_hz_s": -0.1,
+        "duration_rows": 6,
+        "source_score": 5.075488782343384
+      },
+      {
+        "on_scans": [
+          "0047",
+          "0048",
+          "0050"
+        ],
+        "margin": 2.0173121626621895,
+        "window_id": "Ci-b28-f8192",
+        "scan": "0050",
+        "other_on_scan": "0048",
+        "other_on_score": 3.935799859870497,
+        "strongest_off_scan": "0049",
+        "strongest_off_score": 1.9184876972083074,
+        "anchor_mhz": 7419.412053965625,
+        "rate_hz_s": -0.5,
+        "duration_rows": 16,
+        "source_score": 5.412018676035673
+      },
+      {
+        "on_scans": [
+          "0047",
+          "0049",
+          "0050"
+        ],
+        "margin": 1.4693561943510476,
+        "window_id": "Ci-b28-f12288",
+        "scan": "0050",
+        "other_on_scan": "0049",
+        "other_on_score": 4.160954092554865,
+        "strongest_off_scan": "0045",
+        "strongest_off_score": 2.691597898203818,
+        "anchor_mhz": 7419.39984313333,
+        "rate_hz_s": 1.55,
+        "duration_rows": 12,
+        "source_score": 4.9715150649657085
+      },
+      {
+        "on_scans": [
+          "0048",
+          "0049",
+          "0050"
+        ],
+        "margin": 1.8449362561333595,
+        "window_id": "Ci-b28-f8192",
+        "scan": "0050",
+        "other_on_scan": "0048",
+        "other_on_score": 3.935799859870497,
+        "strongest_off_scan": "0047",
+        "strongest_off_score": 2.0908636037371373,
+        "anchor_mhz": 7419.412053965625,
+        "rate_hz_s": -0.5,
+        "duration_rows": 16,
+        "source_score": 5.412018676035673
+      }
+    ]
+  },
+  "L": {
+    "observed": {
+      "on_scans": [
+        "0013",
+        "0015",
+        "0017"
+      ],
+      "margin": 1.5269105483054841,
+      "window_id": "GBT-61027-blc21-0013-0002-ch41023",
+      "scan": "0017",
+      "other_on_scan": "0015",
+      "other_on_score": 3.3160368429878657,
+      "strongest_off_scan": "0016",
+      "strongest_off_score": 1.7891262946823816,
+      "anchor_mhz": 1946.5965201431202,
+      "rate_hz_s": -0.35,
+      "duration_rows": 6,
+      "source_score": 4.548723483084092
+    },
+    "rank_of_20": 2,
+    "rank_of_8_paired": 2,
+    "allocations": [
+      {
+        "on_scans": [
+          "0013",
+          "0014",
+          "0015"
+        ],
+        "margin": 1.4997358272335042,
+        "window_id": "GBT-61027-blc21-0013-0002-ch25663",
+        "scan": "0015",
+        "other_on_scan": "0014",
+        "other_on_score": 3.3983489787696395,
+        "strongest_off_scan": "0017",
+        "strongest_off_score": 1.8986131515361353,
+        "anchor_mhz": 1990.543085578798,
+        "rate_hz_s": 0.6,
+        "duration_rows": 16,
+        "source_score": 5.042280180341815
+      },
+      {
+        "on_scans": [
+          "0013",
+          "0014",
+          "0016"
+        ],
+        "margin": 1.4739080743767432,
+        "window_id": "GBT-61027-blc21-0013-0002-ch59423",
+        "scan": "0013",
+        "other_on_scan": "0016",
+        "other_on_score": 3.8490806381208693,
+        "strongest_off_scan": "0017",
+        "strongest_off_score": 2.375172563744126,
+        "anchor_mhz": 1893.953197634153,
+        "rate_hz_s": 0.75,
+        "duration_rows": 3,
+        "source_score": 4.856470943194509
+      },
+      {
+        "on_scans": [
+          "0013",
+          "0014",
+          "0017"
+        ],
+        "margin": 1.1939226282332576,
+        "window_id": "GBT-61027-blc21-0013-0002-ch30783",
+        "scan": "0013",
+        "other_on_scan": "0014",
+        "other_on_score": 3.755681591328242,
+        "strongest_off_scan": "0016",
+        "strongest_off_score": 2.5617589630949844,
+        "anchor_mhz": 1975.8931710663044,
+        "rate_hz_s": -2.0,
+        "duration_rows": 2,
+        "source_score": 4.794806019462427
+      },
+      {
+        "on_scans": [
+          "0013",
+          "0014",
+          "0018"
+        ],
+        "margin": 1.5139354350448917,
+        "window_id": "GBT-61027-blc21-0013-0002-ch27679",
+        "scan": "0018",
+        "other_on_scan": "0014",
+        "other_on_score": 3.660514171991555,
+        "strongest_off_scan": "0015",
+        "strongest_off_score": 2.146578736946663,
+        "anchor_mhz": 1984.7751107331705,
+        "rate_hz_s": 0.85,
+        "duration_rows": 12,
+        "source_score": 4.787499811621625
+      },
+      {
+        "on_scans": [
+          "0013",
+          "0015",
+          "0016"
+        ],
+        "margin": 1.4739080743767432,
+        "window_id": "GBT-61027-blc21-0013-0002-ch59423",
+        "scan": "0013",
+        "other_on_scan": "0016",
+        "other_on_score": 3.8490806381208693,
+        "strongest_off_scan": "0017",
+        "strongest_off_score": 2.375172563744126,
+        "anchor_mhz": 1893.953197634153,
+        "rate_hz_s": 0.75,
+        "duration_rows": 3,
+        "source_score": 4.856470943194509
+      },
+      {
+        "on_scans": [
+          "0013",
+          "0015",
+          "0017"
+        ],
+        "margin": 1.5269105483054841,
+        "window_id": "GBT-61027-blc21-0013-0002-ch41023",
+        "scan": "0017",
+        "other_on_scan": "0015",
+        "other_on_score": 3.3160368429878657,
+        "strongest_off_scan": "0016",
+        "strongest_off_score": 1.7891262946823816,
+        "anchor_mhz": 1946.5965201431202,
+        "rate_hz_s": -0.35,
+        "duration_rows": 6,
+        "source_score": 4.548723483084092
+      },
+      {
+        "on_scans": [
+          "0013",
+          "0015",
+          "0018"
+        ],
+        "margin": 0.9964417139378581,
+        "window_id": "GBT-61027-blc21-0013-0002-ch17470",
+        "scan": "0018",
+        "other_on_scan": "0015",
+        "other_on_score": 3.03989506239978,
+        "strongest_off_scan": "0017",
+        "strongest_off_score": 2.043453348461922,
+        "anchor_mhz": 2013.9840687125395,
+        "rate_hz_s": -0.2,
+        "duration_rows": 16,
+        "source_score": 5.117258594247183
+      },
+      {
+        "on_scans": [
+          "0013",
+          "0016",
+          "0017"
+        ],
+        "margin": 1.4776411824015034,
+        "window_id": "GBT-61027-blc21-0013-0002-ch59423",
+        "scan": "0013",
+        "other_on_scan": "0016",
+        "other_on_score": 3.8490806381208693,
+        "strongest_off_scan": "0014",
+        "strongest_off_score": 2.371439455719366,
+        "anchor_mhz": 1893.953197634153,
+        "rate_hz_s": 0.75,
+        "duration_rows": 3,
+        "source_score": 4.856470943194509
+      },
+      {
+        "on_scans": [
+          "0013",
+          "0016",
+          "0018"
+        ],
+        "margin": 1.4739080743767432,
+        "window_id": "GBT-61027-blc21-0013-0002-ch59423",
+        "scan": "0013",
+        "other_on_scan": "0016",
+        "other_on_score": 3.8490806381208693,
+        "strongest_off_scan": "0017",
+        "strongest_off_score": 2.375172563744126,
+        "anchor_mhz": 1893.953197634153,
+        "rate_hz_s": 0.75,
+        "duration_rows": 3,
+        "source_score": 4.856470943194509
+      },
+      {
+        "on_scans": [
+          "0013",
+          "0017",
+          "0018"
+        ],
+        "margin": 1.018129442852353,
+        "window_id": "GBT-61027-blc21-0013-0002-ch27679",
+        "scan": "0017",
+        "other_on_scan": "0018",
+        "other_on_score": 2.983461881115243,
+        "strongest_off_scan": "0014",
+        "strongest_off_score": 1.96533243826289,
+        "anchor_mhz": 1984.7737819734164,
+        "rate_hz_s": -0.25,
+        "duration_rows": 12,
+        "source_score": 5.295074040254849
+      },
+      {
+        "on_scans": [
+          "0014",
+          "0015",
+          "0016"
+        ],
+        "margin": 1.327751052487724,
+        "window_id": "GBT-61027-blc21-0013-0002-ch15423",
+        "scan": "0015",
+        "other_on_scan": "0016",
+        "other_on_score": 3.3827098043197994,
+        "strongest_off_scan": "0017",
+        "strongest_off_score": 2.0549587518320753,
+        "anchor_mhz": 2019.840162349561,
+        "rate_hz_s": 0.15,
+        "duration_rows": 8,
+        "source_score": 5.263866333563217
+      },
+      {
+        "on_scans": [
+          "0014",
+          "0015",
+          "0017"
+        ],
+        "margin": 1.4656064034844318,
+        "window_id": "GBT-61027-blc21-0013-0002-ch36894",
+        "scan": "0017",
+        "other_on_scan": "0014",
+        "other_on_score": 3.555337189435517,
+        "strongest_off_scan": "0016",
+        "strongest_off_score": 2.089730785951085,
+        "anchor_mhz": 1958.410294996411,
+        "rate_hz_s": -0.15,
+        "duration_rows": 12,
+        "source_score": 4.704356160820664
+      },
+      {
+        "on_scans": [
+          "0014",
+          "0015",
+          "0018"
+        ],
+        "margin": 1.5547751308632676,
+        "window_id": "GBT-61027-blc21-0013-0002-ch27679",
+        "scan": "0018",
+        "other_on_scan": "0014",
+        "other_on_score": 3.660514171991555,
+        "strongest_off_scan": "0016",
+        "strongest_off_score": 2.1057390411282872,
+        "anchor_mhz": 1984.7751107331705,
+        "rate_hz_s": 0.85,
+        "duration_rows": 12,
+        "source_score": 4.787499811621625
+      },
+      {
+        "on_scans": [
+          "0014",
+          "0016",
+          "0017"
+        ],
+        "margin": 1.3266575009836843,
+        "window_id": "GBT-61027-blc21-0013-0002-ch57407",
+        "scan": "0017",
+        "other_on_scan": "0016",
+        "other_on_score": 3.6317633325831906,
+        "strongest_off_scan": "0018",
+        "strongest_off_score": 2.3051058315995063,
+        "anchor_mhz": 1899.7220658694073,
+        "rate_hz_s": -1.2,
+        "duration_rows": 8,
+        "source_score": 4.8373652576120785
+      },
+      {
+        "on_scans": [
+          "0014",
+          "0016",
+          "0018"
+        ],
+        "margin": 1.5139354350448917,
+        "window_id": "GBT-61027-blc21-0013-0002-ch27679",
+        "scan": "0018",
+        "other_on_scan": "0014",
+        "other_on_score": 3.660514171991555,
+        "strongest_off_scan": "0015",
+        "strongest_off_score": 2.146578736946663,
+        "anchor_mhz": 1984.7751107331705,
+        "rate_hz_s": 0.85,
+        "duration_rows": 12,
+        "source_score": 4.787499811621625
+      },
+      {
+        "on_scans": [
+          "0014",
+          "0017",
+          "0018"
+        ],
+        "margin": 1.5139354350448917,
+        "window_id": "GBT-61027-blc21-0013-0002-ch27679",
+        "scan": "0018",
+        "other_on_scan": "0014",
+        "other_on_score": 3.660514171991555,
+        "strongest_off_scan": "0015",
+        "strongest_off_score": 2.146578736946663,
+        "anchor_mhz": 1984.7751107331705,
+        "rate_hz_s": 0.85,
+        "duration_rows": 12,
+        "source_score": 4.787499811621625
+      },
+      {
+        "on_scans": [
+          "0015",
+          "0016",
+          "0017"
+        ],
+        "margin": 1.375153955070259,
+        "window_id": "GBT-61027-blc21-0013-0002-ch24544",
+        "scan": "0017",
+        "other_on_scan": "0016",
+        "other_on_score": 3.8123414572423373,
+        "strongest_off_scan": "0013",
+        "strongest_off_score": 2.4371875021720784,
+        "anchor_mhz": 1993.7428097047198,
+        "rate_hz_s": -0.6,
+        "duration_rows": 4,
+        "source_score": 4.802148559129858
+      },
+      {
+        "on_scans": [
+          "0015",
+          "0016",
+          "0018"
+        ],
+        "margin": 1.1915226311199412,
+        "window_id": "GBT-61027-blc21-0013-0002-ch15423",
+        "scan": "0016",
+        "other_on_scan": "0015",
+        "other_on_score": 3.4614897160819997,
+        "strongest_off_scan": "0017",
+        "strongest_off_score": 2.2699670849620586,
+        "anchor_mhz": 2019.8396481387163,
+        "rate_hz_s": 0.3,
+        "duration_rows": 6,
+        "source_score": 5.01071917785512
+      },
+      {
+        "on_scans": [
+          "0015",
+          "0017",
+          "0018"
+        ],
+        "margin": 1.191366715064981,
+        "window_id": "GBT-61027-blc21-0013-0002-ch12318",
+        "scan": "0018",
+        "other_on_scan": "0017",
+        "other_on_score": 3.3137428706017795,
+        "strongest_off_scan": "0013",
+        "strongest_off_score": 2.1223761555367986,
+        "anchor_mhz": 2028.7217403463542,
+        "rate_hz_s": -1.0,
+        "duration_rows": 12,
+        "source_score": 5.124441317689011
+      },
+      {
+        "on_scans": [
+          "0016",
+          "0017",
+          "0018"
+        ],
+        "margin": 1.389011803897263,
+        "window_id": "GBT-61027-blc21-0013-0002-ch19487",
+        "scan": "0016",
+        "other_on_scan": "0017",
+        "other_on_score": 3.609020955699873,
+        "strongest_off_scan": "0014",
+        "strongest_off_score": 2.22000915180261,
+        "anchor_mhz": 2008.2132031572485,
+        "rate_hz_s": -0.7,
+        "duration_rows": 8,
+        "source_score": 4.847879425466564
+      }
+    ]
+  },
+  "X": {
+    "observed": {
+      "on_scans": [
+        "0061",
+        "0063",
+        "0065"
+      ],
+      "margin": 4.799066867867708,
+      "window_id": "X-b36-f24576",
+      "scan": "0063",
+      "other_on_scan": "0061",
+      "other_on_score": 16.968046319264182,
+      "strongest_off_scan": "0064",
+      "strongest_off_score": 11.10067977999302,
+      "anchor_mhz": 12083.427302073687,
+      "rate_hz_s": 0.0,
+      "duration_rows": 8,
+      "source_score": 15.899746647860729
+    },
+    "rank_of_20": 10,
+    "rank_of_8_paired": 3,
+    "allocations": [
+      {
+        "on_scans": [
+          "0061",
+          "0062",
+          "0063"
+        ],
+        "margin": 9.205433594000292,
+        "window_id": "X-b52-f16384",
+        "scan": "0062",
+        "other_on_scan": "0061",
+        "other_on_score": 11.408556475315642,
+        "strongest_off_scan": "0064",
+        "strongest_off_score": 2.2031228813153505,
+        "anchor_mhz": 12036.573800769575,
+        "rate_hz_s": 1.1,
+        "duration_rows": 12,
+        "source_score": 14.14255157757016
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0062",
+          "0064"
+        ],
+        "margin": 6.643083792170431,
+        "window_id": "X-b52-f16384",
+        "scan": "0062",
+        "other_on_scan": "0061",
+        "other_on_score": 11.408556475315642,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 4.7654726831452106,
+        "anchor_mhz": 12036.573800769575,
+        "rate_hz_s": 1.1,
+        "duration_rows": 12,
+        "source_score": 14.14255157757016
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0062",
+          "0065"
+        ],
+        "margin": 6.643083792170431,
+        "window_id": "X-b52-f16384",
+        "scan": "0062",
+        "other_on_scan": "0061",
+        "other_on_score": 11.408556475315642,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 4.7654726831452106,
+        "anchor_mhz": 12036.573800769575,
+        "rate_hz_s": 1.1,
+        "duration_rows": 12,
+        "source_score": 14.14255157757016
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0062",
+          "0066"
+        ],
+        "margin": 6.643083792170431,
+        "window_id": "X-b52-f16384",
+        "scan": "0062",
+        "other_on_scan": "0061",
+        "other_on_score": 11.408556475315642,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 4.7654726831452106,
+        "anchor_mhz": 12036.573800769575,
+        "rate_hz_s": 1.1,
+        "duration_rows": 12,
+        "source_score": 14.14255157757016
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0063",
+          "0064"
+        ],
+        "margin": 5.995399214768542,
+        "window_id": "X-b52-f16384",
+        "scan": "0063",
+        "other_on_scan": "0061",
+        "other_on_score": 16.721089179464308,
+        "strongest_off_scan": "0065",
+        "strongest_off_score": 7.507773810006989,
+        "anchor_mhz": 12036.573888333316,
+        "rate_hz_s": 2.0,
+        "duration_rows": 3,
+        "source_score": 13.503173024775531
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0063",
+          "0065"
+        ],
+        "margin": 4.799066867867708,
+        "window_id": "X-b36-f24576",
+        "scan": "0063",
+        "other_on_scan": "0061",
+        "other_on_score": 16.968046319264182,
+        "strongest_off_scan": "0064",
+        "strongest_off_score": 11.10067977999302,
+        "anchor_mhz": 12083.427302073687,
+        "rate_hz_s": 0.0,
+        "duration_rows": 8,
+        "source_score": 15.899746647860729
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0063",
+          "0066"
+        ],
+        "margin": 2.9908046010090192,
+        "window_id": "X-b52-f16384",
+        "scan": "0063",
+        "other_on_scan": "0061",
+        "other_on_score": 16.721089179464308,
+        "strongest_off_scan": "0064",
+        "strongest_off_score": 10.512368423766512,
+        "anchor_mhz": 12036.573888333316,
+        "rate_hz_s": 2.0,
+        "duration_rows": 3,
+        "source_score": 13.503173024775531
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0064",
+          "0065"
+        ],
+        "margin": 3.896364968274481,
+        "window_id": "X-b52-f16384",
+        "scan": "0065",
+        "other_on_scan": "0061",
+        "other_on_score": 21.17647954167692,
+        "strongest_off_scan": "0066",
+        "strongest_off_score": 9.862711249860716,
+        "anchor_mhz": 12036.573863024227,
+        "rate_hz_s": -0.4,
+        "duration_rows": 3,
+        "source_score": 13.759076218135197
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0064",
+          "0066"
+        ],
+        "margin": 3.8087375597019744,
+        "window_id": "X-b52-f16384",
+        "scan": "0066",
+        "other_on_scan": "0061",
+        "other_on_score": 24.883433014806855,
+        "strongest_off_scan": "0065",
+        "strongest_off_score": 9.049741786050003,
+        "anchor_mhz": 12036.573865421145,
+        "rate_hz_s": 0.7,
+        "duration_rows": 6,
+        "source_score": 12.858479345751977
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0065",
+          "0066"
+        ],
+        "margin": 3.1325521100070084,
+        "window_id": "X-b36-f24576",
+        "scan": "0065",
+        "other_on_scan": "0066",
+        "other_on_score": 13.813818790939212,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 10.681266680932204,
+        "anchor_mhz": 12083.427306276937,
+        "rate_hz_s": 0.1,
+        "duration_rows": 16,
+        "source_score": 16.235920192937606
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0063",
+          "0064"
+        ],
+        "margin": 4.820681110060386,
+        "window_id": "X-b52-f8192",
+        "scan": "0063",
+        "other_on_scan": "0062",
+        "other_on_score": 15.049824423739722,
+        "strongest_off_scan": "0066",
+        "strongest_off_score": 10.229143313679335,
+        "anchor_mhz": 12036.598752875456,
+        "rate_hz_s": -1.0,
+        "duration_rows": 4,
+        "source_score": 15.753073178923183
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0063",
+          "0065"
+        ],
+        "margin": 4.820681110060386,
+        "window_id": "X-b52-f8192",
+        "scan": "0063",
+        "other_on_scan": "0062",
+        "other_on_score": 15.049824423739722,
+        "strongest_off_scan": "0066",
+        "strongest_off_score": 10.229143313679335,
+        "anchor_mhz": 12036.598752875456,
+        "rate_hz_s": -1.0,
+        "duration_rows": 4,
+        "source_score": 15.753073178923183
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0063",
+          "0066"
+        ],
+        "margin": 6.458397261359469,
+        "window_id": "X-b52-f8192",
+        "scan": "0063",
+        "other_on_scan": "0062",
+        "other_on_score": 15.049824423739722,
+        "strongest_off_scan": "0064",
+        "strongest_off_score": 8.591427162380253,
+        "anchor_mhz": 12036.598752875456,
+        "rate_hz_s": -1.0,
+        "duration_rows": 4,
+        "source_score": 15.753073178923183
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0064",
+          "0065"
+        ],
+        "margin": 2.839727380772914,
+        "window_id": "X-b60-f16384",
+        "scan": "0062",
+        "other_on_scan": "0065",
+        "other_on_score": 5.117583714575291,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 2.277856333802377,
+        "anchor_mhz": 12013.139216856416,
+        "rate_hz_s": -0.1,
+        "duration_rows": 16,
+        "source_score": 5.5742548972032315
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0064",
+          "0066"
+        ],
+        "margin": 2.415512505404129,
+        "window_id": "X-b52-f8192",
+        "scan": "0066",
+        "other_on_scan": "0062",
+        "other_on_score": 14.81477566396569,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 12.36569343467862,
+        "anchor_mhz": 12036.598751197675,
+        "rate_hz_s": 2.0,
+        "duration_rows": 3,
+        "source_score": 14.78120594008275
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0065",
+          "0066"
+        ],
+        "margin": 3.1325521100070084,
+        "window_id": "X-b36-f24576",
+        "scan": "0065",
+        "other_on_scan": "0066",
+        "other_on_score": 13.813818790939212,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 10.681266680932204,
+        "anchor_mhz": 12083.427306276937,
+        "rate_hz_s": 0.1,
+        "duration_rows": 16,
+        "source_score": 16.235920192937606
+      },
+      {
+        "on_scans": [
+          "0063",
+          "0064",
+          "0065"
+        ],
+        "margin": 1.5902404049086547,
+        "window_id": "X-b36-f8192",
+        "scan": "0065",
+        "other_on_scan": "0064",
+        "other_on_score": 3.9581875547614933,
+        "strongest_off_scan": "0062",
+        "strongest_off_score": 2.3679471498528386,
+        "anchor_mhz": 12083.47236209238,
+        "rate_hz_s": -0.1,
+        "duration_rows": 6,
+        "source_score": 5.061167874941858
+      },
+      {
+        "on_scans": [
+          "0063",
+          "0064",
+          "0066"
+        ],
+        "margin": 2.802475791399396,
+        "window_id": "X-b28-f32768",
+        "scan": "0063",
+        "other_on_scan": "0066",
+        "other_on_score": 5.255461126595613,
+        "strongest_off_scan": "0065",
+        "strongest_off_score": 2.3873522594803536,
+        "anchor_mhz": 12106.842291463852,
+        "rate_hz_s": -0.05,
+        "duration_rows": 16,
+        "source_score": 5.18982805087975
+      },
+      {
+        "on_scans": [
+          "0063",
+          "0065",
+          "0066"
+        ],
+        "margin": 4.800407065321348,
+        "window_id": "X-b36-f24576",
+        "scan": "0065",
+        "other_on_scan": "0066",
+        "other_on_score": 13.813818790939212,
+        "strongest_off_scan": "0062",
+        "strongest_off_score": 9.013411725617864,
+        "anchor_mhz": 12083.427306276937,
+        "rate_hz_s": 0.1,
+        "duration_rows": 16,
+        "source_score": 16.235920192937606
+      },
+      {
+        "on_scans": [
+          "0064",
+          "0065",
+          "0066"
+        ],
+        "margin": 3.1325521100070084,
+        "window_id": "X-b36-f24576",
+        "scan": "0065",
+        "other_on_scan": "0066",
+        "other_on_score": 13.813818790939212,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 10.681266680932204,
+        "anchor_mhz": 12083.427306276937,
+        "rate_hz_s": 0.1,
+        "duration_rows": 16,
+        "source_score": 16.235920192937606
+      }
+    ]
+  },
+  "Xi": {
+    "observed": {
+      "on_scans": [
+        "0061",
+        "0063",
+        "0065"
+      ],
+      "margin": 1.6880529120285308,
+      "window_id": "Xi-b44-f28672",
+      "scan": "0061",
+      "other_on_scan": "0063",
+      "other_on_score": 4.026355308976941,
+      "strongest_off_scan": "0064",
+      "strongest_off_score": 2.33830239694841,
+      "anchor_mhz": 11309.979189157126,
+      "rate_hz_s": 1.0,
+      "duration_rows": 6,
+      "source_score": 5.694286510433661
+    },
+    "rank_of_20": 14,
+    "rank_of_8_paired": 4,
+    "allocations": [
+      {
+        "on_scans": [
+          "0061",
+          "0062",
+          "0063"
+        ],
+        "margin": 1.7327417999431005,
+        "window_id": "Xi-b44-f4096",
+        "scan": "0061",
+        "other_on_scan": "0062",
+        "other_on_score": 4.107871708446154,
+        "strongest_off_scan": "0066",
+        "strongest_off_score": 2.375129908503053,
+        "anchor_mhz": 11310.046443184783,
+        "rate_hz_s": 0.05,
+        "duration_rows": 8,
+        "source_score": 8.151724144771851
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0062",
+          "0064"
+        ],
+        "margin": 1.5746845205632,
+        "window_id": "Xi-b44-f4096",
+        "scan": "0062",
+        "other_on_scan": "0061",
+        "other_on_score": 3.969248232961105,
+        "strongest_off_scan": "0066",
+        "strongest_off_score": 2.394563712397905,
+        "anchor_mhz": 11310.046454472506,
+        "rate_hz_s": 0.05,
+        "duration_rows": 6,
+        "source_score": 8.005791059449182
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0062",
+          "0065"
+        ],
+        "margin": 1.5826170593500137,
+        "window_id": "Xi-b4-f4096",
+        "scan": "0062",
+        "other_on_scan": "0065",
+        "other_on_score": 7.06128317117691,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 3.9537991732358932,
+        "anchor_mhz": 11427.233288995922,
+        "rate_hz_s": 0.0,
+        "duration_rows": 16,
+        "source_score": 5.536416232585907
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0062",
+          "0066"
+        ],
+        "margin": 1.9605936825768744,
+        "window_id": "Xi-b36-f4096",
+        "scan": "0061",
+        "other_on_scan": "0066",
+        "other_on_score": 5.031629205834664,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 3.0710355232577893,
+        "anchor_mhz": 11333.484172365093,
+        "rate_hz_s": 0.45,
+        "duration_rows": 4,
+        "source_score": 5.133022897512948
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0063",
+          "0064"
+        ],
+        "margin": 1.854819491270268,
+        "window_id": "Xi-b12-f24576",
+        "scan": "0064",
+        "other_on_scan": "0063",
+        "other_on_score": 4.028251340114346,
+        "strongest_off_scan": "0065",
+        "strongest_off_score": 2.1734318488440776,
+        "anchor_mhz": 11403.739288784454,
+        "rate_hz_s": 0.3,
+        "duration_rows": 16,
+        "source_score": 4.79767602863132
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0063",
+          "0065"
+        ],
+        "margin": 1.6880529120285308,
+        "window_id": "Xi-b44-f28672",
+        "scan": "0061",
+        "other_on_scan": "0063",
+        "other_on_score": 4.026355308976941,
+        "strongest_off_scan": "0064",
+        "strongest_off_score": 2.33830239694841,
+        "anchor_mhz": 11309.979189157126,
+        "rate_hz_s": 1.0,
+        "duration_rows": 6,
+        "source_score": 5.694286510433661
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0063",
+          "0066"
+        ],
+        "margin": 2.1992006330379934,
+        "window_id": "Xi-b36-f4096",
+        "scan": "0061",
+        "other_on_scan": "0066",
+        "other_on_score": 5.031629205834664,
+        "strongest_off_scan": "0065",
+        "strongest_off_score": 2.8324285727966703,
+        "anchor_mhz": 11333.484172365093,
+        "rate_hz_s": 0.45,
+        "duration_rows": 4,
+        "source_score": 5.133022897512948
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0064",
+          "0065"
+        ],
+        "margin": 1.51422356075744,
+        "window_id": "Xi-b36-f32768",
+        "scan": "0064",
+        "other_on_scan": "0065",
+        "other_on_score": 3.71974231232121,
+        "strongest_off_scan": "0062",
+        "strongest_off_score": 2.20551875156377,
+        "anchor_mhz": 11333.403146921919,
+        "rate_hz_s": -0.95,
+        "duration_rows": 16,
+        "source_score": 5.251845425361937
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0064",
+          "0066"
+        ],
+        "margin": 1.9605936825768744,
+        "window_id": "Xi-b36-f4096",
+        "scan": "0061",
+        "other_on_scan": "0066",
+        "other_on_score": 5.031629205834664,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 3.0710355232577893,
+        "anchor_mhz": 11333.484172365093,
+        "rate_hz_s": 0.45,
+        "duration_rows": 4,
+        "source_score": 5.133022897512948
+      },
+      {
+        "on_scans": [
+          "0061",
+          "0065",
+          "0066"
+        ],
+        "margin": 2.022136744784985,
+        "window_id": "Xi-b4-f4096",
+        "scan": "0066",
+        "other_on_scan": "0065",
+        "other_on_score": 6.676866299125688,
+        "strongest_off_scan": "0064",
+        "strongest_off_score": 2.8225306876766187,
+        "anchor_mhz": 11427.233280614018,
+        "rate_hz_s": 0.0,
+        "duration_rows": 12,
+        "source_score": 4.844667432461604
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0063",
+          "0064"
+        ],
+        "margin": 1.854819491270268,
+        "window_id": "Xi-b12-f24576",
+        "scan": "0064",
+        "other_on_scan": "0063",
+        "other_on_score": 4.028251340114346,
+        "strongest_off_scan": "0065",
+        "strongest_off_score": 2.1734318488440776,
+        "anchor_mhz": 11403.739288784454,
+        "rate_hz_s": 0.3,
+        "duration_rows": 16,
+        "source_score": 4.79767602863132
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0063",
+          "0065"
+        ],
+        "margin": 1.987138256430626,
+        "window_id": "Xi-b4-f4096",
+        "scan": "0062",
+        "other_on_scan": "0065",
+        "other_on_score": 7.06128317117691,
+        "strongest_off_scan": "0061",
+        "strongest_off_score": 3.549277976155281,
+        "anchor_mhz": 11427.233288995922,
+        "rate_hz_s": 0.0,
+        "duration_rows": 16,
+        "source_score": 5.536416232585907
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0063",
+          "0066"
+        ],
+        "margin": 1.445919798811333,
+        "window_id": "Xi-b12-f28672",
+        "scan": "0062",
+        "other_on_scan": "0066",
+        "other_on_score": 3.9125890268236434,
+        "strongest_off_scan": "0064",
+        "strongest_off_score": 2.4666692280123104,
+        "anchor_mhz": 11403.72927055684,
+        "rate_hz_s": 0.15,
+        "duration_rows": 8,
+        "source_score": 5.699434430368919
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0064",
+          "0065"
+        ],
+        "margin": 1.5826170593500137,
+        "window_id": "Xi-b4-f4096",
+        "scan": "0062",
+        "other_on_scan": "0065",
+        "other_on_score": 7.06128317117691,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 3.9537991732358932,
+        "anchor_mhz": 11427.233288995922,
+        "rate_hz_s": 0.0,
+        "duration_rows": 16,
+        "source_score": 5.536416232585907
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0064",
+          "0066"
+        ],
+        "margin": 1.2566656627945645,
+        "window_id": "Xi-b28-f20480",
+        "scan": "0066",
+        "other_on_scan": "0064",
+        "other_on_score": 3.361201803612764,
+        "strongest_off_scan": "0063",
+        "strongest_off_score": 2.1045361408181997,
+        "anchor_mhz": 11356.877269549568,
+        "rate_hz_s": 0.25,
+        "duration_rows": 8,
+        "source_score": 4.735721067172184
+      },
+      {
+        "on_scans": [
+          "0062",
+          "0065",
+          "0066"
+        ],
+        "margin": 2.022136744784985,
+        "window_id": "Xi-b4-f4096",
+        "scan": "0066",
+        "other_on_scan": "0065",
+        "other_on_score": 6.676866299125688,
+        "strongest_off_scan": "0064",
+        "strongest_off_score": 2.8225306876766187,
+        "anchor_mhz": 11427.233280614018,
+        "rate_hz_s": 0.0,
+        "duration_rows": 12,
+        "source_score": 4.844667432461604
+      },
+      {
+        "on_scans": [
+          "0063",
+          "0064",
+          "0065"
+        ],
+        "margin": 1.982645522215813,
+        "window_id": "Xi-b12-f24576",
+        "scan": "0064",
+        "other_on_scan": "0063",
+        "other_on_score": 4.028251340114346,
+        "strongest_off_scan": "0062",
+        "strongest_off_score": 2.0456058178985326,
+        "anchor_mhz": 11403.739288784454,
+        "rate_hz_s": 0.3,
+        "duration_rows": 16,
+        "source_score": 4.79767602863132
+      },
+      {
+        "on_scans": [
+          "0063",
+          "0064",
+          "0066"
+        ],
+        "margin": 1.854819491270268,
+        "window_id": "Xi-b12-f24576",
+        "scan": "0064",
+        "other_on_scan": "0063",
+        "other_on_score": 4.028251340114346,
+        "strongest_off_scan": "0065",
+        "strongest_off_score": 2.1734318488440776,
+        "anchor_mhz": 11403.739288784454,
+        "rate_hz_s": 0.3,
+        "duration_rows": 16,
+        "source_score": 4.79767602863132
+      },
+      {
+        "on_scans": [
+          "0063",
+          "0065",
+          "0066"
+        ],
+        "margin": 2.022136744784985,
+        "window_id": "Xi-b4-f4096",
+        "scan": "0066",
+        "other_on_scan": "0065",
+        "other_on_score": 6.676866299125688,
+        "strongest_off_scan": "0064",
+        "strongest_off_score": 2.8225306876766187,
+        "anchor_mhz": 11427.233280614018,
+        "rate_hz_s": 0.0,
+        "duration_rows": 12,
+        "source_score": 4.844667432461604
+      },
+      {
+        "on_scans": [
+          "0064",
+          "0065",
+          "0066"
+        ],
+        "margin": 2.025680260858732,
+        "window_id": "Xi-b4-f4096",
+        "scan": "0066",
+        "other_on_scan": "0065",
+        "other_on_score": 6.676866299125688,
+        "strongest_off_scan": "0061",
+        "strongest_off_score": 2.818987171602872,
+        "anchor_mhz": 11427.233280614018,
+        "rate_hz_s": 0.0,
+        "duration_rows": 12,
+        "source_score": 4.844667432461604
+      }
+    ]
+  }
+}

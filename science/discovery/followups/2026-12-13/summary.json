@@ -1,0 +1,2264 @@
+{
+  "C": {
+    "windows": 64,
+    "scans": [
+      "0045",
+      "0046",
+      "0047",
+      "0048",
+      "0049",
+      "0050"
+    ],
+    "detectors": {
+      "baseline": {
+        "threshold": 5.378200054168701,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 7,
+          "total": 128,
+          "fraction": 0.0546875,
+          "wilson95_descriptive": [
+            0.026740201235183503,
+            0.10858490084336395
+          ]
+        },
+        "ON": {
+          "count": 11,
+          "total": 192,
+          "fraction": 0.057291666666666664,
+          "wilson95_descriptive": [
+            0.03228852722031088,
+            0.09966238362823983
+          ]
+        }
+      },
+      "expanded": {
+        "threshold": 5.5177695751190186,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 4,
+          "total": 128,
+          "fraction": 0.03125,
+          "wilson95_descriptive": [
+            0.012218265160201025,
+            0.07759763176458577
+          ]
+        },
+        "ON": {
+          "count": 10,
+          "total": 192,
+          "fraction": 0.052083333333333336,
+          "wilson95_descriptive": [
+            0.028533458182788338,
+            0.09320511044045122
+          ]
+        }
+      },
+      "shape": {
+        "threshold": 5.5807310123453195,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 2,
+          "total": 128,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.004295449671509258,
+            0.055180977150770444
+          ]
+        },
+        "ON": {
+          "count": 3,
+          "total": 192,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.005327893346452839,
+            0.04492427969960854
+          ]
+        }
+      }
+    },
+    "injections": {
+      "2rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "2rows_amp4": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "2rows_amp8": {
+        "baseline": {
+          "count": 4,
+          "total": 64,
+          "fraction": 0.0625,
+          "wilson95_descriptive": [
+            0.02457120122589082,
+            0.1499748518301809
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 11,
+          "total": 64,
+          "fraction": 0.171875,
+          "wilson95_descriptive": [
+            0.09877742257874725,
+            0.28213211721330644
+          ],
+          "only_method": 8,
+          "only_baseline": 1
+        },
+        "shape": {
+          "count": 24,
+          "total": 64,
+          "fraction": 0.375,
+          "wilson95_descriptive": [
+            0.2666598010315012,
+            0.4974962141273763
+          ],
+          "only_method": 21,
+          "only_baseline": 1
+        }
+      },
+      "4rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "4rows_amp4": {
+        "baseline": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ],
+          "only_method": 2,
+          "only_baseline": 0
+        }
+      },
+      "4rows_amp8": {
+        "baseline": {
+          "count": 32,
+          "total": 64,
+          "fraction": 0.5,
+          "wilson95_descriptive": [
+            0.3810209465541197,
+            0.6189790534458803
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 31,
+          "total": 64,
+          "fraction": 0.484375,
+          "wilson95_descriptive": [
+            0.3663355157825022,
+            0.6041839861123575
+          ],
+          "only_method": 1,
+          "only_baseline": 2
+        },
+        "shape": {
+          "count": 62,
+          "total": 64,
+          "fraction": 0.96875,
+          "wilson95_descriptive": [
+            0.8930270814228412,
+            0.9913878617313676
+          ],
+          "only_method": 30,
+          "only_baseline": 0
+        }
+      },
+      "8rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "8rows_amp4": {
+        "baseline": {
+          "count": 19,
+          "total": 64,
+          "fraction": 0.296875,
+          "wilson95_descriptive": [
+            0.19905151260405385,
+            0.41770201202912227
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 15,
+          "total": 64,
+          "fraction": 0.234375,
+          "wilson95_descriptive": [
+            0.14749895538818128,
+            0.35133257682443364
+          ],
+          "only_method": 0,
+          "only_baseline": 4
+        },
+        "shape": {
+          "count": 42,
+          "total": 64,
+          "fraction": 0.65625,
+          "wilson95_descriptive": [
+            0.5340364011187879,
+            0.7607685799326149
+          ],
+          "only_method": 24,
+          "only_baseline": 1
+        }
+      },
+      "8rows_amp8": {
+        "baseline": {
+          "count": 63,
+          "total": 64,
+          "fraction": 0.984375,
+          "wilson95_descriptive": [
+            0.9166589831521346,
+            0.9972364581072146
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 63,
+          "total": 64,
+          "fraction": 0.984375,
+          "wilson95_descriptive": [
+            0.9166589831521346,
+            0.9972364581072146
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 1,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp2": {
+        "baseline": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 1
+        },
+        "shape": {
+          "count": 7,
+          "total": 64,
+          "fraction": 0.109375,
+          "wilson95_descriptive": [
+            0.05400113314972993,
+            0.20898641422176267
+          ],
+          "only_method": 6,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp4": {
+        "baseline": {
+          "count": 38,
+          "total": 64,
+          "fraction": 0.59375,
+          "wilson95_descriptive": [
+            0.47145208033470404,
+            0.7054309082961379
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 38,
+          "total": 64,
+          "fraction": 0.59375,
+          "wilson95_descriptive": [
+            0.47145208033470404,
+            0.7054309082961379
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 62,
+          "total": 64,
+          "fraction": 0.96875,
+          "wilson95_descriptive": [
+            0.8930270814228412,
+            0.9913878617313676
+          ],
+          "only_method": 24,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp8": {
+        "baseline": {
+          "count": 63,
+          "total": 64,
+          "fraction": 0.984375,
+          "wilson95_descriptive": [
+            0.9166589831521346,
+            0.9972364581072146
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 63,
+          "total": 64,
+          "fraction": 0.984375,
+          "wilson95_descriptive": [
+            0.9166589831521346,
+            0.9972364581072146
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 1,
+          "only_baseline": 0
+        }
+      }
+    }
+  },
+  "Ci": {
+    "windows": 64,
+    "scans": [
+      "0045",
+      "0046",
+      "0047",
+      "0048",
+      "0049",
+      "0050"
+    ],
+    "detectors": {
+      "baseline": {
+        "threshold": 5.2157594100247655,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 15,
+          "total": 128,
+          "fraction": 0.1171875,
+          "wilson95_descriptive": [
+            0.07231682321834759,
+            0.18436615927022826
+          ]
+        },
+        "ON": {
+          "count": 16,
+          "total": 192,
+          "fraction": 0.08333333333333333,
+          "wilson95_descriptive": [
+            0.051943995580800734,
+            0.1310686263943058
+          ]
+        }
+      },
+      "expanded": {
+        "threshold": 5.305109596171307,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 11,
+          "total": 128,
+          "fraction": 0.0859375,
+          "wilson95_descriptive": [
+            0.048663131155736394,
+            0.14734091112782527
+          ]
+        },
+        "ON": {
+          "count": 18,
+          "total": 192,
+          "fraction": 0.09375,
+          "wilson95_descriptive": [
+            0.06012513618397301,
+            0.14331217024175585
+          ]
+        }
+      },
+      "shape": {
+        "threshold": 5.359151704977687,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 12,
+          "total": 128,
+          "fraction": 0.09375,
+          "wilson95_descriptive": [
+            0.05444380416780583,
+            0.15672997316700937
+          ]
+        },
+        "ON": {
+          "count": 9,
+          "total": 192,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.024854233318112477,
+            0.0866719930798159
+          ]
+        }
+      }
+    },
+    "injections": {
+      "2rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "2rows_amp4": {
+        "baseline": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "2rows_amp8": {
+        "baseline": {
+          "count": 9,
+          "total": 64,
+          "fraction": 0.140625,
+          "wilson95_descriptive": [
+            0.07578572519307722,
+            0.24616281838869594
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 12,
+          "total": 64,
+          "fraction": 0.1875,
+          "wilson95_descriptive": [
+            0.1106464312646328,
+            0.2997436066325612
+          ],
+          "only_method": 4,
+          "only_baseline": 1
+        },
+        "shape": {
+          "count": 30,
+          "total": 64,
+          "fraction": 0.46875,
+          "wilson95_descriptive": [
+            0.3517598733941811,
+            0.5892791303955381
+          ],
+          "only_method": 21,
+          "only_baseline": 0
+        }
+      },
+      "4rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "4rows_amp4": {
+        "baseline": {
+          "count": 8,
+          "total": 64,
+          "fraction": 0.125,
+          "wilson95_descriptive": [
+            0.06472242630161115,
+            0.2277456191750217
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 7,
+          "total": 64,
+          "fraction": 0.109375,
+          "wilson95_descriptive": [
+            0.05400113314972993,
+            0.20898641422176267
+          ],
+          "only_method": 0,
+          "only_baseline": 1
+        },
+        "shape": {
+          "count": 8,
+          "total": 64,
+          "fraction": 0.125,
+          "wilson95_descriptive": [
+            0.06472242630161115,
+            0.2277456191750217
+          ],
+          "only_method": 2,
+          "only_baseline": 2
+        }
+      },
+      "4rows_amp8": {
+        "baseline": {
+          "count": 42,
+          "total": 64,
+          "fraction": 0.65625,
+          "wilson95_descriptive": [
+            0.5340364011187879,
+            0.7607685799326149
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 39,
+          "total": 64,
+          "fraction": 0.609375,
+          "wilson95_descriptive": [
+            0.48691917784296235,
+            0.7194443088930197
+          ],
+          "only_method": 0,
+          "only_baseline": 3
+        },
+        "shape": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 22,
+          "only_baseline": 0
+        }
+      },
+      "8rows_amp2": {
+        "baseline": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 1
+        }
+      },
+      "8rows_amp4": {
+        "baseline": {
+          "count": 22,
+          "total": 64,
+          "fraction": 0.34375,
+          "wilson95_descriptive": [
+            0.23923142006738501,
+            0.4659635988812119
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 23,
+          "total": 64,
+          "fraction": 0.359375,
+          "wilson95_descriptive": [
+            0.25288402217722405,
+            0.4817914948765132
+          ],
+          "only_method": 2,
+          "only_baseline": 1
+        },
+        "shape": {
+          "count": 46,
+          "total": 64,
+          "fraction": 0.71875,
+          "wilson95_descriptive": [
+            0.5986606961815428,
+            0.8140662772904212
+          ],
+          "only_method": 24,
+          "only_baseline": 0
+        }
+      },
+      "8rows_amp8": {
+        "baseline": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp2": {
+        "baseline": {
+          "count": 2,
+          "total": 64,
+          "fraction": 0.03125,
+          "wilson95_descriptive": [
+            0.008612138268632274,
+            0.10697291857715885
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 2,
+          "total": 64,
+          "fraction": 0.03125,
+          "wilson95_descriptive": [
+            0.008612138268632274,
+            0.10697291857715885
+          ],
+          "only_method": 1,
+          "only_baseline": 1
+        },
+        "shape": {
+          "count": 8,
+          "total": 64,
+          "fraction": 0.125,
+          "wilson95_descriptive": [
+            0.06472242630161115,
+            0.2277456191750217
+          ],
+          "only_method": 7,
+          "only_baseline": 1
+        }
+      },
+      "16rows_amp4": {
+        "baseline": {
+          "count": 50,
+          "total": 64,
+          "fraction": 0.78125,
+          "wilson95_descriptive": [
+            0.6656721594362567,
+            0.8649768064562686
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 48,
+          "total": 64,
+          "fraction": 0.75,
+          "wilson95_descriptive": [
+            0.6318372344143515,
+            0.8398507352678932
+          ],
+          "only_method": 0,
+          "only_baseline": 2
+        },
+        "shape": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 14,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp8": {
+        "baseline": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      }
+    }
+  },
+  "L": {
+    "windows": 45,
+    "scans": [
+      "0013",
+      "0014",
+      "0015",
+      "0016",
+      "0017",
+      "0018"
+    ],
+    "detectors": {
+      "baseline": {
+        "threshold": 5.36556608407819,
+        "calibration": {
+          "count": 2,
+          "total": 45,
+          "fraction": 0.044444444444444446,
+          "wilson95_descriptive": [
+            0.012274126596112905,
+            0.1482751088465432
+          ]
+        },
+        "unseen_OFF": {
+          "count": 4,
+          "total": 90,
+          "fraction": 0.044444444444444446,
+          "wilson95_descriptive": [
+            0.017417241731725534,
+            0.10876855101340599
+          ]
+        },
+        "ON": {
+          "count": 1,
+          "total": 135,
+          "fraction": 0.007407407407407408,
+          "wilson95_descriptive": [
+            0.001308788231814708,
+            0.04076408343319869
+          ]
+        }
+      },
+      "expanded": {
+        "threshold": 5.36556608407819,
+        "calibration": {
+          "count": 2,
+          "total": 45,
+          "fraction": 0.044444444444444446,
+          "wilson95_descriptive": [
+            0.012274126596112905,
+            0.1482751088465432
+          ]
+        },
+        "unseen_OFF": {
+          "count": 5,
+          "total": 90,
+          "fraction": 0.05555555555555555,
+          "wilson95_descriptive": [
+            0.023960971465289575,
+            0.12353736292020459
+          ]
+        },
+        "ON": {
+          "count": 7,
+          "total": 135,
+          "fraction": 0.05185185185185185,
+          "wilson95_descriptive": [
+            0.025341171846995664,
+            0.10316121515651275
+          ]
+        }
+      },
+      "shape": {
+        "threshold": 5.621287455541089,
+        "calibration": {
+          "count": 2,
+          "total": 45,
+          "fraction": 0.044444444444444446,
+          "wilson95_descriptive": [
+            0.012274126596112905,
+            0.1482751088465432
+          ]
+        },
+        "unseen_OFF": {
+          "count": 3,
+          "total": 90,
+          "fraction": 0.03333333333333333,
+          "wilson95_descriptive": [
+            0.011400390134124576,
+            0.0934728609706443
+          ]
+        },
+        "ON": {
+          "count": 2,
+          "total": 135,
+          "fraction": 0.014814814814814815,
+          "wilson95_descriptive": [
+            0.004072203382709919,
+            0.05240558750538599
+          ]
+        }
+      }
+    },
+    "injections": {}
+  },
+  "X": {
+    "windows": 64,
+    "scans": [
+      "0061",
+      "0062",
+      "0063",
+      "0064",
+      "0065",
+      "0066"
+    ],
+    "detectors": {
+      "baseline": {
+        "threshold": 12.935548946261406,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 1,
+          "total": 128,
+          "fraction": 0.0078125,
+          "wilson95_descriptive": [
+            0.0013804318776224171,
+            0.042926259893403734
+          ]
+        },
+        "ON": {
+          "count": 8,
+          "total": 192,
+          "fraction": 0.041666666666666664,
+          "wilson95_descriptive": [
+            0.021261895837259046,
+            0.08005198833535818
+          ]
+        }
+      },
+      "expanded": {
+        "threshold": 12.935548946261406,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 1,
+          "total": 128,
+          "fraction": 0.0078125,
+          "wilson95_descriptive": [
+            0.0013804318776224171,
+            0.042926259893403734
+          ]
+        },
+        "ON": {
+          "count": 8,
+          "total": 192,
+          "fraction": 0.041666666666666664,
+          "wilson95_descriptive": [
+            0.021261895837259046,
+            0.08005198833535818
+          ]
+        }
+      },
+      "shape": {
+        "threshold": 15.977268336489088,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 0,
+          "total": 128,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.029136956719772594
+          ]
+        },
+        "ON": {
+          "count": 7,
+          "total": 192,
+          "fraction": 0.036458333333333336,
+          "wilson95_descriptive": [
+            0.0177706464793577,
+            0.07333089546794835
+          ]
+        }
+      }
+    },
+    "injections": {
+      "2rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "2rows_amp4": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "2rows_amp8": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "4rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "4rows_amp4": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "4rows_amp8": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "8rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "8rows_amp4": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "8rows_amp8": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp4": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp8": {
+        "baseline": {
+          "count": 10,
+          "total": 64,
+          "fraction": 0.15625,
+          "wilson95_descriptive": [
+            0.08714842298087311,
+            0.26428061870604036
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 10,
+          "total": 64,
+          "fraction": 0.15625,
+          "wilson95_descriptive": [
+            0.08714842298087311,
+            0.26428061870604036
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 4,
+          "total": 64,
+          "fraction": 0.0625,
+          "wilson95_descriptive": [
+            0.02457120122589082,
+            0.1499748518301809
+          ],
+          "only_method": 1,
+          "only_baseline": 7
+        }
+      }
+    },
+    "threshold_transfer_from_C": {
+      "baseline": {
+        "count": 30,
+        "total": 128,
+        "fraction": 0.234375,
+        "wilson95_descriptive": [
+          0.16939357646740366,
+          0.31483543178997553
+        ]
+      },
+      "expanded": {
+        "count": 26,
+        "total": 128,
+        "fraction": 0.203125,
+        "wilson95_descriptive": [
+          0.14255738153005737,
+          0.2809926865223076
+        ]
+      },
+      "shape": {
+        "count": 32,
+        "total": 128,
+        "fraction": 0.25,
+        "wilson95_descriptive": [
+          0.18301284815090707,
+          0.3315556302089792
+        ]
+      }
+    }
+  },
+  "Xi": {
+    "windows": 64,
+    "scans": [
+      "0061",
+      "0062",
+      "0063",
+      "0064",
+      "0065",
+      "0066"
+    ],
+    "detectors": {
+      "baseline": {
+        "threshold": 5.5229064747691154,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 3,
+          "total": 128,
+          "fraction": 0.0234375,
+          "wilson95_descriptive": [
+            0.008002416334530887,
+            0.06664374553900236
+          ]
+        },
+        "ON": {
+          "count": 9,
+          "total": 192,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.024854233318112477,
+            0.0866719930798159
+          ]
+        }
+      },
+      "expanded": {
+        "threshold": 5.536416232585907,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 4,
+          "total": 128,
+          "fraction": 0.03125,
+          "wilson95_descriptive": [
+            0.012218265160201025,
+            0.07759763176458577
+          ]
+        },
+        "ON": {
+          "count": 9,
+          "total": 192,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.024854233318112477,
+            0.0866719930798159
+          ]
+        }
+      },
+      "shape": {
+        "threshold": 5.591660341537338,
+        "calibration": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ]
+        },
+        "unseen_OFF": {
+          "count": 3,
+          "total": 128,
+          "fraction": 0.0234375,
+          "wilson95_descriptive": [
+            0.008002416334530887,
+            0.06664374553900236
+          ]
+        },
+        "ON": {
+          "count": 9,
+          "total": 192,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.024854233318112477,
+            0.0866719930798159
+          ]
+        }
+      }
+    },
+    "injections": {
+      "2rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "2rows_amp4": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "2rows_amp8": {
+        "baseline": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 8,
+          "total": 64,
+          "fraction": 0.125,
+          "wilson95_descriptive": [
+            0.06472242630161115,
+            0.2277456191750217
+          ],
+          "only_method": 7,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 24,
+          "total": 64,
+          "fraction": 0.375,
+          "wilson95_descriptive": [
+            0.2666598010315012,
+            0.4974962141273763
+          ],
+          "only_method": 23,
+          "only_baseline": 0
+        }
+      },
+      "4rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "4rows_amp4": {
+        "baseline": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 3,
+          "total": 64,
+          "fraction": 0.046875,
+          "wilson95_descriptive": [
+            0.016069016661225302,
+            0.1289965382897061
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 4,
+          "total": 64,
+          "fraction": 0.0625,
+          "wilson95_descriptive": [
+            0.02457120122589082,
+            0.1499748518301809
+          ],
+          "only_method": 1,
+          "only_baseline": 0
+        }
+      },
+      "4rows_amp8": {
+        "baseline": {
+          "count": 35,
+          "total": 64,
+          "fraction": 0.546875,
+          "wilson95_descriptive": [
+            0.42573597127892454,
+            0.6627055230364962
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 35,
+          "total": 64,
+          "fraction": 0.546875,
+          "wilson95_descriptive": [
+            0.42573597127892454,
+            0.6627055230364962
+          ],
+          "only_method": 1,
+          "only_baseline": 1
+        },
+        "shape": {
+          "count": 59,
+          "total": 64,
+          "fraction": 0.921875,
+          "wilson95_descriptive": [
+            0.8298046255332168,
+            0.9661688233055712
+          ],
+          "only_method": 24,
+          "only_baseline": 0
+        }
+      },
+      "8rows_amp2": {
+        "baseline": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 0,
+          "total": 64,
+          "fraction": 0.0,
+          "wilson95_descriptive": [
+            0.0,
+            0.05662406063551054
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        }
+      },
+      "8rows_amp4": {
+        "baseline": {
+          "count": 17,
+          "total": 64,
+          "fraction": 0.265625,
+          "wilson95_descriptive": [
+            0.17296379013909535,
+            0.38482873828380015
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 17,
+          "total": 64,
+          "fraction": 0.265625,
+          "wilson95_descriptive": [
+            0.17296379013909535,
+            0.38482873828380015
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 37,
+          "total": 64,
+          "fraction": 0.578125,
+          "wilson95_descriptive": [
+            0.45610031445865895,
+            0.6913021760670425
+          ],
+          "only_method": 20,
+          "only_baseline": 0
+        }
+      },
+      "8rows_amp8": {
+        "baseline": {
+          "count": 57,
+          "total": 64,
+          "fraction": 0.890625,
+          "wilson95_descriptive": [
+            0.7910135857782373,
+            0.94599886685027
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 56,
+          "total": 64,
+          "fraction": 0.875,
+          "wilson95_descriptive": [
+            0.7722543808249782,
+            0.9352775736983887
+          ],
+          "only_method": 0,
+          "only_baseline": 1
+        },
+        "shape": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 7,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp2": {
+        "baseline": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 1,
+          "total": 64,
+          "fraction": 0.015625,
+          "wilson95_descriptive": [
+            0.0027635418927853816,
+            0.08334101684786545
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 10,
+          "total": 64,
+          "fraction": 0.15625,
+          "wilson95_descriptive": [
+            0.08714842298087311,
+            0.26428061870604036
+          ],
+          "only_method": 9,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp4": {
+        "baseline": {
+          "count": 43,
+          "total": 64,
+          "fraction": 0.671875,
+          "wilson95_descriptive": [
+            0.5499910575052442,
+            0.774294421651299
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 42,
+          "total": 64,
+          "fraction": 0.65625,
+          "wilson95_descriptive": [
+            0.5340364011187879,
+            0.7607685799326149
+          ],
+          "only_method": 0,
+          "only_baseline": 1
+        },
+        "shape": {
+          "count": 63,
+          "total": 64,
+          "fraction": 0.984375,
+          "wilson95_descriptive": [
+            0.9166589831521346,
+            0.9972364581072146
+          ],
+          "only_method": 20,
+          "only_baseline": 0
+        }
+      },
+      "16rows_amp8": {
+        "baseline": {
+          "count": 63,
+          "total": 64,
+          "fraction": 0.984375,
+          "wilson95_descriptive": [
+            0.9166589831521346,
+            0.9972364581072146
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "expanded": {
+          "count": 63,
+          "total": 64,
+          "fraction": 0.984375,
+          "wilson95_descriptive": [
+            0.9166589831521346,
+            0.9972364581072146
+          ],
+          "only_method": 0,
+          "only_baseline": 0
+        },
+        "shape": {
+          "count": 64,
+          "total": 64,
+          "fraction": 1.0,
+          "wilson95_descriptive": [
+            0.9433759393644894,
+            1.0
+          ],
+          "only_method": 1,
+          "only_baseline": 0
+        }
+      }
+    },
+    "threshold_transfer_from_Ci": {
+      "baseline": {
+        "count": 12,
+        "total": 128,
+        "fraction": 0.09375,
+        "wilson95_descriptive": [
+          0.05444380416780583,
+          0.15672997316700937
+        ]
+      },
+      "expanded": {
+        "count": 12,
+        "total": 128,
+        "fraction": 0.09375,
+        "wilson95_descriptive": [
+          0.05444380416780583,
+          0.15672997316700937
+        ]
+      },
+      "shape": {
+        "count": 7,
+        "total": 128,
+        "fraction": 0.0546875,
+        "wilson95_descriptive": [
+          0.026740201235183503,
+          0.10858490084336395
+        ]
+      }
+    }
+  }
+}

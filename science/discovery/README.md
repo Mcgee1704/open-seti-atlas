@@ -12,6 +12,8 @@ The test compares each channel's log power to neighboring channels 3–16 bins a
 
 Breakthrough Listen reports no artificial emission localized to 3I/ATLAS. That published result provides the observing context. The 45 channel labels and the follow-up measurements are Open SETI Atlas results. [Observatory release and Green Bank study](https://seti.berkeley.edu/atlas/)
 
+**Short-drift search, 2026-12-13.** Compare short-line recovery, reference false alarms and repeat observations with the published per-window fits. [Research report](followups/2026-12-13/README.md) · [Deutsch](followups/2026-12-13/DE.md) · [Machine-readable measurements](followups/2026-12-13/summary.json)
+
 **One-hour discovery run, 2026-12-12.** Fine-resolution drift searches and a second receiver covered all 45 channels. The strongest original classifier response depends on a nearby receiver subband center. Murriyang observations from September and October provide checks of the same frequencies at another telescope. The report includes measured spectra, a visual guide to drift alignment, injection tests and a table with all 45 IDs. [Results and figures](followups/2026-12-12/README.md) · [Candidate table](followups/2026-12-12/candidate-summary.csv)
 
 ### Reproduce the check

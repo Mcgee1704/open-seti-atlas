@@ -1,0 +1,194 @@
+{
+  "Ci": {
+    "posthoc_equal_6_of_128": {
+      "baseline": {
+        "threshold": 5.316633403301239,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      },
+      "expanded": {
+        "threshold": 5.476739620417483,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      },
+      "shape": {
+        "threshold": 5.553784500376141,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      }
+    },
+    "rotate_middle_OFF": {
+      "baseline": {
+        "threshold": 5.671769857406616,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 0,
+        "test_n": 128
+      },
+      "expanded": {
+        "threshold": 5.671769857406616,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 0,
+        "test_n": 128
+      },
+      "shape": {
+        "threshold": 5.377213429234596,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 11,
+        "test_n": 128
+      }
+    }
+  },
+  "Xi": {
+    "posthoc_equal_6_of_128": {
+      "baseline": {
+        "threshold": 5.24186539980008,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      },
+      "expanded": {
+        "threshold": 5.419621855020523,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      },
+      "shape": {
+        "threshold": 5.359587832427731,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      }
+    },
+    "rotate_middle_OFF": {
+      "baseline": {
+        "threshold": 5.230321943759918,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 18,
+        "test_n": 128
+      },
+      "expanded": {
+        "threshold": 5.402623738203603,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 13,
+        "test_n": 128
+      },
+      "shape": {
+        "threshold": 5.42664971598608,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 11,
+        "test_n": 128
+      }
+    }
+  },
+  "C": {
+    "posthoc_equal_6_of_128": {
+      "baseline": {
+        "threshold": 5.388830900192261,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      },
+      "expanded": {
+        "threshold": 5.4737640428183285,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      },
+      "shape": {
+        "threshold": 5.456137017948474,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      }
+    },
+    "rotate_middle_OFF": {
+      "baseline": {
+        "threshold": 5.306497296963596,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 15,
+        "test_n": 128
+      },
+      "expanded": {
+        "threshold": 5.462499365210533,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 9,
+        "test_n": 128
+      },
+      "shape": {
+        "threshold": 5.490806880208159,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 8,
+        "test_n": 128
+      }
+    }
+  },
+  "X": {
+    "posthoc_equal_6_of_128": {
+      "baseline": {
+        "threshold": 9.765968427062035,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      },
+      "expanded": {
+        "threshold": 9.925966778082483,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      },
+      "shape": {
+        "threshold": 12.654973241232819,
+        "cal": 6,
+        "cal_n": 128,
+        "test": 6,
+        "test_n": 128
+      }
+    },
+    "rotate_middle_OFF": {
+      "baseline": {
+        "threshold": 9.765968427062035,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 9,
+        "test_n": 128
+      },
+      "expanded": {
+        "threshold": 9.765968427062035,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 10,
+        "test_n": 128
+      },
+      "shape": {
+        "threshold": 12.654973241232819,
+        "cal": 3,
+        "cal_n": 64,
+        "test": 8,
+        "test_n": 128
+      }
+    }
+  }
+}

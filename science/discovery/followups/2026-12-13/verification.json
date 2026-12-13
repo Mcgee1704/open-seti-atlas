@@ -1,0 +1,102 @@
+{
+  "C": {
+    "window_id": "C-b36-f16384",
+    "scan": "0047",
+    "direct_rows": [
+      0,
+      24,
+      48
+    ],
+    "window_sha256": "c21607bbf0241eb85da4dffb75efd129daa9da6beef83cf30040f77dfa1cb010",
+    "direct_hdf5_checks_passed": true,
+    "native": {
+      "score": 4.945880123748907,
+      "start_row": 33,
+      "duration_rows": 16,
+      "rate_hz_s": 0.5,
+      "offset_bin_at_scan_midpoint": -316.5
+    },
+    "numpy": {
+      "score": 4.945880123748908,
+      "start_row": 33,
+      "duration_rows": 16,
+      "rate_hz_s": 0.5,
+      "offset_bin_at_scan_midpoint": -316.5
+    }
+  },
+  "X": {
+    "window_id": "X-b36-f16384",
+    "scan": "0063",
+    "direct_rows": [
+      0,
+      24,
+      48
+    ],
+    "window_sha256": "1568a71fef882cd188e292b64dd894993a6ca08ced6b079a621d1cee3b39cc3e",
+    "direct_hdf5_checks_passed": true,
+    "native": {
+      "score": 4.947479937408248,
+      "start_row": 13,
+      "duration_rows": 4,
+      "rate_hz_s": -0.1,
+      "offset_bin_at_scan_midpoint": -501.0
+    },
+    "numpy": {
+      "score": 4.947479937408249,
+      "start_row": 13,
+      "duration_rows": 4,
+      "rate_hz_s": -0.1,
+      "offset_bin_at_scan_midpoint": -501.0
+    }
+  },
+  "Ci": {
+    "window_id": "Ci-b36-f16384",
+    "scan": "0047",
+    "direct_rows": [
+      0,
+      24,
+      48
+    ],
+    "window_sha256": "35f017d8d5659009dc4816c88933cad24483f080f8a8e0985292e80d6dc94317",
+    "direct_hdf5_checks_passed": true,
+    "native": {
+      "score": 4.836473235172589,
+      "start_row": 42,
+      "duration_rows": 4,
+      "rate_hz_s": 1.0,
+      "offset_bin_at_scan_midpoint": -395.5
+    },
+    "numpy": {
+      "score": 4.836473235172589,
+      "start_row": 42,
+      "duration_rows": 4,
+      "rate_hz_s": 1.0,
+      "offset_bin_at_scan_midpoint": -395.5
+    }
+  },
+  "Xi": {
+    "window_id": "Xi-b36-f16384",
+    "scan": "0063",
+    "direct_rows": [
+      0,
+      24,
+      48
+    ],
+    "window_sha256": "cc166693f5a6413f229e8809838f53316a6228e25b404afdda3bac3c6cf904fb",
+    "direct_hdf5_checks_passed": true,
+    "native": {
+      "score": 5.001724210603401,
+      "start_row": 25,
+      "duration_rows": 3,
+      "rate_hz_s": 0.35,
+      "offset_bin_at_scan_midpoint": -435.0
+    },
+    "numpy": {
+      "score": 5.001724210603398,
+      "start_row": 25,
+      "duration_rows": 3,
+      "rate_hz_s": 0.35,
+      "offset_bin_at_scan_midpoint": -435.0
+    }
+  }
+}
