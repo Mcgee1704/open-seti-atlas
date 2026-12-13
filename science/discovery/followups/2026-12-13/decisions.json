@@ -4,8 +4,8 @@
   "target": "3I/ATLAS",
   "independently_confirmed_extraterrestrial_signal": false,
   "original_window_assessments": {
-    "followup_incomplete": 23,
-    "no_target_only_repeat_above_gate": 22
+    "followup_incomplete": 4,
+    "no_target_only_repeat_above_gate": 41
   },
   "eligible_target_crossings": 243,
   "eligible_event_clusters": 241,

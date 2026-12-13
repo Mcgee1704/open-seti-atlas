@@ -73,3 +73,21 @@ The S receiver is the same GBT telescope and observing night. Murriyang and the 
 For ATA experiments beam 0 is on the comet and beam 1 is offset. The independent study describes this dual-beam mode and the archive headers show the distinct declinations at equal time and right ascension. At every proposed event, compare the two beams in identical rows and frequency bins; the score is target minus the positive part of the offset-beam score. Each 81-frequency rank includes the chosen anchor and 80 adjacent control anchors. These ranks share measured spectra and are descriptive. All input observations, native dimensions, beam positions, timestamps and spectrum digests accompany each test. The July beam integration is 16.777216 s and the channel spacing is 1.9073486328125 Hz. The July comet prediction uses the ATA site published by the SETI Institute; the Horizons response is preserved. [ATA study, Section II](https://arxiv.org/html/2512.18142v2#S2) · [JPL ephemeris and exact request](ata-ephemeris.json)
 
 The modified eight-row detector is assessed separately. Each independent-window comparison uses the same injected realization for the complete shape fit, the contiguous broadened fit and the six-of-eight broadened fit. Conditions share backgrounds. `gaps-injections.csv` specifies random seeds, missing rows, width, injection and fitted trajectory. `gaps-leads.csv` preserves actual threshold crossings by both specialized filters. `new-leads.csv` covers the full seven-duration shape filter in the two in-band datasets and their blind extensions. A raw threshold crossing, repeated crossing and final post-carrier assessment have distinct fields. The persistent-carrier check uses time medians before temporal subtraction, robust frequency-domain scaling from the central 1024 bins, triangular three-bin smoothing and tolerance ±2 bins. Its controls are the 81 fixed positions from −480 to +480 relative to the window center in steps of 12, dropping the closest to the candidate and then inserting the candidate itself.
+
+## Candidate-directed checks
+
+The extended C maximum and the two original L crossings have different follow-up selection histories. Read the corresponding protocols before interpreting their ranks. The held-out ATA experiment uses the remaining July scans after the six-scan pilot. The September experiment uses channel 28162 and a separate Murriyang epoch. These commands continue the extension workflow above.
+
+```bash
+python "$p/ata_holdout.py" --cache "$w/ata-holdout" --dir "$p"
+python "$p/september.py" --root "$w" --dir "$p"
+python "$p/recorder_phase.py" --root "$w" --dir "$p"
+python "$p/inventory.py" --dir "$p"
+python "$p/finish_report.py" --dir "$p"
+```
+
+The six-versus-35 July split was frozen after the pilot and before examining the reserved scans. Neither phase establishes an extraterrestrial origin. [Pilot selection](survey-ata-protocol.md) · [Reserved-scan protocol](survey-ata-holdout-protocol.md) · [September protocol](september-protocol.md)
+
+For the S and Murriyang cadence-wide comparisons replace the input to `exchange.py` and `recurrence.py` in the commands above with `repeat-events.csv`; this yields `repeat-exchange.json`, `repeat-exchange.csv` and `repeat-recurrence.csv`. The [software versions](versions.json) identify the environment and previous analysis revision.
+
+Regenerate the two-panel pilot-versus-holdout diagram from the two public event tables using `python "$p/holdout_figure.py" --dir "$p"`. Within each panel the maximum is taken over only that panel's scans; each frequency is given the same number of trials.

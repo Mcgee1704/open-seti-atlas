@@ -1,0 +1,34 @@
+{
+  "Xs-b18-f26624": {
+    "other_blocks": 15,
+    "blocks_with_top4_in_at_least_two_refs": 0,
+    "control_median": 0.0,
+    "control_max": 2,
+    "rank_of_81": 81,
+    "same_phase_positive_blocks": []
+  },
+  "Xs-b30-f16384": {
+    "other_blocks": 15,
+    "blocks_with_top4_in_at_least_two_refs": 0,
+    "control_median": 0.0,
+    "control_max": 1,
+    "rank_of_81": 81,
+    "same_phase_positive_blocks": []
+  },
+  "Xs-b38-f3072": {
+    "other_blocks": 15,
+    "blocks_with_top4_in_at_least_two_refs": 0,
+    "control_median": 0.0,
+    "control_max": 1,
+    "rank_of_81": 81,
+    "same_phase_positive_blocks": []
+  },
+  "Xs-b38-f12288": {
+    "other_blocks": 15,
+    "blocks_with_top4_in_at_least_two_refs": 0,
+    "control_median": 0.0,
+    "control_max": 1,
+    "rank_of_81": 81,
+    "same_phase_positive_blocks": []
+  }
+}

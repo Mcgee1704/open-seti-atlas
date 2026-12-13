@@ -1,0 +1,1154 @@
+{
+  "S": {
+    "observed": {
+      "on_scans": [
+        "0029",
+        "0031",
+        "0033"
+      ],
+      "margin": 8.626332928249802,
+      "window_id": "GBT-61027-blc21-0013-0002-ch39836",
+      "scan": "0031",
+      "other_on_scan": "0033",
+      "other_on_score": 10.82685582389508,
+      "strongest_off_scan": "0032",
+      "strongest_off_score": 2.141581222085663,
+      "anchor_mhz": 1949.993149138348,
+      "rate_hz_s": -0.05,
+      "duration_rows": 16,
+      "source_score": 10.767914150335466
+    },
+    "rank_of_20": 6,
+    "rank_of_8_paired": 3,
+    "allocations": [
+      {
+        "on_scans": [
+          "0029",
+          "0030",
+          "0031"
+        ],
+        "margin": 6.0539179891953445,
+        "window_id": "GBT-61027-blc21-0013-0002-ch49215",
+        "scan": "0029",
+        "other_on_scan": "0030",
+        "other_on_score": 9.602477347403795,
+        "strongest_off_scan": "0032",
+        "strongest_off_score": 3.5485593582084505,
+        "anchor_mhz": 1923.158235838551,
+        "rate_hz_s": 0.05,
+        "duration_rows": 16,
+        "source_score": 13.61516168383064
+      },
+      {
+        "on_scans": [
+          "0029",
+          "0030",
+          "0032"
+        ],
+        "margin": 11.522387444972992,
+        "window_id": "GBT-61027-blc21-0013-0002-ch49215",
+        "scan": "0030",
+        "other_on_scan": "0032",
+        "other_on_score": 15.59650832414627,
+        "strongest_off_scan": "0031",
+        "strongest_off_score": 4.074120879173279,
+        "anchor_mhz": 1923.1586499139667,
+        "rate_hz_s": 0.0,
+        "duration_rows": 16,
+        "source_score": 17.022797107696533
+      },
+      {
+        "on_scans": [
+          "0029",
+          "0030",
+          "0033"
+        ],
+        "margin": 5.667213023926092,
+        "window_id": "GBT-61027-blc21-0013-0002-ch49215",
+        "scan": "0029",
+        "other_on_scan": "0030",
+        "other_on_score": 9.602477347403795,
+        "strongest_off_scan": "0031",
+        "strongest_off_score": 3.935264323477704,
+        "anchor_mhz": 1923.158235838551,
+        "rate_hz_s": 0.05,
+        "duration_rows": 16,
+        "source_score": 13.61516168383064
+      },
+      {
+        "on_scans": [
+          "0029",
+          "0030",
+          "0034"
+        ],
+        "margin": 5.667213023926092,
+        "window_id": "GBT-61027-blc21-0013-0002-ch49215",
+        "scan": "0029",
+        "other_on_scan": "0030",
+        "other_on_score": 9.602477347403795,
+        "strongest_off_scan": "0031",
+        "strongest_off_score": 3.935264323477704,
+        "anchor_mhz": 1923.158235838551,
+        "rate_hz_s": 0.05,
+        "duration_rows": 16,
+        "source_score": 13.61516168383064
+      },
+      {
+        "on_scans": [
+          "0029",
+          "0031",
+          "0032"
+        ],
+        "margin": 5.076097751104118,
+        "window_id": "GBT-61027-blc21-0013-0002-ch25663",
+        "scan": "0032",
+        "other_on_scan": "0031",
+        "other_on_score": 8.476995024819544,
+        "strongest_off_scan": "0030",
+        "strongest_off_score": 3.400897273715426,
+        "anchor_mhz": 1990.5422588143838,
+        "rate_hz_s": -0.85,
+        "duration_rows": 2,
+        "source_score": 10.338983605756034
+      },
+      {
+        "on_scans": [
+          "0029",
+          "0031",
+          "0033"
+        ],
+        "margin": 8.626332928249802,
+        "window_id": "GBT-61027-blc21-0013-0002-ch39836",
+        "scan": "0031",
+        "other_on_scan": "0033",
+        "other_on_score": 10.82685582389508,
+        "strongest_off_scan": "0032",
+        "strongest_off_score": 2.141581222085663,
+        "anchor_mhz": 1949.993149138348,
+        "rate_hz_s": -0.05,
+        "duration_rows": 16,
+        "source_score": 10.767914150335466
+      },
+      {
+        "on_scans": [
+          "0029",
+          "0031",
+          "0034"
+        ],
+        "margin": 2.141183841817472,
+        "window_id": "GBT-61027-blc21-0013-0002-ch12802",
+        "scan": "0031",
+        "other_on_scan": "0029",
+        "other_on_score": 4.643067319832623,
+        "strongest_off_scan": "0032",
+        "strongest_off_score": 2.501883478015151,
+        "anchor_mhz": 2027.337984152869,
+        "rate_hz_s": -2.0,
+        "duration_rows": 2,
+        "source_score": 5.029843361103693
+      },
+      {
+        "on_scans": [
+          "0029",
+          "0032",
+          "0033"
+        ],
+        "margin": 1.3318595352417681,
+        "window_id": "GBT-61027-blc21-0013-0002-ch44062",
+        "scan": "0029",
+        "other_on_scan": "0032",
+        "other_on_score": 3.2475158070654087,
+        "strongest_off_scan": "0031",
+        "strongest_off_score": 1.9156562718236405,
+        "anchor_mhz": 1937.9022279932137,
+        "rate_hz_s": 1.8,
+        "duration_rows": 16,
+        "source_score": 4.8939327605631755
+      },
+      {
+        "on_scans": [
+          "0029",
+          "0032",
+          "0034"
+        ],
+        "margin": 3.376032332236824,
+        "window_id": "GBT-61027-blc21-0013-0002-ch49215",
+        "scan": "0034",
+        "other_on_scan": "0029",
+        "other_on_score": 6.451955243668774,
+        "strongest_off_scan": "0031",
+        "strongest_off_score": 3.0759229114319497,
+        "anchor_mhz": 1923.1610135301385,
+        "rate_hz_s": 0.1,
+        "duration_rows": 12,
+        "source_score": 10.92147240735217
+      },
+      {
+        "on_scans": [
+          "0029",
+          "0033",
+          "0034"
+        ],
+        "margin": 1.1818263484129532,
+        "window_id": "GBT-61027-blc21-0013-0002-ch29186",
+        "scan": "0033",
+        "other_on_scan": "0029",
+        "other_on_score": 4.255831922207398,
+        "strongest_off_scan": "0031",
+        "strongest_off_score": 3.074005573794445,
+        "anchor_mhz": 1980.463245325024,
+        "rate_hz_s": 0.5,
+        "duration_rows": 12,
+        "source_score": 4.984650662246207
+      },
+      {
+        "on_scans": [
+          "0030",
+          "0031",
+          "0032"
+        ],
+        "margin": 12.158504519611597,
+        "window_id": "GBT-61027-blc21-0013-0002-ch49215",
+        "scan": "0030",
+        "other_on_scan": "0032",
+        "other_on_score": 15.59650832414627,
+        "strongest_off_scan": "0029",
+        "strongest_off_score": 3.4380038045346737,
+        "anchor_mhz": 1923.1586499139667,
+        "rate_hz_s": 0.0,
+        "duration_rows": 16,
+        "source_score": 17.022797107696533
+      },
+      {
+        "on_scans": [
+          "0030",
+          "0031",
+          "0033"
+        ],
+        "margin": 8.024094475423102,
+        "window_id": "GBT-61027-blc21-0013-0002-ch39836",
+        "scan": "0031",
+        "other_on_scan": "0033",
+        "other_on_score": 10.82685582389508,
+        "strongest_off_scan": "0029",
+        "strongest_off_score": 2.7438196749123653,
+        "anchor_mhz": 1949.993149138348,
+        "rate_hz_s": -0.05,
+        "duration_rows": 16,
+        "source_score": 10.767914150335466
+      },
+      {
+        "on_scans": [
+          "0030",
+          "0031",
+          "0034"
+        ],
+        "margin": 7.10439595406866,
+        "window_id": "GBT-61027-blc21-0013-0002-ch25663",
+        "scan": "0034",
+        "other_on_scan": "0030",
+        "other_on_score": 10.307776620387783,
+        "strongest_off_scan": "0029",
+        "strongest_off_score": 3.2033806663191227,
+        "anchor_mhz": 1990.5434514080262,
+        "rate_hz_s": -2.0,
+        "duration_rows": 2,
+        "source_score": 14.559514647225212
+      },
+      {
+        "on_scans": [
+          "0030",
+          "0032",
+          "0033"
+        ],
+        "margin": 11.522387444972992,
+        "window_id": "GBT-61027-blc21-0013-0002-ch49215",
+        "scan": "0030",
+        "other_on_scan": "0032",
+        "other_on_score": 15.59650832414627,
+        "strongest_off_scan": "0031",
+        "strongest_off_score": 4.074120879173279,
+        "anchor_mhz": 1923.1586499139667,
+        "rate_hz_s": 0.0,
+        "duration_rows": 16,
+        "source_score": 17.022797107696533
+      },
+      {
+        "on_scans": [
+          "0030",
+          "0032",
+          "0034"
+        ],
+        "margin": 11.522387444972992,
+        "window_id": "GBT-61027-blc21-0013-0002-ch49215",
+        "scan": "0030",
+        "other_on_scan": "0032",
+        "other_on_score": 15.59650832414627,
+        "strongest_off_scan": "0031",
+        "strongest_off_score": 4.074120879173279,
+        "anchor_mhz": 1923.1586499139667,
+        "rate_hz_s": 0.0,
+        "duration_rows": 16,
+        "source_score": 17.022797107696533
+      },
+      {
+        "on_scans": [
+          "0030",
+          "0033",
+          "0034"
+        ],
+        "margin": 8.683640053418417,
+        "window_id": "GBT-61027-blc21-0013-0002-ch39836",
+        "scan": "0033",
+        "other_on_scan": "0030",
+        "other_on_score": 10.560118420819963,
+        "strongest_off_scan": "0032",
+        "strongest_off_score": 1.8764783674015468,
+        "anchor_mhz": 1949.9931103549898,
+        "rate_hz_s": 0.0,
+        "duration_rows": 16,
+        "source_score": 11.622799036455874
+      },
+      {
+        "on_scans": [
+          "0031",
+          "0032",
+          "0033"
+        ],
+        "margin": 8.024094475423102,
+        "window_id": "GBT-61027-blc21-0013-0002-ch39836",
+        "scan": "0031",
+        "other_on_scan": "0033",
+        "other_on_score": 10.82685582389508,
+        "strongest_off_scan": "0029",
+        "strongest_off_score": 2.7438196749123653,
+        "anchor_mhz": 1949.993149138348,
+        "rate_hz_s": -0.05,
+        "duration_rows": 16,
+        "source_score": 10.767914150335466
+      },
+      {
+        "on_scans": [
+          "0031",
+          "0032",
+          "0034"
+        ],
+        "margin": 5.076097751104118,
+        "window_id": "GBT-61027-blc21-0013-0002-ch25663",
+        "scan": "0032",
+        "other_on_scan": "0031",
+        "other_on_score": 8.476995024819544,
+        "strongest_off_scan": "0030",
+        "strongest_off_score": 3.400897273715426,
+        "anchor_mhz": 1990.5422588143838,
+        "rate_hz_s": -0.85,
+        "duration_rows": 2,
+        "source_score": 10.338983605756034
+      },
+      {
+        "on_scans": [
+          "0031",
+          "0033",
+          "0034"
+        ],
+        "margin": 8.024094475423102,
+        "window_id": "GBT-61027-blc21-0013-0002-ch39836",
+        "scan": "0031",
+        "other_on_scan": "0033",
+        "other_on_score": 10.82685582389508,
+        "strongest_off_scan": "0029",
+        "strongest_off_score": 2.7438196749123653,
+        "anchor_mhz": 1949.993149138348,
+        "rate_hz_s": -0.05,
+        "duration_rows": 16,
+        "source_score": 10.767914150335466
+      },
+      {
+        "on_scans": [
+          "0032",
+          "0033",
+          "0034"
+        ],
+        "margin": 1.3482824400767601,
+        "window_id": "GBT-61027-blc21-0013-0002-ch54335",
+        "scan": "0032",
+        "other_on_scan": "0033",
+        "other_on_score": 3.79570819215187,
+        "strongest_off_scan": "0031",
+        "strongest_off_score": 2.4474257520751097,
+        "anchor_mhz": 1908.5102589987373,
+        "rate_hz_s": -0.05,
+        "duration_rows": 3,
+        "source_score": 5.288352419965015
+      }
+    ]
+  },
+  "Pf": {
+    "observed": {
+      "on_scans": [
+        "1",
+        "3",
+        "5"
+      ],
+      "margin": 3.318710061825296,
+      "window_id": "GBT-61027-blc21-0013-0002-ch514",
+      "scan": "3",
+      "other_on_scan": "5",
+      "other_on_score": 6.6065099455082095,
+      "strongest_off_scan": "4",
+      "strongest_off_score": 3.2877998836829136,
+      "anchor_mhz": 2062.4929850000003,
+      "rate_hz_s": 2.0,
+      "duration_rows": 2,
+      "source_score": 9.864237605709125
+    },
+    "rank_of_20": 9,
+    "rank_of_8_paired": 4,
+    "allocations": [
+      {
+        "on_scans": [
+          "1",
+          "2",
+          "3"
+        ],
+        "margin": 3.1618097652717614,
+        "window_id": "GBT-61027-blc21-0013-0002-ch28162",
+        "scan": "3",
+        "other_on_scan": "1",
+        "other_on_score": 12.591073861584011,
+        "strongest_off_scan": "4",
+        "strongest_off_score": 6.006642242803028,
+        "anchor_mhz": 1983.392898,
+        "rate_hz_s": 0.0,
+        "duration_rows": 3,
+        "source_score": 9.168452008074789
+      },
+      {
+        "on_scans": [
+          "1",
+          "2",
+          "4"
+        ],
+        "margin": 4.844389004635804,
+        "window_id": "GBT-61027-blc21-0013-0002-ch30783",
+        "scan": "1",
+        "other_on_scan": "4",
+        "other_on_score": 6.776244198096118,
+        "strongest_off_scan": "5",
+        "strongest_off_score": 1.9318551934603145,
+        "anchor_mhz": 1975.8932467500001,
+        "rate_hz_s": 0.25,
+        "duration_rows": 12,
+        "source_score": 9.966983546962345
+      },
+      {
+        "on_scans": [
+          "1",
+          "2",
+          "5"
+        ],
+        "margin": 1.8989602015975202,
+        "window_id": "GBT-61027-blc21-0013-0002-ch29186",
+        "scan": "5",
+        "other_on_scan": "2",
+        "other_on_score": 5.616005024354722,
+        "strongest_off_scan": "6",
+        "strongest_off_score": 3.717044822757202,
+        "anchor_mhz": 1980.4633999999999,
+        "rate_hz_s": 0.0,
+        "duration_rows": 6,
+        "source_score": 8.93223475782903
+      },
+      {
+        "on_scans": [
+          "1",
+          "2",
+          "6"
+        ],
+        "margin": 1.7497247635210935,
+        "window_id": "GBT-61027-blc21-0013-0002-ch514",
+        "scan": "6",
+        "other_on_scan": "1",
+        "other_on_score": 8.825447756387861,
+        "strongest_off_scan": "4",
+        "strongest_off_score": 3.35838690762531,
+        "anchor_mhz": 2062.495379,
+        "rate_hz_s": -0.8,
+        "duration_rows": 2,
+        "source_score": 5.108111671146403
+      },
+      {
+        "on_scans": [
+          "1",
+          "3",
+          "4"
+        ],
+        "margin": 6.865367117691164,
+        "window_id": "GBT-61027-blc21-0013-0002-ch28162",
+        "scan": "3",
+        "other_on_scan": "1",
+        "other_on_score": 12.591073861584011,
+        "strongest_off_scan": "2",
+        "strongest_off_score": 2.3030848903836243,
+        "anchor_mhz": 1983.392898,
+        "rate_hz_s": 0.0,
+        "duration_rows": 3,
+        "source_score": 9.168452008074789
+      },
+      {
+        "on_scans": [
+          "1",
+          "3",
+          "5"
+        ],
+        "margin": 3.318710061825296,
+        "window_id": "GBT-61027-blc21-0013-0002-ch514",
+        "scan": "3",
+        "other_on_scan": "5",
+        "other_on_score": 6.6065099455082095,
+        "strongest_off_scan": "4",
+        "strongest_off_score": 3.2877998836829136,
+        "anchor_mhz": 2062.4929850000003,
+        "rate_hz_s": 2.0,
+        "duration_rows": 2,
+        "source_score": 9.864237605709125
+      },
+      {
+        "on_scans": [
+          "1",
+          "3",
+          "6"
+        ],
+        "margin": 3.1618097652717614,
+        "window_id": "GBT-61027-blc21-0013-0002-ch28162",
+        "scan": "3",
+        "other_on_scan": "1",
+        "other_on_score": 12.591073861584011,
+        "strongest_off_scan": "4",
+        "strongest_off_score": 6.006642242803028,
+        "anchor_mhz": 1983.392898,
+        "rate_hz_s": 0.0,
+        "duration_rows": 3,
+        "source_score": 9.168452008074789
+      },
+      {
+        "on_scans": [
+          "1",
+          "4",
+          "5"
+        ],
+        "margin": 4.44759391671266,
+        "window_id": "GBT-61027-blc21-0013-0002-ch30783",
+        "scan": "1",
+        "other_on_scan": "4",
+        "other_on_score": 6.776244198096118,
+        "strongest_off_scan": "2",
+        "strongest_off_score": 2.3286502813834584,
+        "anchor_mhz": 1975.8932467500001,
+        "rate_hz_s": 0.25,
+        "duration_rows": 12,
+        "source_score": 9.966983546962345
+      },
+      {
+        "on_scans": [
+          "1",
+          "4",
+          "6"
+        ],
+        "margin": 4.44759391671266,
+        "window_id": "GBT-61027-blc21-0013-0002-ch30783",
+        "scan": "1",
+        "other_on_scan": "4",
+        "other_on_score": 6.776244198096118,
+        "strongest_off_scan": "2",
+        "strongest_off_score": 2.3286502813834584,
+        "anchor_mhz": 1975.8932467500001,
+        "rate_hz_s": 0.25,
+        "duration_rows": 12,
+        "source_score": 9.966983546962345
+      },
+      {
+        "on_scans": [
+          "1",
+          "5",
+          "6"
+        ],
+        "margin": 1.6663162848721162,
+        "window_id": "GBT-61027-blc21-0013-0002-ch43039",
+        "scan": "1",
+        "other_on_scan": "6",
+        "other_on_score": 3.414136689214786,
+        "strongest_off_scan": "2",
+        "strongest_off_score": 1.74782040434267,
+        "anchor_mhz": 1940.8299984999999,
+        "rate_hz_s": -0.9,
+        "duration_rows": 4,
+        "source_score": 4.907245230685074
+      },
+      {
+        "on_scans": [
+          "2",
+          "3",
+          "4"
+        ],
+        "margin": 1.2184113424433636,
+        "window_id": "GBT-61027-blc21-0013-0002-ch42014",
+        "scan": "3",
+        "other_on_scan": "4",
+        "other_on_score": 3.054991046943053,
+        "strongest_off_scan": "1",
+        "strongest_off_score": 1.8365797044996892,
+        "anchor_mhz": 1943.761614,
+        "rate_hz_s": 1.3,
+        "duration_rows": 2,
+        "source_score": 4.854359681479552
+      },
+      {
+        "on_scans": [
+          "2",
+          "3",
+          "5"
+        ],
+        "margin": 3.318710061825296,
+        "window_id": "GBT-61027-blc21-0013-0002-ch514",
+        "scan": "3",
+        "other_on_scan": "5",
+        "other_on_score": 6.6065099455082095,
+        "strongest_off_scan": "4",
+        "strongest_off_score": 3.2877998836829136,
+        "anchor_mhz": 2062.4929850000003,
+        "rate_hz_s": 2.0,
+        "duration_rows": 2,
+        "source_score": 9.864237605709125
+      },
+      {
+        "on_scans": [
+          "2",
+          "3",
+          "6"
+        ],
+        "margin": 2.336040130156123,
+        "window_id": "GBT-61027-blc21-0013-0002-ch28162",
+        "scan": "6",
+        "other_on_scan": "3",
+        "other_on_score": 7.411988213949346,
+        "strongest_off_scan": "1",
+        "strongest_off_score": 5.075948083793223,
+        "anchor_mhz": 1983.3919,
+        "rate_hz_s": 0.0,
+        "duration_rows": 6,
+        "source_score": 10.914096254600645
+      },
+      {
+        "on_scans": [
+          "2",
+          "4",
+          "5"
+        ],
+        "margin": 1.8989602015975202,
+        "window_id": "GBT-61027-blc21-0013-0002-ch29186",
+        "scan": "5",
+        "other_on_scan": "2",
+        "other_on_score": 5.616005024354722,
+        "strongest_off_scan": "6",
+        "strongest_off_score": 3.717044822757202,
+        "anchor_mhz": 1980.4633999999999,
+        "rate_hz_s": 0.0,
+        "duration_rows": 6,
+        "source_score": 8.93223475782903
+      },
+      {
+        "on_scans": [
+          "2",
+          "4",
+          "6"
+        ],
+        "margin": 2.6331813432572977,
+        "window_id": "GBT-61027-blc21-0013-0002-ch29186",
+        "scan": "6",
+        "other_on_scan": "4",
+        "other_on_score": 9.44046585445939,
+        "strongest_off_scan": "3",
+        "strongest_off_score": 6.3926303285603945,
+        "anchor_mhz": 1980.4636999999998,
+        "rate_hz_s": 0.0,
+        "duration_rows": 8,
+        "source_score": 9.025811671817692
+      },
+      {
+        "on_scans": [
+          "2",
+          "5",
+          "6"
+        ],
+        "margin": 1.908396730699958,
+        "window_id": "GBT-61027-blc21-0013-0002-ch29186",
+        "scan": "5",
+        "other_on_scan": "2",
+        "other_on_score": 5.616005024354722,
+        "strongest_off_scan": "3",
+        "strongest_off_score": 3.707608293654764,
+        "anchor_mhz": 1980.4633999999999,
+        "rate_hz_s": 0.0,
+        "duration_rows": 6,
+        "source_score": 8.93223475782903
+      },
+      {
+        "on_scans": [
+          "3",
+          "4",
+          "5"
+        ],
+        "margin": 4.5917938688050715,
+        "window_id": "GBT-61027-blc21-0013-0002-ch514",
+        "scan": "3",
+        "other_on_scan": "5",
+        "other_on_score": 6.6065099455082095,
+        "strongest_off_scan": "1",
+        "strongest_off_score": 2.014716076703138,
+        "anchor_mhz": 2062.4929850000003,
+        "rate_hz_s": 2.0,
+        "duration_rows": 2,
+        "source_score": 9.864237605709125
+      },
+      {
+        "on_scans": [
+          "3",
+          "4",
+          "6"
+        ],
+        "margin": 4.859140368306285,
+        "window_id": "GBT-61027-blc21-0013-0002-ch28162",
+        "scan": "4",
+        "other_on_scan": "6",
+        "other_on_score": 7.318336628583128,
+        "strongest_off_scan": "1",
+        "strongest_off_score": 2.4591962602768427,
+        "anchor_mhz": 1983.3926000000001,
+        "rate_hz_s": 0.0,
+        "duration_rows": 8,
+        "source_score": 10.383250731848308
+      },
+      {
+        "on_scans": [
+          "3",
+          "5",
+          "6"
+        ],
+        "margin": 3.318710061825296,
+        "window_id": "GBT-61027-blc21-0013-0002-ch514",
+        "scan": "3",
+        "other_on_scan": "5",
+        "other_on_score": 6.6065099455082095,
+        "strongest_off_scan": "4",
+        "strongest_off_score": 3.2877998836829136,
+        "anchor_mhz": 2062.4929850000003,
+        "rate_hz_s": 2.0,
+        "duration_rows": 2,
+        "source_score": 9.864237605709125
+      },
+      {
+        "on_scans": [
+          "4",
+          "5",
+          "6"
+        ],
+        "margin": 2.6331813432572977,
+        "window_id": "GBT-61027-blc21-0013-0002-ch29186",
+        "scan": "6",
+        "other_on_scan": "4",
+        "other_on_score": 9.44046585445939,
+        "strongest_off_scan": "3",
+        "strongest_off_score": 6.3926303285603945,
+        "anchor_mhz": 1980.4636999999998,
+        "rate_hz_s": 0.0,
+        "duration_rows": 8,
+        "source_score": 9.025811671817692
+      }
+    ]
+  },
+  "Pc": {
+    "observed": {
+      "on_scans": [
+        "1",
+        "3",
+        "5"
+      ],
+      "margin": 1.8521429823783888,
+      "window_id": "GBT-61027-blc21-0013-0002-ch17470",
+      "scan": "5",
+      "other_on_scan": "1",
+      "other_on_score": 3.8145729682815905,
+      "strongest_off_scan": "4",
+      "strongest_off_score": 1.9624299859032017,
+      "anchor_mhz": 2014.020076,
+      "rate_hz_s": -1.65,
+      "duration_rows": 2,
+      "source_score": 4.586516118756581
+    },
+    "rank_of_20": 11,
+    "rank_of_8_paired": 4,
+    "allocations": [
+      {
+        "on_scans": [
+          "1",
+          "2",
+          "3"
+        ],
+        "margin": 5.470942940490438,
+        "window_id": "GBT-61027-blc21-0013-0002-ch514",
+        "scan": "3",
+        "other_on_scan": "2",
+        "other_on_score": 8.273452067469215,
+        "strongest_off_scan": "5",
+        "strongest_off_score": 2.802509126978777,
+        "anchor_mhz": 2062.533105,
+        "rate_hz_s": 0.3,
+        "duration_rows": 8,
+        "source_score": 31.59753644817733
+      },
+      {
+        "on_scans": [
+          "1",
+          "2",
+          "4"
+        ],
+        "margin": 2.4945738911628723,
+        "window_id": "GBT-61027-blc21-0013-0002-ch28162",
+        "scan": "2",
+        "other_on_scan": "1",
+        "other_on_score": 6.5241923332214355,
+        "strongest_off_scan": "3",
+        "strongest_off_score": 3.0659391283988953,
+        "anchor_mhz": 1983.4294,
+        "rate_hz_s": 0.0,
+        "duration_rows": 4,
+        "source_score": 5.560513019561768
+      },
+      {
+        "on_scans": [
+          "1",
+          "2",
+          "5"
+        ],
+        "margin": 2.4945738911628723,
+        "window_id": "GBT-61027-blc21-0013-0002-ch28162",
+        "scan": "2",
+        "other_on_scan": "1",
+        "other_on_score": 6.5241923332214355,
+        "strongest_off_scan": "3",
+        "strongest_off_score": 3.0659391283988953,
+        "anchor_mhz": 1983.4294,
+        "rate_hz_s": 0.0,
+        "duration_rows": 4,
+        "source_score": 5.560513019561768
+      },
+      {
+        "on_scans": [
+          "1",
+          "2",
+          "6"
+        ],
+        "margin": 2.4945738911628723,
+        "window_id": "GBT-61027-blc21-0013-0002-ch28162",
+        "scan": "2",
+        "other_on_scan": "1",
+        "other_on_score": 6.5241923332214355,
+        "strongest_off_scan": "3",
+        "strongest_off_score": 3.0659391283988953,
+        "anchor_mhz": 1983.4294,
+        "rate_hz_s": 0.0,
+        "duration_rows": 4,
+        "source_score": 5.560513019561768
+      },
+      {
+        "on_scans": [
+          "1",
+          "3",
+          "4"
+        ],
+        "margin": 1.5440194731008303,
+        "window_id": "GBT-61027-blc21-0013-0002-ch6207",
+        "scan": "4",
+        "other_on_scan": "1",
+        "other_on_score": 3.123335542406659,
+        "strongest_off_scan": "5",
+        "strongest_off_score": 1.5793160693058288,
+        "anchor_mhz": 2046.245024875,
+        "rate_hz_s": -1.05,
+        "duration_rows": 3,
+        "source_score": 4.80996670515471
+      },
+      {
+        "on_scans": [
+          "1",
+          "3",
+          "5"
+        ],
+        "margin": 1.8521429823783888,
+        "window_id": "GBT-61027-blc21-0013-0002-ch17470",
+        "scan": "5",
+        "other_on_scan": "1",
+        "other_on_score": 3.8145729682815905,
+        "strongest_off_scan": "4",
+        "strongest_off_score": 1.9624299859032017,
+        "anchor_mhz": 2014.020076,
+        "rate_hz_s": -1.65,
+        "duration_rows": 2,
+        "source_score": 4.586516118756581
+      },
+      {
+        "on_scans": [
+          "1",
+          "3",
+          "6"
+        ],
+        "margin": 1.2355209154904219,
+        "window_id": "GBT-61027-blc21-0013-0002-ch50239",
+        "scan": "3",
+        "other_on_scan": "1",
+        "other_on_score": 3.384060036241487,
+        "strongest_off_scan": "5",
+        "strongest_off_score": 2.148539120751065,
+        "anchor_mhz": 1920.265668,
+        "rate_hz_s": 0.3,
+        "duration_rows": 4,
+        "source_score": 4.713717375641781
+      },
+      {
+        "on_scans": [
+          "1",
+          "4",
+          "5"
+        ],
+        "margin": 1.8734356453462344,
+        "window_id": "GBT-61027-blc21-0013-0002-ch17470",
+        "scan": "5",
+        "other_on_scan": "1",
+        "other_on_score": 3.8145729682815905,
+        "strongest_off_scan": "6",
+        "strongest_off_score": 1.9411373229353561,
+        "anchor_mhz": 2014.020076,
+        "rate_hz_s": -1.65,
+        "duration_rows": 2,
+        "source_score": 4.586516118756581
+      },
+      {
+        "on_scans": [
+          "1",
+          "4",
+          "6"
+        ],
+        "margin": 1.5440194731008303,
+        "window_id": "GBT-61027-blc21-0013-0002-ch6207",
+        "scan": "4",
+        "other_on_scan": "1",
+        "other_on_score": 3.123335542406659,
+        "strongest_off_scan": "5",
+        "strongest_off_score": 1.5793160693058288,
+        "anchor_mhz": 2046.245024875,
+        "rate_hz_s": -1.05,
+        "duration_rows": 3,
+        "source_score": 4.80996670515471
+      },
+      {
+        "on_scans": [
+          "1",
+          "5",
+          "6"
+        ],
+        "margin": 1.865527379414221,
+        "window_id": "GBT-61027-blc21-0013-0002-ch28162",
+        "scan": "6",
+        "other_on_scan": "5",
+        "other_on_score": 3.7612872622477616,
+        "strongest_off_scan": "3",
+        "strongest_off_score": 1.8957598828335405,
+        "anchor_mhz": 1983.4291999999998,
+        "rate_hz_s": 0.0,
+        "duration_rows": 8,
+        "source_score": 9.998326598971406
+      },
+      {
+        "on_scans": [
+          "2",
+          "3",
+          "4"
+        ],
+        "margin": 5.470942940490438,
+        "window_id": "GBT-61027-blc21-0013-0002-ch514",
+        "scan": "3",
+        "other_on_scan": "2",
+        "other_on_score": 8.273452067469215,
+        "strongest_off_scan": "5",
+        "strongest_off_score": 2.802509126978777,
+        "anchor_mhz": 2062.533105,
+        "rate_hz_s": 0.3,
+        "duration_rows": 8,
+        "source_score": 31.59753644817733
+      },
+      {
+        "on_scans": [
+          "2",
+          "3",
+          "5"
+        ],
+        "margin": 5.94865743363526,
+        "window_id": "GBT-61027-blc21-0013-0002-ch514",
+        "scan": "3",
+        "other_on_scan": "2",
+        "other_on_score": 8.273452067469215,
+        "strongest_off_scan": "1",
+        "strongest_off_score": 2.3247946338339545,
+        "anchor_mhz": 2062.533105,
+        "rate_hz_s": 0.3,
+        "duration_rows": 8,
+        "source_score": 31.59753644817733
+      },
+      {
+        "on_scans": [
+          "2",
+          "3",
+          "6"
+        ],
+        "margin": 5.470942940490438,
+        "window_id": "GBT-61027-blc21-0013-0002-ch514",
+        "scan": "3",
+        "other_on_scan": "2",
+        "other_on_score": 8.273452067469215,
+        "strongest_off_scan": "5",
+        "strongest_off_score": 2.802509126978777,
+        "anchor_mhz": 2062.533105,
+        "rate_hz_s": 0.3,
+        "duration_rows": 8,
+        "source_score": 31.59753644817733
+      },
+      {
+        "on_scans": [
+          "2",
+          "4",
+          "5"
+        ],
+        "margin": 1.3217726362963103,
+        "window_id": "GBT-61027-blc21-0013-0002-ch36894",
+        "scan": "5",
+        "other_on_scan": "2",
+        "other_on_score": 3.2843573408796525,
+        "strongest_off_scan": "1",
+        "strongest_off_score": 1.9625847045833422,
+        "anchor_mhz": 1958.447301875,
+        "rate_hz_s": -1.95,
+        "duration_rows": 3,
+        "source_score": 5.221156605117319
+      },
+      {
+        "on_scans": [
+          "2",
+          "4",
+          "6"
+        ],
+        "margin": 1.029400018159437,
+        "window_id": "GBT-61027-blc21-0013-0002-ch50239",
+        "scan": "4",
+        "other_on_scan": "2",
+        "other_on_score": 3.460184881737222,
+        "strongest_off_scan": "3",
+        "strongest_off_score": 2.430784863577785,
+        "anchor_mhz": 1920.2654770000001,
+        "rate_hz_s": -1.6,
+        "duration_rows": 2,
+        "source_score": 4.718804284481276
+      },
+      {
+        "on_scans": [
+          "2",
+          "5",
+          "6"
+        ],
+        "margin": 1.3217726362963103,
+        "window_id": "GBT-61027-blc21-0013-0002-ch36894",
+        "scan": "5",
+        "other_on_scan": "2",
+        "other_on_score": 3.2843573408796525,
+        "strongest_off_scan": "1",
+        "strongest_off_score": 1.9625847045833422,
+        "anchor_mhz": 1958.447301875,
+        "rate_hz_s": -1.95,
+        "duration_rows": 3,
+        "source_score": 5.221156605117319
+      },
+      {
+        "on_scans": [
+          "3",
+          "4",
+          "5"
+        ],
+        "margin": 1.2902053315277255,
+        "window_id": "GBT-61027-blc21-0013-0002-ch58398",
+        "scan": "4",
+        "other_on_scan": "3",
+        "other_on_score": 3.122087253751697,
+        "strongest_off_scan": "2",
+        "strongest_off_score": 1.8318819222239715,
+        "anchor_mhz": 1896.9219495,
+        "rate_hz_s": -1.9,
+        "duration_rows": 4,
+        "source_score": 4.699311736269102
+      },
+      {
+        "on_scans": [
+          "3",
+          "4",
+          "6"
+        ],
+        "margin": 1.4043803892870736,
+        "window_id": "GBT-61027-blc21-0013-0002-ch58431",
+        "scan": "3",
+        "other_on_scan": "6",
+        "other_on_score": 3.1280222872620316,
+        "strongest_off_scan": "1",
+        "strongest_off_score": 1.723641897974958,
+        "anchor_mhz": 1896.8264225,
+        "rate_hz_s": -1.9,
+        "duration_rows": 8,
+        "source_score": 5.607046090224098
+      },
+      {
+        "on_scans": [
+          "3",
+          "5",
+          "6"
+        ],
+        "margin": 1.55540414685463,
+        "window_id": "GBT-61027-blc21-0013-0002-ch56350",
+        "scan": "6",
+        "other_on_scan": "5",
+        "other_on_score": 3.8174714757078916,
+        "strongest_off_scan": "2",
+        "strongest_off_score": 2.2620673288532616,
+        "anchor_mhz": 1902.78014175,
+        "rate_hz_s": 0.05,
+        "duration_rows": 6,
+        "source_score": 5.1258276667028175
+      },
+      {
+        "on_scans": [
+          "4",
+          "5",
+          "6"
+        ],
+        "margin": 2.110334992368736,
+        "window_id": "GBT-61027-blc21-0013-0002-ch28162",
+        "scan": "5",
+        "other_on_scan": "4",
+        "other_on_score": 4.139446723498347,
+        "strongest_off_scan": "3",
+        "strongest_off_score": 2.029111731129611,
+        "anchor_mhz": 1983.428799625,
+        "rate_hz_s": 0.05,
+        "duration_rows": 3,
+        "source_score": 6.202539251830331
+      }
+    ]
+  }
+}

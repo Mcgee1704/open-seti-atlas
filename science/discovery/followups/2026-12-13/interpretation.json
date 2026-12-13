@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-13",
+  "target": "3I/ATLAS",
+  "confirmed_extraterrestrial_origin": false,
+  "source_identification": null,
+  "modulation_or_message_decoded": false,
+  "observed_repeat_windows_X": 4,
+  "repeat_events_X": 8,
+  "interpretation_X": "Persistent narrow carriers also appear in at least two reference pointings in every one of these four frequency windows. Emitter undetermined.",
+  "new_C_event": {
+    "stable_id": "OSA-GBT-61027-blc25-0045-b50-f26624-shape",
+    "frequency_mhz": 7354.9065876937,
+    "drift_hz_s": -0.1,
+    "GBT_duration_s": 36.507222,
+    "ATA_first_six_rank_of_81": 2,
+    "ATA_additional_scan_rank_of_81": 30,
+    "ATA_additional_scans": 35,
+    "ATA_additional_scans_top_four": 1,
+    "status": "unconfirmed"
+  },
+  "coverage": {
+    "S": 41,
+    "Pf": 45,
+    "Pc": 45
+  },
+  "confirmed_followup_gate": [],
+  "readable_report": "ABSCHLUSS.md",
+  "measured_events": "new-leads.csv",
+  "source_comparison": "EXTENDED-DE.md",
+  "next_search": "inventory.json"
+}

@@ -1,0 +1,11 @@
+{
+  "python": "3.14.10",
+  "numpy": "2.5.5",
+  "h5py": "3.16.0",
+  "hdf5plugin": "7.1.0",
+  "compiler": "g++ (GCC) 16.2.1 20261122",
+  "public_protocol_commit": "d5ca0e3",
+  "primary_results_commit": "d445714a81bd3b7281afaeffbcc2ae7479f11109",
+  "parent_baseline_commit": "c9c1955f86f0b9a046622c57ddff158af8b65845",
+  "reproduction": "METHODS.md"
+}

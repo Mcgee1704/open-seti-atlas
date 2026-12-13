@@ -2,6 +2,8 @@
 
 **Eine Spur, die nur zwölf Sekunden lang sendet, lässt sich im gemessenen Rauschen besser finden, wenn man auch die Verteilung ihrer Leistung auf benachbarte Frequenzen berücksichtigt.** Bei gleicher beobachteter Fehlalarmrate fand das neue Verfahren im C-Band 26 von 64 eingesetzten Zwölf-Sekunden-Signalen, das bisherige Verfahren 7. Im X-Band waren es 31 gegenüber 3. In den echten Zielbeobachtungen ergab sich daraus bisher kein bestätigtes Signal außerirdischen Ursprungs. [Vergleich bei gleicher Fehlalarmrate](operating-points.csv) · [Einzelmessungen](events.csv)
 
+[Abschlussbericht mit der unabhängigen Gegenprobe und den Ergebnissen zu allen 45 Kanälen](ABSCHLUSS.md)
+
 **Erweiterte Suche.** Acht erneut auftretende X-Band-Ereignisse konzentrieren sich auf vier Frequenzen. An jeder davon zeigt die unabhängige Auswertung der zeitlichen Mediane auch schmale Träger in den Referenzrichtungen. Die Messdaten, die Gegenprüfung mit dem Allen Telescope Array und der Test für unterbrochene Signale stehen im [Folgebericht mit Abbildungen](EXTENDED-DE.md).
 
 ## Was das Teleskop tatsächlich gemessen hat

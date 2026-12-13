@@ -8,6 +8,11 @@ from summarize import summarize, table
 from recurrence import csv_events, load, series, forced, MID
 
 
+from functools import lru_cache
+
+read_frozen = lru_cache(maxsize=10)(read)
+
+
 def snapshot(root):
     output = {}
     subsets = {}
@@ -85,7 +90,7 @@ def compare(groups, root, wide, main_events, stats):
             key = item["window_id"]
             e = selected[key]
             # L follow-up has the rows stored in the signed original register.
-            md = read(OLD / "lines.json")["candidates"][key]
+            md = read_frozen(OLD / "lines.json")["candidates"][key]
             n = len(md["rows"])
             dt = e["dt_s"]
             df = e["df_hz"]
@@ -99,7 +104,7 @@ def compare(groups, root, wide, main_events, stats):
             obs = load(band, key, root, wide)
             for sc, (a, c, hd) in sorted(obs.items()):
                 if band == "Pc":
-                    ev = read(HERE / "murriyang-evidence.json")
+                    ev = read_frozen(HERE / "murriyang-evidence.json")
                     predicted = next(
                         rec["windows"][key + "_comet"]["predicted_mhz"]
                         for lab, rec in ev.items()
@@ -161,7 +166,7 @@ if __name__ == "__main__":
             name = e["window_id"] + "_comet"
             e["center_mhz"] = next(
                 rec["windows"][name]["center_mhz"]
-                for label, rec in read(HERE / "murriyang-evidence.json").items()
+                for label, rec in read_frozen(HERE / "murriyang-evidence.json").items()
                 if label.endswith("-" + e["scan"]) and name in rec["windows"]
             )
     write(HERE / "repeat-summary.json", stats)

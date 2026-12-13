@@ -1,0 +1,134 @@
+{
+  "1": {
+    "tstart": 60930.218125,
+    "tsamp": 15.0,
+    "fch1": 1984.0,
+    "foff": -2e-06,
+    "url": "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_18846_6704918083_3IATLAS_S_0001.0000.h5",
+    "shape": [
+      20,
+      1,
+      64000000
+    ],
+    "chunk": [
+      1,
+      1,
+      1048576
+    ],
+    "size": 4040932518,
+    "etag": "\"69439b84-f0dbbca6\"",
+    "role": "ON",
+    "sha256": "91eb19be7979f513a6641f58fe744fa39a76a6ff48d6ddf0dde7af80a68b5ba5",
+    "center_mhz": 1983.392898
+  },
+  "2": {
+    "tstart": 60930.2221412037,
+    "tsamp": 15.0,
+    "fch1": 1984.0,
+    "foff": -2e-06,
+    "url": "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_19193_6704919406_3IATLAS_R_0001.0000.h5",
+    "shape": [
+      20,
+      1,
+      64000000
+    ],
+    "chunk": [
+      1,
+      1,
+      1048576
+    ],
+    "size": 4042963264,
+    "etag": "\"6943a49a-f0fab940\"",
+    "role": "OFF",
+    "sha256": "9a209bc71f44b1560ac070d2de79505af6ff1b99fda42441167be333ac56d588",
+    "center_mhz": 1983.392898
+  },
+  "3": {
+    "tstart": 60930.22619212963,
+    "tsamp": 15.0,
+    "fch1": 1984.0,
+    "foff": -2e-06,
+    "url": "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_19543_6704920742_3IATLAS_S_0001.0000.h5",
+    "shape": [
+      20,
+      1,
+      64000000
+    ],
+    "chunk": [
+      1,
+      1,
+      1048576
+    ],
+    "size": 4039135008,
+    "etag": "\"6943af15-f0c04f20\"",
+    "role": "ON",
+    "sha256": "a27347e2fe51c0f7d1167605b0ea80dc8afceb295866c61084c83c9e700091fe",
+    "center_mhz": 1983.392898
+  },
+  "4": {
+    "tstart": 60930.23024305556,
+    "tsamp": 15.0,
+    "fch1": 1984.0,
+    "foff": -2e-06,
+    "url": "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_19893_6704922077_3IATLAS_R_0001.0000.h5",
+    "shape": [
+      20,
+      1,
+      64000000
+    ],
+    "chunk": [
+      1,
+      1,
+      1048576
+    ],
+    "size": 4037498138,
+    "etag": "\"6943b6e5-f0a7551a\"",
+    "role": "OFF",
+    "sha256": "d679cf7502fbc4c63e8bc9ca05a43d1b9056cda7d5c9a2c62b6a5e633e93636b",
+    "center_mhz": 1983.392898
+  },
+  "5": {
+    "tstart": 60930.234305555554,
+    "tsamp": 15.0,
+    "fch1": 1984.0,
+    "foff": -2e-06,
+    "url": "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_20244_6704923416_3IATLAS_S_0001.0000.h5",
+    "shape": [
+      20,
+      1,
+      64000000
+    ],
+    "chunk": [
+      1,
+      1,
+      1048576
+    ],
+    "size": 4035250001,
+    "etag": "\"6943bf46-f0850751\"",
+    "role": "ON",
+    "sha256": "c6b718c7642522eb8e88a1a54f6b3fe28432c7b7066b9172f9c67ebecf934547",
+    "center_mhz": 1983.392898
+  },
+  "6": {
+    "tstart": 60930.23835648148,
+    "tsamp": 15.0,
+    "fch1": 1984.0,
+    "foff": -2e-06,
+    "url": "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc11/guppi_60930_20594_6704924751_3IATLAS_R_0001.0000.h5",
+    "shape": [
+      20,
+      1,
+      64000000
+    ],
+    "chunk": [
+      1,
+      1,
+      1048576
+    ],
+    "size": 4034434264,
+    "etag": "\"6943c629-f07894d8\"",
+    "role": "OFF",
+    "sha256": "233d456dff160f0b9e699b0fa5ec4351737a96be73c0ea660900e73544999a73",
+    "center_mhz": 1983.392898
+  }
+}
