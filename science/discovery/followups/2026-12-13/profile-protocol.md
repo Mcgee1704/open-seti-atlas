@@ -1,0 +1,3 @@
+## Mismatched-profile challenge
+
+Use the middle OFF pointing of the two in-band banks (0048 and 0064). Inject a Gaussian line with intrinsic sigma 1.25 fine bins, average it over 13 positions within each integration, and omit rows 3 and 6 (one-based) of an eight-integration envelope for a second, interrupted profile. Test both profiles at integrated powers of 4 and 8 times robust row scatter, using the same random track for all four challenges per window. Compare all three detectors on identical input and unchanged calibration. Denominator per condition per receiver is 64 frequency windows. Recovery uses the envelope bounds, including the gaps. Gaussian injection is a deliberately different model from the sinc-squared detector template.
