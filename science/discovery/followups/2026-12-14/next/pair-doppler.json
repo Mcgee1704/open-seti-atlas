@@ -1,0 +1,25 @@
+{
+  "source": "https://ssd.jpl.nasa.gov/api/horizons.api?format=json&COMMAND=%27DES%3D3I%3B%27&CENTER=%27coord%40399%27&COORD_TYPE=%27GEODETIC%27&SITE_COORD=%27-79.839835%2C38.433121%2C0.807%27&EPHEM_TYPE=%27OBSERVER%27&OBJ_DATA=%27NO%27&MAKE_EPHEM=%27YES%27&QUANTITIES=%2720%27&START_TIME=%272025-12-18%27&STOP_TIME=%272025-12-19%27&STEP_SIZE=%275+m%27&CSV_FORMAT=%27YES%27&CAL_FORMAT=%27JD%27&EXTRA_PREC=%27YES%27",
+  "model": "constant emitted frequency, first-order topocentric radial Doppler factor, anchored on 0047",
+  "measurements": [
+    {
+      "scan": "0047",
+      "mjd": 61027.319211173264,
+      "fit_hz": 7255237402.905513,
+      "fit_hz_s": -0.75,
+      "predicted_hz": 7255237402.905513,
+      "predicted_hz_s": -0.8922616013992893
+    },
+    {
+      "scan": "0049",
+      "mjd": 61027.327804195585,
+      "fit_hz": 7255237402.922345,
+      "fit_hz_s": -0.7,
+      "predicted_hz": 7255236731.88546,
+      "predicted_hz_s": -0.9144390885370057
+    }
+  ],
+  "elapsed_s": 742.4371285596862,
+  "predicted_change_hz": -671.0200529098511,
+  "fitted_change_hz": 0.016832351684570312
+}

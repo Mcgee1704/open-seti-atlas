@@ -15,17 +15,23 @@ from summarize import table
 from remote import ResilientArchive
 
 EXTRA = "--extend" in sys.argv
-NEXT = "--next" in sys.argv
+THIRD = "--third" in sys.argv
+NEXT = "--next" in sys.argv or THIRD
+STRIP = "third" if THIRD else "next"
 OUT = HERE
 if EXTRA:
     OUT = HERE / "extension"
 if NEXT:
-    OUT = HERE / "next"
+    OUT = HERE / STRIP
+REMAINDER = "--remainder" in sys.argv
+if REMAINDER:
+    completed = set(read(OUT / "coverage.json")["blocks"])
+    OUT = OUT / "remainder"
 OUT.mkdir(exist_ok=True)
 ROOT = Path(sys.argv[1])
 LIBRARY = ROOT / "matched.so"
 if NEXT:
-    ROOT = ROOT / "next"
+    ROOT = ROOT / STRIP
 CACHE = ROOT / "c26"
 CACHE.mkdir(parents=True, exist_ok=True)
 LIMIT = read(OLD / "summary.json")["Ci"]["detectors"]["shape"]["threshold"]
@@ -41,7 +47,12 @@ if EXTRA:
 
 if NEXT:
     survey.BLOCKS = tuple(range(64))
-    survey.CENTERS = tuple(range(34816, 66561, 1024))
+    start = 67584 if THIRD else 34816
+    survey.CENTERS = tuple(range(start, start + 32768, 1024))
+
+
+if REMAINDER:
+    survey.BLOCKS = tuple(b for b in survey.BLOCKS if b not in completed)
 
 
 def download(url):

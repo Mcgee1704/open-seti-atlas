@@ -1,0 +1,50 @@
+[
+  {
+    "pair_type": "two_targets",
+    "criterion": "frequency",
+    "observed": 1,
+    "surrogate_mean": 0.09305,
+    "surrogates_with_any": 1792,
+    "trials": 20000
+  },
+  {
+    "pair_type": "two_targets",
+    "criterion": "frequency_and_slope",
+    "observed": 1,
+    "surrogate_mean": 0.02965,
+    "surrogates_with_any": 593,
+    "trials": 20000
+  },
+  {
+    "pair_type": "mixed",
+    "criterion": "frequency",
+    "observed": 0,
+    "surrogate_mean": 0.6603,
+    "surrogates_with_any": 9727,
+    "trials": 20000
+  },
+  {
+    "pair_type": "mixed",
+    "criterion": "frequency_and_slope",
+    "observed": 0,
+    "surrogate_mean": 0.09225,
+    "surrogates_with_any": 1792,
+    "trials": 20000
+  },
+  {
+    "pair_type": "two_references",
+    "criterion": "frequency",
+    "observed": 0,
+    "surrogate_mean": 0.02935,
+    "surrogates_with_any": 587,
+    "trials": 20000
+  },
+  {
+    "pair_type": "two_references",
+    "criterion": "frequency_and_slope",
+    "observed": 0,
+    "surrogate_mean": 0.0,
+    "surrogates_with_any": 0,
+    "trials": 20000
+  }
+]

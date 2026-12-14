@@ -1,0 +1,34 @@
+{
+  "matched": {
+    "threshold": 5.455223504944685,
+    "windows": 320,
+    "recovered": {
+      "1x8": 2,
+      "1x16": 152,
+      "2x8": 155,
+      "2x16": 320,
+      "3x8": 271,
+      "3x16": 320
+    },
+    "background_trials": 640,
+    "background_crossings": 36,
+    "target_trials": 960,
+    "target_crossings": 56
+  },
+  "short": {
+    "threshold": 5.197459040370138,
+    "windows": 320,
+    "recovered": {
+      "1x8": 23,
+      "1x16": 302,
+      "2x8": 194,
+      "2x16": 320,
+      "3x8": 283,
+      "3x16": 320
+    },
+    "background_trials": 640,
+    "background_crossings": 38,
+    "target_trials": 960,
+    "target_crossings": 52
+  }
+}

@@ -56,10 +56,61 @@ python "$d/short.py" "$w"
 
 The first set of 16 blocks and the other 48 blocks use separate output directories and the same cache, keyed by scan and block. The supplementary short-bank experiment uses only the first 16. The short events use the same spectral-shape kernel as the main study. For each injected trial the seed and amplitude reconstruct the exact synthetic power profile with [inject](../2026-12-13/search.py). A recovery requires strict threshold crossing, temporal intersection over union of at least one half and a maximum frequency error of two bins during the overlap. At equal scores the first template wins. For a single integration, neither a slope sign nor a sub-integration duration can be inferred from this fit.
 
-For the second strip use the following commands. Its own subdirectory contains both the results and the slice manifest, and its raw arrays go into a distinct cache.
+## Supplemental replay
+
+The archive slowed during the second and third strips. To reproduce the actual subsets, run the following commands. The coverage files describe the snapshot used for each selection. For a fresh replay use a clean working copy and cache, preserving the published JSON files. The replay compares freshly downloaded arrays and header metadata with the published manifests.
 
 ```bash
-python "$d/observe.py" "$w" --next
-python "$d/rank.py" "$w" --next
-python "$d/labels.py" "$w" --next
+for strip in --next --third; do
+    python "$d/partial.py" "$w" "$strip" --replay
+    python "$d/rank.py" "$w" "$strip"
+    python "$d/labels.py" "$w" "$strip"
+    python "$d/independent.py" "$w" "$strip"
+done
+python "$d/short.py" "$w" --next
+python "$d/uncertainty.py"
+python "$d/independent.py" "$w" --extend
+python "$d/edges.py" "$w"
+python "$d/edges.py" "$w" --extend
+python "$d/fast.py" "$w"
+python "$d/fast.py" "$w" --extend
 ```
+
+The same-day validation uses the subset of original block numbers available in the second strip. A paired bootstrap resamples whole recorder blocks 10,000 times and reports the 2.5th and 97.5th percentiles of the difference in detection fractions. This describes variation across sampled blocks, not across nights or observatories. The two higher-slope runs use the same seven durations as the main study and their own common threshold. Their coverage overlaps the main study in frequency.
+
+## Candidate checks and interpretation
+
+After the first 41 second-strip blocks, process the outstanding blocks separately. The replay of the pair uses the two preselected fits. The CSV gives one template-weighted normalized residual per integration and pointing. Sum each source segment and divide by the square root of its length to recover the original score. The source frequencies refer to the middle of each individual fitted segment. A grid coincidence is limited by the native 2.794 Hz bins and model choice.
+
+```bash
+for script in observe rank labels; do
+    python "$d/$script.py" "$w" --next --remainder
+done
+python "$d/pairs.py" "$w"
+python "$d/pair_profile.py" "$w" --next
+python "$d/plot_pair.py"
+python "$d/phase.py" "$w" --next
+python "$d/doppler.py" "$w" --next
+python "$d/independent.py" "$w" --next --pair
+```
+
+The pair search compares the strongest above-threshold peaks within the same 1,024-bin window, so a nearby pair straddling a boundary could be missed. The frequency and slope tolerances were chosen **after** inspection. Both events were selected from the same observation sequence. The split between targets and references is evaluated by reassigning whole scans. The Doppler comparison uses [archived JPL Horizons range rates](../2026-12-12/ephemeris.json) interpolated in time at the Green Bank site. Anchor the first-order radial Doppler factor to the fitted 0047 midpoint, hold the emitted frequency constant, and fit both durations along a local linear approximation for each scan. This model tests a specific trajectory and emission hypothesis. The recorder check reuses the 41 blocks of the second-strip snapshot. The ATA comparison uses the 0049 apparent receiver frequency and drift.
+
+## Sensitivity checks and inventory
+
+```bash
+python "$d/independent.py" "$w" --next --remainder
+python "$d/robustness.py" "$w" --next
+python "$d/ata_shape.py" "$w" --next
+python "$d/ata_trials.py" "$w" --next
+python "$d/surrogate.py" "$w"
+python "$d/summary_plot.py"
+python "$d/coverage.py" "$w"
+python "$d/inventory.py"
+```
+
+The rotations shift the 32 peak positions within each recorder block and strip by an independent random integer per scan, preserving within-window offsets and slopes. This conditional control asks how often the observed peaks align after relabeling windows. There are only 32 possible relative shifts for an individual pair. The chosen frequency, slope and coincidence rules were informed by the observations, so the resulting fraction is descriptive and cannot establish a global false-alarm probability.
+
+For the July 8 ATA check compare all 41 scans, both beams, the entire permitted onset range and the two bracketing integration counts. Use positive simultaneous reference power in the normalized matched statistic as a penalty. Remove the scan with maximum target contrast and rerank against all 80 control positions. The additional sweep maximizes over 81 slopes for the candidate and every control, in both beam assignments. It reuses the same samples. The representative header survey covers one scan per filterbank day and one subband in each tuning, not the entirety of the public telescope archive.
+
+The initial 16-block protocol was committed at ae63d40709f1548e72c42162c10baac77ffc63a2. The subsequent frequency extensions, secondary fits, pair checks and short-duration validation are exploratory. Each subset has its own sample manifest and per-scan scores. Reproduction starts with the dated code in this directory and the unchanged helper modules under 2026-12-13 and 2026-12-12 from repository revision 8e35d66682f3605607d52772c575ae3bd5a5b574. Use the same repository commit as the report when executing the complete recipe.

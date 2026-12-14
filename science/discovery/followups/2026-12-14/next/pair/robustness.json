@@ -1,0 +1,34 @@
+{
+  "-0.7": {
+    "target_rank": 3,
+    "comparison_rank": 73,
+    "top4": 4,
+    "top4_count_rank": 12,
+    "removed": "fil_60864_24724_64804382_JPLH_ATLAS_0001",
+    "rank_without_best": 48
+  },
+  "-0.75": {
+    "target_rank": 3,
+    "comparison_rank": 69,
+    "top4": 3,
+    "top4_count_rank": 26,
+    "removed": "fil_60864_24724_64804382_JPLH_ATLAS_0001",
+    "rank_without_best": 49
+  },
+  "0": {
+    "target_rank": 41,
+    "comparison_rank": 48,
+    "top4": 5,
+    "top4_count_rank": 4,
+    "removed": "fil_60864_30795_65174926_JPLH_ATLAS_0001",
+    "rank_without_best": 54
+  },
+  "0.7": {
+    "target_rank": 72,
+    "comparison_rank": 54,
+    "top4": 0,
+    "top4_count_rank": 81,
+    "removed": "fil_60864_30795_65174926_JPLH_ATLAS_0001",
+    "rank_without_best": 79
+  }
+}

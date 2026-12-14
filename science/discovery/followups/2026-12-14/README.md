@@ -1,4 +1,48 @@
-# 3I/ATLAS · Green Bank am 18. Dezember 2025, ausgewertet am 14. Dezember 2026
+# 3I/ATLAS · Kurze Driftspuren am 14. Dezember 2026
+
+**Zwei Messungen bei 7.255,237403 MHz verdienen eine weitere Gegenprobe.** In den Green-Bank-Zielscans 0047 und 0049 vom 18. Dezember 2025 liegen zwei kurze, abwärts driftende Spuren im selben Frequenzkanal. Ihre Herkunft ist offen. Weder ein außerirdischer Ursprung noch eine Nachricht sind belegt. Alle 14 ausstehenden S-Band-Messungen sind abgeschlossen.
+
+| Zielscan | Dauer | Drift | Suchwert | Gegenprobe mit der jeweils anderen Schablone |
+|---|---:|---:|---:|---:|
+| 0047 | 36,51 s | −0,75 Hz/s | 5,437 | 5,164 |
+| 0049 | 48,68 s | −0,70 Hz/s | 5,442 | 4,281 |
+
+Beide Werte überschritten bei freier Anpassung knapp die Schwelle 5,359. Hält man Dauer und Drift der einen Spur fest, bleibt die jeweils andere unter der Schwelle. Alle 14 beteiligten Zeitintervalle tragen positiv zum jeweiligen Suchwert bei. Die rechnerische Differenz der Mittenfrequenzen von 0,017 Hz ist kleiner als die Kanalbreite von 2,794 Hz. Wir können daraus keine Genauigkeit im Hundertstel-Hertz-Bereich ableiten. [Ziel- und Referenzmessungen](next/leads.csv) · [Einzelbeiträge](next/pair-support.csv) · [Spektren](next/pair-profile.json)
+
+![Die beiden kurzen Spuren und die gleich ausgewerteten Referenzrichtungen](next/pair.png)
+
+### Wie belastbar ist die Übereinstimmung?
+
+- **Vergleich mit Zufallstreffern.** Unter 458 Paaren von Überschreitungen im selben Fenster erfüllte nur dieses Paar die nachträglich gewählte Bedingung von höchstens einem Frequenzkanal und 0,10 Hz/s Driftunterschied. Bei 20.000 zufälligen zyklischen Verschiebungen der Fenster fand sich in 593 Fällen ein entsprechendes Zielpaar. Pro Paar existieren nur 32 relative Verschiebungen. Bei 4 von 20 möglichen Zuordnungen ganzer Scans lagen beide Treffer im Ziel. Diese Vergleiche liefern keine kalibrierte Entdeckungswahrscheinlichkeit. [Alle Paare](pairs.csv) · [Zuordnungen](pairs.json) · [Verschiebungen](rotations.json)
+- **Bewegung von 3I/ATLAS.** Für eine Quelle mit konstanter Sendefrequenz auf der Bahn des Objekts ergibt die Näherung aus JPL Horizons in den 742 Sekunden zwischen den Ereignissen eine Abnahme um etwa 671 Hz. Die gemessenen Mitten liegen fast gleich. Am vorhergesagten Ort in Scan 0049 erreichten die beiden getesteten Dauern höchstens 2,616. Das spricht gegen genau dieses Quellenmodell. [Rechnung und JPL-Abfrage](next/pair-doppler.json) · [Sechs Vorhersagetests für beide Dauern](next/pair-prediction.csv)
+- **Instrument und Referenzen.** Keiner der 40 anderen gleichzeitig geprüften Blöcke erreichte an der gleichen digitalen Position mit diesen Schablonen den Schwellenwert. Die Referenzen zeigen an der Ereignisfrequenz keine durchgehend dominante Linie. Kurzzeitige Funkstörungen bleiben möglich. [Empfängervergleich](next/pair-recorder.csv) · [Zeitmediane](next/median-lines.csv)
+- **Zweites Teleskop.** Am Allen Telescope Array erreichte die Frequenz bei fest vorgegebener Drift von −0,70 Hz/s am 8. Juli 2025 Rang 3 von 81. Entfernt man das stärkste der 41 Messpaare, fällt sie auf Rang 48. Bei freier Wahl aus 81 Driften für jede Vergleichsfrequenz ergibt sich Rang 38. Diese Messungen liefern keine unabhängige Bestätigung. [Messpaare](next/pair/ata-scans.csv) · [Robustheit](next/pair/robustness.json) · [Driftvergleich](next/pair/all-slopes.json) · [Quellnachweise](next/pair/ata-samples.json)
+
+**Nächster Test.** Die beiden Schablonen vor einer unabhängigen Beobachtung festlegen, Ziel und Vergleichsfeld gleichzeitig prüfen und lokale Funkstörungen abgleichen. Der Einzelwert bei 7.184,875657 MHz mit Drift null und die mögliche Hintergrundlinie bei 7.313,695703 MHz folgen mit geringerer Priorität. [Maschinenlesbare Interpretation und IDs](interpretation.json)
+
+## Suchabdeckung und neuer Kurzfilter
+
+4.384 getrennte Frequenzfenster mit je 1.024 Startpositionen ergeben 4.489.216 Frequenzpositionen pro Scan. Über drei Zielscans und drei Referenzen lagen 1.096 von 13.152 Zielwerten und 1.067 von 13.152 Referenzwerten über der Schwelle. Kein Zielereignis wiederholte sich über der Schwelle mit unveränderter Dauer und Drift in den abgedeckten Tests. Bei 51 Ereignissen verließ mindestens eine fortgesetzte Drift das gespeicherte Zielfenster. Die Daten umfassen Ausschnitte zwischen rund 7,13 und 7,31 GHz. [Inventar und nächste Frequenzen](inventory.json)
+
+| Abschnitt | Fenster | Ziel über Schwelle | Referenz über Schwelle | Messwerte |
+|---|---:|---:|---:|---|
+| Erste 16 Blöcke | 512 | 139 | 121 | [CSV](events.csv) |
+| Weitere 48 Blöcke | 1.536 | 372 | 376 | [CSV](extension/events.csv) |
+| Zweiter Abschnitt, erste 41 Blöcke | 1.312 | 338 | 317 | [CSV](next/events.csv) |
+| Zweiter Abschnitt, weitere 23 Blöcke | 736 | 171 | 181 | [CSV](next/remainder/events.csv) |
+| Dritter Abschnitt, neun vollständige Blöcke | 288 | 76 | 72 | [CSV](third/events.csv) |
+
+Für den nächsten Lauf bleiben im dritten Abschnitt die Blöcke 9 bis 63. Der Archivabruf verlangsamte sich. Nur vollständige Folgen gingen in den Vergleich ein. [Stand je Scan und Block](third/coverage.json)
+
+Der zusätzliche Filter prüft Signale von einer bis drei Integrationen. In 320 weiteren Fenstern fand er bei der höheren simulierten Stärke 302 von 320 künstlichen Sechs-Sekunden-Signalen, das bisherige Verfahren 152. Der Vorteil lag bei 46,9 Prozentpunkten, mit einem Intervall von 41,6 bis 51,9 Punkten beim erneuten Ziehen ganzer Blöcke. Gleichzeitig stiegen die Überschreitungen in den Referenzdaten von 36 auf 38 von 640. Die Tests beruhen auf derselben Beobachtungsnacht. Für eine einzige Integration lässt sich die Driftrichtung nicht bestimmen. Der Filter eignet sich als Ergänzung. [Erster Versuch](short-summary.json) · [Weitere Frequenzen](next/short-summary.json) · [Unsicherheit](next/uncertainty.json) · [Testsignale](next/short-injections.csv)
+
+![Simultane Strahlen am Allen Telescope Array und Wiederfindung künstlicher Signale](validation.png)
+
+Der zusätzliche Test von 2,05 bis 4 Hz/s in beiden Richtungen ergab bei 296 Zielüberschreitungen keine abgedeckte Wiederholung über der angepassten Schwelle. Er nutzt dieselben ersten 2.048 Fenster. [Erste Teilmenge](fast-recurrence.csv) · [Weitere Blöcke](extension/fast-recurrence.csv)
+
+Jacobson-Bell und Mitarbeitende stuften die neun nach räumlicher Filterung verbleibenden Ereignisse ihrer Green-Bank-Suche als Funkstörungen ein. Unsere kürzeren Zeitfenster und anderen Schwellen liefern eine eigene Auswahl. Das hier beobachtete Paar gibt keinen Anlass, das veröffentlichte Fazit zu ändern. Die Beobachtungen stammen aus Breakthrough Listen. Die historische SETI@home-Schnittstelle meldete am 14. Dezember „Nebula is offline“. [Originalarbeit](https://seti.berkeley.edu/atlas/Breakthrough_Listen_Observations_of_3I_Atlas_with_the_GBT.pdf) · [SETI@home](https://setiathome.berkeley.edu/nebula/) · [Methoden und Reproduktion](METHODS.md)
+
+## S-Band im Einzelnen
 
 **Alle 14 fehlenden S-Messungen sind jetzt ausgewertet.** Damit liegen für alle 45 Frequenzen drei Ziel- und drei Referenzmessungen vor (270 von 270). Bei keinem der vier ergänzten Kandidaten überschritt die an die frühere L-Spur angepasste Suche die bisherige S-Schwelle 15,815. Die höchsten Werte der neuen Messungen lagen bei 3,08 im Ziel und 3,03 in einer Referenz. Das schränkt Wiederholungen bei derselben Empfangsfrequenz ein. Eine zeitweilige oder inzwischen verschobene Quelle bleibt möglich.
 
