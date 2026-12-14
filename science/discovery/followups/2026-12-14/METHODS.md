@@ -114,3 +114,15 @@ The rotations shift the 32 peak positions within each recorder block and strip b
 For the July 8 ATA check compare all 41 scans, both beams, the entire permitted onset range and the two bracketing integration counts. Use positive simultaneous reference power in the normalized matched statistic as a penalty. Remove the scan with maximum target contrast and rerank against all 80 control positions. The additional sweep maximizes over 81 slopes for the candidate and every control, in both beam assignments. It reuses the same samples. The representative header survey covers one scan per filterbank day and one subband in each tuning, not the entirety of the public telescope archive.
 
 The initial 16-block protocol was committed at ae63d40709f1548e72c42162c10baac77ffc63a2. The subsequent frequency extensions, secondary fits, pair checks and short-duration validation are exploratory. Each subset has its own sample manifest and per-scan scores. Reproduction starts with the dated code in this directory and the unchanged helper modules under 2026-12-13 and 2026-12-12 from repository revision 8e35d66682f3605607d52772c575ae3bd5a5b574. Use the same repository commit as the report when executing the complete recipe.
+
+## Supplement after the pair comparison
+
+Run the following last. The third-strip remainder flag restricts this supplement to blocks 9 through 11. The original pair controls retain their original scope.
+
+```bash
+for script in observe rank labels; do
+    python "$d/$script.py" "$w" --third --remainder
+done
+python "$d/independent.py" "$w" --third --remainder --pilot
+python "$d/inventory.py"
+```

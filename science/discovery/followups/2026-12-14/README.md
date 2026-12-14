@@ -32,7 +32,7 @@ Beide Werte überschritten bei freier Anpassung knapp die Schwelle 5,359. Hält 
 | Zweiter Abschnitt, weitere 23 Blöcke | 736 | 171 | 181 | [CSV](next/remainder/events.csv) |
 | Dritter Abschnitt, neun vollständige Blöcke | 288 | 76 | 72 | [CSV](third/events.csv) |
 
-Für den nächsten Lauf bleiben im dritten Abschnitt die Blöcke 9 bis 63. Der Archivabruf verlangsamte sich. Nur vollständige Folgen gingen in den Vergleich ein. [Stand je Scan und Block](third/coverage.json)
+**Nachtrag nach Abschluss des Paarvergleichs.** Die teilweise geladenen Blöcke 9, 10 und 11 ließen sich durch erneute Archivabrufe vervollständigen. Sie liefern weitere 96 Fenster mit 25 Ziel- und 24 Referenzüberschreitungen in jeweils 288 Messungen. Bei der Prüfung mit unveränderter Drift und Dauer ergaben sich 0 Wiederholungen über der Schwelle im Ziel. Damit umfasst der Lauf insgesamt **4.480 Fenster** mit 1.121 Ziel- und 1.091 Referenzüberschreitungen in jeweils 13.440 Messungen. Bei 54 Zielereignissen fehlt mindestens eine vollständige Driftvorhersage. Die oben beschriebenen Paarvergleiche und Verschiebungen beziehen sich auf die ersten 4.384 Fenster. Die nächste Suche beginnt im dritten Abschnitt bei Block 12. [Nachtrag](third/remainder/events.csv) · [Gegenproben](third/remainder/recurrence.csv) · [Vorheriger Stand je Scan](third/coverage.json)
 
 Der zusätzliche Filter prüft Signale von einer bis drei Integrationen. In 320 weiteren Fenstern fand er bei der höheren simulierten Stärke 302 von 320 künstlichen Sechs-Sekunden-Signalen, das bisherige Verfahren 152. Der Vorteil lag bei 46,9 Prozentpunkten, mit einem Intervall von 41,6 bis 51,9 Punkten beim erneuten Ziehen ganzer Blöcke. Gleichzeitig stiegen die Überschreitungen in den Referenzdaten von 36 auf 38 von 640. Die Tests beruhen auf derselben Beobachtungsnacht. Für eine einzige Integration lässt sich die Driftrichtung nicht bestimmen. Der Filter eignet sich als Ergänzung. [Erster Versuch](short-summary.json) · [Weitere Frequenzen](next/short-summary.json) · [Unsicherheit](next/uncertainty.json) · [Testsignale](next/short-injections.csv)
 
@@ -72,3 +72,17 @@ Die stärkste Zielspur im ersten Abschnitt liegt bei **7.261,174830 MHz** in Sca
 Das Allen Telescope Array erfasste am 8. Juli 2025 dieselbe Empfangsfrequenz in 41 Messungen mit zwei gleichzeitigen Blickrichtungen. Bei 7.261,174830 MHz und der in Green Bank angepassten Drift erreichte die Zielrichtung nach Abzug positiver Referenzwerte Rang **52 von 81** gegenüber benachbarten Frequenzen. In 2 von 41 Einzelmessungen lag sie unter den besten vier. Bei vertauschten Richtungen ergab sich insgesamt Rang 78. Eine unabhängige Bestätigung fehlt. Die Beobachtungen liegen Monate auseinander. Wir haben hier eine feste Empfangsfrequenz geprüft, die Bewegung einer möglichen Quelle kann die erwartete Frequenz verschieben.
 
 [41 Messpaare](ata-scans.csv) · [Vergleichswerte](ata-events.csv) · [Ergebnis](ata-summary.json) · [Originaldateien und Prüfsummen](ata-samples.json)
+
+## Alle Gegenproben am Allen Telescope Array
+
+Je Zeile wurde der stärkste Kontrast gegen 80 benachbarte Positionen mit denselben Suchparametern verglichen. Ein kleiner Rang ist auffälliger. Die Gegenproben verwenden mehrfach dieselben Messzeiten am 8. Juli 2025. Diese Zeilen zählen deshalb keine unabhängigen Beobachtungstage.
+
+| Empfangsfrequenz (MHz) | Messpaare | Zielrang | Rang bei vertauschten Strahlen | Unter den besten vier | Messwerte |
+|---|---:|---:|---:|---:|---|
+| 7.255,237403 | 41 | 3 | 73 | 4 | [Paar](next/pair/ata-scans.csv) |
+| 7.261,174830 | 41 | 52 | 78 | 2 | [Erster Abschnitt](ata-scans.csv) |
+| 7.149,887667 | 6 | 73 | 73 | 0 | [Erweiterung](extension/ata-scans.csv) |
+| 7.264,004226 | 41 | 55 | 69 | 2 | [Zweiter Abschnitt](next/ata-scans.csv) |
+| 7.184,875657 | 41 | 70 | 38 | 0 | [Rest des zweiten Abschnitts](next/remainder/ata-scans.csv) |
+| 7.313,695703 | 41 | 27 | 25 | 3 | [Dritter Abschnitt](third/ata-scans.csv) |
+| 7.287,403095 | 6 | 46 | 20 | 0 | [Nachtrag](third/remainder/ata-scans.csv) |

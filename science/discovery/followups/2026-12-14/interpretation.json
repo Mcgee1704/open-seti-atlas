@@ -7,36 +7,67 @@
   "priority_basis": "relative follow-up value, not origin probability",
   "priority": [
     {
-      "candidate_ids": ["GBT-61027-blc26-0047-C26-b20-f48128", "GBT-61027-blc26-0049-C26-b20-f48128"],
+      "candidate_ids": [
+        "GBT-61027-blc26-0047-C26-b20-f48128",
+        "GBT-61027-blc26-0049-C26-b20-f48128"
+      ],
       "priority": 1,
       "received_mhz": 7255.237403,
       "class": "exploratory_pair",
-      "evidence": ["next/pair-profile.json", "next/pair-support.csv", "next/pair-recorder.csv", "pairs.json", "rotations.json"],
-      "against": ["next/pair-doppler.json", "next/pair-prediction.csv", "next/pair/robustness.json", "next/pair/all-slopes.json"],
+      "evidence": [
+        "next/pair-profile.json",
+        "next/pair-support.csv",
+        "next/pair-recorder.csv",
+        "pairs.json",
+        "rotations.json"
+      ],
+      "against": [
+        "next/pair-doppler.json",
+        "next/pair-prediction.csv",
+        "next/pair/robustness.json",
+        "next/pair/all-slopes.json"
+      ],
       "interpretation": "Two independently optimized short peaks in the same receiver bin. The durations and slopes differ. Fixed-template repeats stay below threshold. A constant emitted frequency following 3I predicts a substantial shift absent from the fitted pair. The favorable ATA rank depends on one scan and the slope constraint.",
       "next_test": "Freeze the received frequency and both slope-duration pairs for another epoch with simultaneous off-target beams. Test the separate ephemeris prediction and inspect terrestrial interference logs.",
       "modulation": null,
       "message_decoded": false
     },
     {
-      "candidate_ids": ["GBT-61027-blc26-0045-C26-b44-f65536"],
+      "candidate_ids": [
+        "GBT-61027-blc26-0045-C26-b44-f65536"
+      ],
       "priority": 2,
       "received_mhz": 7184.875657,
       "class": "isolated_zero_drift_peak",
-      "evidence": ["next/remainder/selection.json", "next/remainder/recurrence.csv"],
-      "interpretation": "Strong single maximum with no repeat, also compatible with stationary interference.",
+      "evidence": [
+        "next/remainder/selection.json",
+        "next/remainder/recurrence.csv",
+        "next/remainder/ata-summary.json"
+      ],
+      "interpretation": "Strong single maximum with no repeat, also compatible with stationary interference. ATA rank 70 of 81 across 41 pairs.",
       "next_test": "Check persistent carriers at the same topocentric frequency in unrelated observations and alternative recorder tunings."
     },
     {
-      "candidate_ids": ["GBT-61027-blc26-0047-C26-b0-f96256"],
+      "candidate_ids": [
+        "GBT-61027-blc26-0047-C26-b0-f96256"
+      ],
       "priority": 3,
       "received_mhz": 7313.695703,
       "class": "possible_background_line",
-      "evidence": ["third/median-lines.csv", "third/ata-summary.json"],
+      "evidence": [
+        "third/median-lines.csv",
+        "third/ata-summary.json"
+      ],
       "interpretation": "A prominent median line in a reference and an unexceptional second-telescope rank weaken attribution to the target.",
       "next_test": "Check the receiver edge in neighboring tunings and other sky fields."
     }
   ],
-  "limitations": ["post_selection","shared_telescope_epoch","finite_frequency_resolution","incomplete_continuous_drift_coverage","no_raw_voltage_phase"],
+  "limitations": [
+    "post_selection",
+    "shared_telescope_epoch",
+    "finite_frequency_resolution",
+    "incomplete_continuous_drift_coverage",
+    "no_raw_voltage_phase"
+  ],
   "method_decision": "Retain the one-to-three-row filter as a complementary detector. Single-row events cannot constrain a drift sign."
 }

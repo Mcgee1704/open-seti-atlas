@@ -53,6 +53,8 @@ if NEXT:
 
 if REMAINDER:
     survey.BLOCKS = tuple(b for b in survey.BLOCKS if b not in completed)
+    if THIRD:
+        survey.BLOCKS = survey.BLOCKS[:3]
 
 
 def download(url):

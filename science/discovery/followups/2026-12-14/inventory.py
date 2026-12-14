@@ -15,7 +15,7 @@ def rows(path):
         return list(csv.DictReader(fp))
 
 
-sets = [".", "extension", "next", "next/remainder", "third"]
+sets = [".", "extension", "next", "next/remainder", "third", "third/remainder"]
 results = {}
 ids = set()
 all_windows = set()
@@ -109,11 +109,13 @@ summary = dict(
             "repeated_reference_lines",
         )
     },
+    pair_screen_windows=4384,
+    supplemental_windows=96,
     ATA=ata,
     next_search=dict(
         scans=results["third"]["scans"],
         source="sources.json",
-        blocks=list(range(9, 64)),
+        blocks=list(range(12, 64)),
         fine_offsets=list(range(67584, 99329, 1024)),
         drift_hz_s=[-2, 2, 0.05],
         prior_snapshot="third/coverage.json",

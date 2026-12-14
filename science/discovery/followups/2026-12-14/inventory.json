@@ -131,18 +131,43 @@
       "rank_of_20": 18,
       "rank_of_8": 6,
       "selection": "GBT-61027-blc26-0047-C26-b0-f96256"
+    },
+    "third/remainder": {
+      "windows": 96,
+      "scans": [
+        "0045",
+        "0046",
+        "0047",
+        "0048",
+        "0049",
+        "0050"
+      ],
+      "center_mhz_range": [
+        7281.460762023926,
+        7287.408828735352
+      ],
+      "target_crossings": 25,
+      "control_crossings": 24,
+      "repeats": 0,
+      "incomplete_drift_target_tests": 3,
+      "repeated_reference_lines": 0,
+      "rank_of_20": 15,
+      "rank_of_8": 8,
+      "selection": "GBT-61027-blc26-0047-C26-b9-f69632"
     }
   },
-  "total_windows": 4384,
-  "origins_per_scan": 4489216,
+  "total_windows": 4480,
+  "origins_per_scan": 4587520,
   "threshold": 5.359151704977687,
   "counts": {
-    "target_crossings": 1096,
-    "control_crossings": 1067,
+    "target_crossings": 1121,
+    "control_crossings": 1091,
     "repeats": 0,
-    "incomplete_drift_target_tests": 51,
+    "incomplete_drift_target_tests": 54,
     "repeated_reference_lines": 11
   },
+  "pair_screen_windows": 4384,
+  "supplemental_windows": 96,
   "ATA": {
     ".": {
       "candidate": "GBT-61027-blc26-0045-C26-b18-f19456",
@@ -156,6 +181,20 @@
       "pairs": 6,
       "rank": 73,
       "reverse_rank": 73,
+      "top4": 0
+    },
+    "next": {
+      "candidate": "GBT-61027-blc26-0045-C26-b17-f56320",
+      "pairs": 41,
+      "rank": 55,
+      "reverse_rank": 69,
+      "top4": 2
+    },
+    "next/remainder": {
+      "candidate": "GBT-61027-blc26-0045-C26-b44-f65536",
+      "pairs": 41,
+      "rank": 70,
+      "reverse_rank": 38,
       "top4": 0
     },
     "third": {
@@ -184,9 +223,6 @@
     ],
     "source": "sources.json",
     "blocks": [
-      9,
-      10,
-      11,
       12,
       13,
       14,

@@ -40,7 +40,7 @@ if __name__ == "__main__":
         links.feed(fp.read().decode())
     scans = sorted(set(links.scans))
     assert len(scans) == 41
-    if EXTRA:
+    if EXTRA or "--pilot" in sys.argv:
         scans = scans[::8]
     jobs = [
         (day, s, i, key, f, f"LoB.C{band:04d}", cache) for s in scans for i in [0, 1]

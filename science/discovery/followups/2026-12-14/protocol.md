@@ -37,3 +37,9 @@ For the leading second-strip event (7264.004226 MHz, first 41 complete blocks) u
 Inspection of the strongest second-strip repeat contrast revealed two independent per-scan fits in C26-b20-f48128 with closely matching received frequency but different slopes and durations. This is post-selection. Freeze the 0049 frequency, duration and drift for a separate 41-pair ATA test before retrieving its powers. Compare all above-gate same-window peak pairs across all six GBT scans with a tolerance of one fine bin and 0.1 Hz/s. Also report frequency-only coincidences and results under all target/reference allocations. Do not infer a 0.017 Hz measurement precision from the fit arithmetic.
 
 The completed second-strip remainder has a higher single target score at 7184.875657 MHz with zero fitted drift. Before opening ATA measurements for that anchor, specify the same fixed-frequency 41-pair check. Zero fitted drift is also compatible with stationary interference.
+
+## Completion of partly downloaded blocks
+
+Freeze the 4,384-window comparison. Use the remaining acquisition budget to finish third-strip blocks 9, 10 and 11 separately. These were the only partially acquired blocks. Check all six pointings and fixed-template recurrence. This supplemental batch is outside the earlier pair search and its control rotations.
+
+For the supplementary 96 windows check the selected anchor at 7287.403095 MHz with the six scans at July indices 0, 8, 16, 24, 32, 40, using paired beams and the same controls. Reserve the other scans at this frequency for subsequent work.
