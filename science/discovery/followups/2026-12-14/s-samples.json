@@ -1,0 +1,794 @@
+[
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch27679",
+    "scan": "0029",
+    "role": "ON",
+    "previously_missing": false,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_21817_DIAG_3I_ATLAS_0029.rawspec.0000.h5",
+    "sha256": "6d14798a2dcb6d94a0e904cba7ec022c1f7904bb3edb52c8f7950babf10ebffb",
+    "fine_channel": 14921523,
+    "center_mhz": 1984.7745900973678,
+    "fits": {
+      "baseline": {
+        "score": 6.915083842813202,
+        "start_row": 10,
+        "duration_rows": 8,
+        "rate_hz_s": 0.0,
+        "offset_bin_at_scan_midpoint": -254
+      },
+      "expanded": {
+        "score": 7.318792297420835,
+        "start_row": 10,
+        "duration_rows": 12,
+        "rate_hz_s": 0.0,
+        "offset_bin_at_scan_midpoint": -254
+      },
+      "shape": {
+        "score": 7.461001047541515,
+        "start_row": 8,
+        "duration_rows": 12,
+        "rate_hz_s": 0.05,
+        "offset_bin_at_scan_midpoint": -255.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch28162",
+    "scan": "0029",
+    "role": "ON",
+    "previously_missing": false,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_21817_DIAG_3I_ATLAS_0029.rawspec.0000.h5",
+    "sha256": "f8376b9ae179475338968e6719d3682f8862605608214acb7b0d4c7e0926a250",
+    "fine_channel": 15416115,
+    "center_mhz": 1983.392716012895,
+    "fits": {
+      "baseline": {
+        "score": 4.983163323193179,
+        "start_row": 32,
+        "duration_rows": 8,
+        "rate_hz_s": -0.2,
+        "offset_bin_at_scan_midpoint": 288
+      },
+      "expanded": {
+        "score": 4.999965979279745,
+        "start_row": 1,
+        "duration_rows": 3,
+        "rate_hz_s": 0.05,
+        "offset_bin_at_scan_midpoint": 70
+      },
+      "shape": {
+        "score": 5.615462067496354,
+        "start_row": 5,
+        "duration_rows": 2,
+        "rate_hz_s": 1.85,
+        "offset_bin_at_scan_midpoint": 261.5
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch30783",
+    "scan": "0029",
+    "role": "ON",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_21817_DIAG_3I_ATLAS_0029.rawspec.0000.h5",
+    "sha256": "f716395c1df60caa71cf4106de3c342a1b098e9e2b1dd05cd0ef3edcc347d66d",
+    "fine_channel": 18100019,
+    "center_mhz": 1975.8939748629928,
+    "fits": {
+      "baseline": {
+        "score": 5.235444393008947,
+        "start_row": 4,
+        "duration_rows": 16,
+        "rate_hz_s": 1.45,
+        "offset_bin_at_scan_midpoint": -510
+      },
+      "expanded": {
+        "score": 5.359950525531239,
+        "start_row": 43,
+        "duration_rows": 6,
+        "rate_hz_s": 0.65,
+        "offset_bin_at_scan_midpoint": -367
+      },
+      "shape": {
+        "score": 4.915524413276374,
+        "start_row": 30,
+        "duration_rows": 4,
+        "rate_hz_s": 0.05,
+        "offset_bin_at_scan_midpoint": 330.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch31234",
+    "scan": "0029",
+    "role": "ON",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_21817_DIAG_3I_ATLAS_0029.rawspec.0000.h5",
+    "sha256": "9d7ce4d345ec37d5cf2d181d80f472c869078ff257463f94720e952281986d4f",
+    "fine_channel": 18561843,
+    "center_mhz": 1974.603653512895,
+    "fits": {
+      "baseline": {
+        "score": 5.058903169795712,
+        "start_row": 18,
+        "duration_rows": 8,
+        "rate_hz_s": 0.55,
+        "offset_bin_at_scan_midpoint": 39
+      },
+      "expanded": {
+        "score": 5.0903841726413726,
+        "start_row": 25,
+        "duration_rows": 6,
+        "rate_hz_s": -0.4,
+        "offset_bin_at_scan_midpoint": -468
+      },
+      "shape": {
+        "score": 5.1406543344327345,
+        "start_row": 18,
+        "duration_rows": 8,
+        "rate_hz_s": 0.55,
+        "offset_bin_at_scan_midpoint": 39.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch27679",
+    "scan": "0030",
+    "role": "OFF",
+    "previously_missing": false,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22134_DIAG_3I_ATLAS_OFF_0030.rawspec.0000.h5",
+    "sha256": "f838ab0911da0f642150c29f2cefcc5db1fa24138e5bb68206dd563996e17c52",
+    "fine_channel": 14921523,
+    "center_mhz": 1984.7745900973678,
+    "fits": {
+      "baseline": {
+        "score": 11.593746321832239,
+        "start_row": 4,
+        "duration_rows": 8,
+        "rate_hz_s": 0.0,
+        "offset_bin_at_scan_midpoint": -397
+      },
+      "expanded": {
+        "score": 11.593746321832239,
+        "start_row": 4,
+        "duration_rows": 8,
+        "rate_hz_s": 0.0,
+        "offset_bin_at_scan_midpoint": -397
+      },
+      "shape": {
+        "score": 11.782374301264412,
+        "start_row": 4,
+        "duration_rows": 8,
+        "rate_hz_s": -0.05,
+        "offset_bin_at_scan_midpoint": -395.5
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch28162",
+    "scan": "0030",
+    "role": "OFF",
+    "previously_missing": false,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22134_DIAG_3I_ATLAS_OFF_0030.rawspec.0000.h5",
+    "sha256": "7d59c0a0187b93a94bba2465eeada4a39056910ba8a312b51bf74ce148d3c287",
+    "fine_channel": 15416115,
+    "center_mhz": 1983.392716012895,
+    "fits": {
+      "baseline": {
+        "score": 4.8255818746984005,
+        "start_row": 12,
+        "duration_rows": 16,
+        "rate_hz_s": -1.55,
+        "offset_bin_at_scan_midpoint": 427
+      },
+      "expanded": {
+        "score": 4.8255818746984005,
+        "start_row": 12,
+        "duration_rows": 16,
+        "rate_hz_s": -1.55,
+        "offset_bin_at_scan_midpoint": 427
+      },
+      "shape": {
+        "score": 4.93484136176828,
+        "start_row": 40,
+        "duration_rows": 8,
+        "rate_hz_s": -0.6,
+        "offset_bin_at_scan_midpoint": -126.5
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch30783",
+    "scan": "0030",
+    "role": "OFF",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22134_DIAG_3I_ATLAS_OFF_0030.rawspec.0000.h5",
+    "sha256": "ca039430a513bb6d389e4ef07dca93b9d167f5931a81766ff95fc0af460c9b6b",
+    "fine_channel": 18100019,
+    "center_mhz": 1975.8939748629928,
+    "fits": {
+      "baseline": {
+        "score": 4.648209452629089,
+        "start_row": 45,
+        "duration_rows": 4,
+        "rate_hz_s": -1.75,
+        "offset_bin_at_scan_midpoint": 7
+      },
+      "expanded": {
+        "score": 4.734100497329083,
+        "start_row": 43,
+        "duration_rows": 6,
+        "rate_hz_s": -1.65,
+        "offset_bin_at_scan_midpoint": 12
+      },
+      "shape": {
+        "score": 4.970236657200492,
+        "start_row": 13,
+        "duration_rows": 8,
+        "rate_hz_s": -0.65,
+        "offset_bin_at_scan_midpoint": -327.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch31234",
+    "scan": "0030",
+    "role": "OFF",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22134_DIAG_3I_ATLAS_OFF_0030.rawspec.0000.h5",
+    "sha256": "5387ea190a9c946e3f51b887471be40a17db75db6b67572b291088f1a1e19358",
+    "fine_channel": 18561843,
+    "center_mhz": 1974.603653512895,
+    "fits": {
+      "baseline": {
+        "score": 4.740658223628998,
+        "start_row": 42,
+        "duration_rows": 4,
+        "rate_hz_s": -0.7,
+        "offset_bin_at_scan_midpoint": 369
+      },
+      "expanded": {
+        "score": 4.740658223628998,
+        "start_row": 42,
+        "duration_rows": 4,
+        "rate_hz_s": -0.7,
+        "offset_bin_at_scan_midpoint": 369
+      },
+      "shape": {
+        "score": 5.095335179984537,
+        "start_row": 31,
+        "duration_rows": 6,
+        "rate_hz_s": 0.5,
+        "offset_bin_at_scan_midpoint": -318.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch27679",
+    "scan": "0031",
+    "role": "ON",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22452_DIAG_3I_ATLAS_0031.rawspec.0000.h5",
+    "sha256": "23d229e8e82f0369499dd1cc6193f51226d63939d517464454294855eaa5f9a3",
+    "fine_channel": 14921523,
+    "center_mhz": 1984.7745900973678,
+    "fits": {
+      "baseline": {
+        "score": 6.920175313949585,
+        "start_row": 33,
+        "duration_rows": 4,
+        "rate_hz_s": -0.05,
+        "offset_bin_at_scan_midpoint": 389
+      },
+      "expanded": {
+        "score": 6.920175313949585,
+        "start_row": 33,
+        "duration_rows": 4,
+        "rate_hz_s": -0.05,
+        "offset_bin_at_scan_midpoint": 389
+      },
+      "shape": {
+        "score": 6.920175313949585,
+        "start_row": 33,
+        "duration_rows": 4,
+        "rate_hz_s": 0.0,
+        "offset_bin_at_scan_midpoint": 390.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch28162",
+    "scan": "0031",
+    "role": "ON",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22452_DIAG_3I_ATLAS_0031.rawspec.0000.h5",
+    "sha256": "f6f3d8c2be83a89e8542782876ca626d70d7ca8fe709cc54a82a21ee71dd472e",
+    "fine_channel": 15416115,
+    "center_mhz": 1983.392716012895,
+    "fits": {
+      "baseline": {
+        "score": 5.090248792557627,
+        "start_row": 4,
+        "duration_rows": 8,
+        "rate_hz_s": 0.0,
+        "offset_bin_at_scan_midpoint": 275
+      },
+      "expanded": {
+        "score": 5.090248792557627,
+        "start_row": 4,
+        "duration_rows": 8,
+        "rate_hz_s": 0.0,
+        "offset_bin_at_scan_midpoint": 275
+      },
+      "shape": {
+        "score": 5.834059043679287,
+        "start_row": 29,
+        "duration_rows": 2,
+        "rate_hz_s": 2.0,
+        "offset_bin_at_scan_midpoint": -87.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch30783",
+    "scan": "0031",
+    "role": "ON",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22452_DIAG_3I_ATLAS_0031.rawspec.0000.h5",
+    "sha256": "a9fbc9cc00bd16a9fe85bee9bd8a62ca382c19681a2d969c28c258d69803662e",
+    "fine_channel": 18100019,
+    "center_mhz": 1975.8939748629928,
+    "fits": {
+      "baseline": {
+        "score": 4.685464449226856,
+        "start_row": 23,
+        "duration_rows": 16,
+        "rate_hz_s": -1.8,
+        "offset_bin_at_scan_midpoint": 393
+      },
+      "expanded": {
+        "score": 4.685464449226856,
+        "start_row": 23,
+        "duration_rows": 16,
+        "rate_hz_s": -1.8,
+        "offset_bin_at_scan_midpoint": 393
+      },
+      "shape": {
+        "score": 4.850890362903024,
+        "start_row": 5,
+        "duration_rows": 16,
+        "rate_hz_s": -0.75,
+        "offset_bin_at_scan_midpoint": 411.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch31234",
+    "scan": "0031",
+    "role": "ON",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22452_DIAG_3I_ATLAS_0031.rawspec.0000.h5",
+    "sha256": "1ac9e65ad8135db09fc1b96df4a14ae488bedae11b9c23eaac76010157f8a4cf",
+    "fine_channel": 18561843,
+    "center_mhz": 1974.603653512895,
+    "fits": {
+      "baseline": {
+        "score": 4.854636576026678,
+        "start_row": 26,
+        "duration_rows": 16,
+        "rate_hz_s": -1.9,
+        "offset_bin_at_scan_midpoint": 486
+      },
+      "expanded": {
+        "score": 4.854636576026678,
+        "start_row": 26,
+        "duration_rows": 16,
+        "rate_hz_s": -1.9,
+        "offset_bin_at_scan_midpoint": 486
+      },
+      "shape": {
+        "score": 4.882993716180027,
+        "start_row": 43,
+        "duration_rows": 6,
+        "rate_hz_s": 0.05,
+        "offset_bin_at_scan_midpoint": -123.5
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch27679",
+    "scan": "0032",
+    "role": "OFF",
+    "previously_missing": false,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22769_DIAG_3I_ATLAS_OFF_0032.rawspec.0000.h5",
+    "sha256": "d9bb4a8f7eabadaab3326dbfe69281d10e5e8f0468ef998c8a3ba8f6ce23057c",
+    "fine_channel": 14921523,
+    "center_mhz": 1984.7745900973678,
+    "fits": {
+      "baseline": {
+        "score": 5.000627143828184,
+        "start_row": 11,
+        "duration_rows": 8,
+        "rate_hz_s": -0.1,
+        "offset_bin_at_scan_midpoint": 428
+      },
+      "expanded": {
+        "score": 5.002704959491083,
+        "start_row": 15,
+        "duration_rows": 3,
+        "rate_hz_s": -0.15,
+        "offset_bin_at_scan_midpoint": -288
+      },
+      "shape": {
+        "score": 5.576629617251512,
+        "start_row": 15,
+        "duration_rows": 3,
+        "rate_hz_s": -0.2,
+        "offset_bin_at_scan_midpoint": -287.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch28162",
+    "scan": "0032",
+    "role": "OFF",
+    "previously_missing": false,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22769_DIAG_3I_ATLAS_OFF_0032.rawspec.0000.h5",
+    "sha256": "ef95626e4695a5ee20ba085394b080cc2238ed01a58abbc2b509f5cb27c3f89a",
+    "fine_channel": 15416115,
+    "center_mhz": 1983.392716012895,
+    "fits": {
+      "baseline": {
+        "score": 5.139865078032017,
+        "start_row": 20,
+        "duration_rows": 16,
+        "rate_hz_s": -0.65,
+        "offset_bin_at_scan_midpoint": 151
+      },
+      "expanded": {
+        "score": 5.139865078032017,
+        "start_row": 20,
+        "duration_rows": 16,
+        "rate_hz_s": -0.65,
+        "offset_bin_at_scan_midpoint": 151
+      },
+      "shape": {
+        "score": 5.274842920156229,
+        "start_row": 20,
+        "duration_rows": 16,
+        "rate_hz_s": -0.7,
+        "offset_bin_at_scan_midpoint": 150.5
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch30783",
+    "scan": "0032",
+    "role": "OFF",
+    "previously_missing": false,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22769_DIAG_3I_ATLAS_OFF_0032.rawspec.0000.h5",
+    "sha256": "5b55ad56b8715c2140cdf71526e34ee181c30bd8163ab5a8438eb077967dd827",
+    "fine_channel": 18100019,
+    "center_mhz": 1975.8939748629928,
+    "fits": {
+      "baseline": {
+        "score": 4.793234534561634,
+        "start_row": 30,
+        "duration_rows": 16,
+        "rate_hz_s": 2.0,
+        "offset_bin_at_scan_midpoint": 157
+      },
+      "expanded": {
+        "score": 4.854252540460912,
+        "start_row": 37,
+        "duration_rows": 12,
+        "rate_hz_s": -0.4,
+        "offset_bin_at_scan_midpoint": -491
+      },
+      "shape": {
+        "score": 4.949507576103738,
+        "start_row": 29,
+        "duration_rows": 4,
+        "rate_hz_s": -1.0,
+        "offset_bin_at_scan_midpoint": -60.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch31234",
+    "scan": "0032",
+    "role": "OFF",
+    "previously_missing": false,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22769_DIAG_3I_ATLAS_OFF_0032.rawspec.0000.h5",
+    "sha256": "0433e87fe670c13a4ebb9c37a7c1f8d70b88c310918db7aa15405b754c1b4e6e",
+    "fine_channel": 18561843,
+    "center_mhz": 1974.603653512895,
+    "fits": {
+      "baseline": {
+        "score": 4.938452899456024,
+        "start_row": 27,
+        "duration_rows": 4,
+        "rate_hz_s": 1.2,
+        "offset_bin_at_scan_midpoint": 501
+      },
+      "expanded": {
+        "score": 4.938452899456024,
+        "start_row": 27,
+        "duration_rows": 4,
+        "rate_hz_s": 1.2,
+        "offset_bin_at_scan_midpoint": 501
+      },
+      "shape": {
+        "score": 4.929628125200159,
+        "start_row": 3,
+        "duration_rows": 4,
+        "rate_hz_s": 0.25,
+        "offset_bin_at_scan_midpoint": -291.5
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch27679",
+    "scan": "0033",
+    "role": "ON",
+    "previously_missing": false,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_23086_DIAG_3I_ATLAS_0033.rawspec.0000.h5",
+    "sha256": "c158632b02bd05d7d27d564af8fec14b19fedc8195bdccbf5db7afdf13b0ce76",
+    "fine_channel": 14921523,
+    "center_mhz": 1984.7745900973678,
+    "fits": {
+      "baseline": {
+        "score": 8.725901694191023,
+        "start_row": 18,
+        "duration_rows": 8,
+        "rate_hz_s": 0.0,
+        "offset_bin_at_scan_midpoint": 426
+      },
+      "expanded": {
+        "score": 8.725901694191023,
+        "start_row": 18,
+        "duration_rows": 8,
+        "rate_hz_s": 0.0,
+        "offset_bin_at_scan_midpoint": 426
+      },
+      "shape": {
+        "score": 8.725901694191023,
+        "start_row": 18,
+        "duration_rows": 8,
+        "rate_hz_s": 0.0,
+        "offset_bin_at_scan_midpoint": 426.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch28162",
+    "scan": "0033",
+    "role": "ON",
+    "previously_missing": false,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_23086_DIAG_3I_ATLAS_0033.rawspec.0000.h5",
+    "sha256": "eaf394105e179f1cf29fc392936ba338c8504ca3796475ec6672fb08fa3c93f6",
+    "fine_channel": 15416115,
+    "center_mhz": 1983.392716012895,
+    "fits": {
+      "baseline": {
+        "score": 5.101545929908752,
+        "start_row": 6,
+        "duration_rows": 4,
+        "rate_hz_s": 1.2,
+        "offset_bin_at_scan_midpoint": 163
+      },
+      "expanded": {
+        "score": 5.101545929908752,
+        "start_row": 6,
+        "duration_rows": 4,
+        "rate_hz_s": 1.2,
+        "offset_bin_at_scan_midpoint": 163
+      },
+      "shape": {
+        "score": 4.79112265499477,
+        "start_row": 22,
+        "duration_rows": 8,
+        "rate_hz_s": -0.8,
+        "offset_bin_at_scan_midpoint": -99.5
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch30783",
+    "scan": "0033",
+    "role": "ON",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_23086_DIAG_3I_ATLAS_0033.rawspec.0000.h5",
+    "sha256": "286cade5a90d0539ba794274362ad0c7f1f0c9fa0ad14e7d7e5fcfe5f542a40f",
+    "fine_channel": 18100019,
+    "center_mhz": 1975.8939748629928,
+    "fits": {
+      "baseline": {
+        "score": 4.785973131656647,
+        "start_row": 35,
+        "duration_rows": 4,
+        "rate_hz_s": -1.6,
+        "offset_bin_at_scan_midpoint": 158
+      },
+      "expanded": {
+        "score": 4.785973131656647,
+        "start_row": 35,
+        "duration_rows": 4,
+        "rate_hz_s": -1.6,
+        "offset_bin_at_scan_midpoint": 158
+      },
+      "shape": {
+        "score": 4.709881870323237,
+        "start_row": 15,
+        "duration_rows": 6,
+        "rate_hz_s": 0.15,
+        "offset_bin_at_scan_midpoint": 293.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch31234",
+    "scan": "0033",
+    "role": "ON",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_23086_DIAG_3I_ATLAS_0033.rawspec.0000.h5",
+    "sha256": "f638df788bbb47526c805c6298c214a7f3a451fc5da32012048a48bc36f50860",
+    "fine_channel": 18561843,
+    "center_mhz": 1974.603653512895,
+    "fits": {
+      "baseline": {
+        "score": 5.135874167990096,
+        "start_row": 13,
+        "duration_rows": 8,
+        "rate_hz_s": 0.65,
+        "offset_bin_at_scan_midpoint": 311
+      },
+      "expanded": {
+        "score": 5.135874167990096,
+        "start_row": 13,
+        "duration_rows": 8,
+        "rate_hz_s": 0.65,
+        "offset_bin_at_scan_midpoint": 311
+      },
+      "shape": {
+        "score": 4.992811032901283,
+        "start_row": 13,
+        "duration_rows": 6,
+        "rate_hz_s": 0.8,
+        "offset_bin_at_scan_midpoint": -235.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch27679",
+    "scan": "0034",
+    "role": "OFF",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_23403_DIAG_3I_ATLAS_OFF_0034.rawspec.0000.h5",
+    "sha256": "163aaecc26843fb73402218f456a97267001077d6790c81713b42203201e3dea",
+    "fine_channel": 14921523,
+    "center_mhz": 1984.7745900973678,
+    "fits": {
+      "baseline": {
+        "score": 6.324040842321712,
+        "start_row": 14,
+        "duration_rows": 8,
+        "rate_hz_s": -0.05,
+        "offset_bin_at_scan_midpoint": -289
+      },
+      "expanded": {
+        "score": 6.324040842321712,
+        "start_row": 14,
+        "duration_rows": 8,
+        "rate_hz_s": -0.05,
+        "offset_bin_at_scan_midpoint": -289
+      },
+      "shape": {
+        "score": 6.4113561289000565,
+        "start_row": 15,
+        "duration_rows": 4,
+        "rate_hz_s": -0.05,
+        "offset_bin_at_scan_midpoint": -289.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch28162",
+    "scan": "0034",
+    "role": "OFF",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_23403_DIAG_3I_ATLAS_OFF_0034.rawspec.0000.h5",
+    "sha256": "8d357499e4948f01b63699f3d39e3e0abc411edefc87ab1ba543c79c5bd47b50",
+    "fine_channel": 15416115,
+    "center_mhz": 1983.392716012895,
+    "fits": {
+      "baseline": {
+        "score": 5.151190891184697,
+        "start_row": 9,
+        "duration_rows": 8,
+        "rate_hz_s": 0.4,
+        "offset_bin_at_scan_midpoint": -243
+      },
+      "expanded": {
+        "score": 5.151190891184697,
+        "start_row": 9,
+        "duration_rows": 8,
+        "rate_hz_s": 0.4,
+        "offset_bin_at_scan_midpoint": -243
+      },
+      "shape": {
+        "score": 4.994718544303346,
+        "start_row": 22,
+        "duration_rows": 8,
+        "rate_hz_s": -0.45,
+        "offset_bin_at_scan_midpoint": -73.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch30783",
+    "scan": "0034",
+    "role": "OFF",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_23403_DIAG_3I_ATLAS_OFF_0034.rawspec.0000.h5",
+    "sha256": "e9b98f3aedb95e3e1ec2a76876ccb8e5545a53f627eb994b10e97c97a4247bfa",
+    "fine_channel": 18100019,
+    "center_mhz": 1975.8939748629928,
+    "fits": {
+      "baseline": {
+        "score": 4.818283017724752,
+        "start_row": 2,
+        "duration_rows": 16,
+        "rate_hz_s": 0.4,
+        "offset_bin_at_scan_midpoint": -436
+      },
+      "expanded": {
+        "score": 4.818283017724752,
+        "start_row": 2,
+        "duration_rows": 16,
+        "rate_hz_s": 0.4,
+        "offset_bin_at_scan_midpoint": -436
+      },
+      "shape": {
+        "score": 4.904984792160953,
+        "start_row": 22,
+        "duration_rows": 3,
+        "rate_hz_s": 0.55,
+        "offset_bin_at_scan_midpoint": -14.0
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc21-0013-0002-ch31234",
+    "scan": "0034",
+    "role": "OFF",
+    "previously_missing": true,
+    "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_23403_DIAG_3I_ATLAS_OFF_0034.rawspec.0000.h5",
+    "sha256": "c510a15586557b66c2524e6ae4b8c365c76714c7624e79b11b3871a5042a62af",
+    "fine_channel": 18561843,
+    "center_mhz": 1974.603653512895,
+    "fits": {
+      "baseline": {
+        "score": 4.936475068330765,
+        "start_row": 11,
+        "duration_rows": 16,
+        "rate_hz_s": -0.2,
+        "offset_bin_at_scan_midpoint": -292
+      },
+      "expanded": {
+        "score": 5.089768462200274,
+        "start_row": 15,
+        "duration_rows": 12,
+        "rate_hz_s": -0.2,
+        "offset_bin_at_scan_midpoint": -292
+      },
+      "shape": {
+        "score": 4.9617607880659405,
+        "start_row": 15,
+        "duration_rows": 12,
+        "rate_hz_s": -0.2,
+        "offset_bin_at_scan_midpoint": -292.0
+      }
+    }
+  }
+]
