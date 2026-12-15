@@ -1,0 +1,24 @@
+{
+  "short": {
+    "threshold": 5.169003726374547,
+    "calibration": 512,
+    "controls": 1024,
+    "crossings": 64,
+    "trials_per_level": 512,
+    "recovered": {
+      "8": 22,
+      "16": 483
+    }
+  },
+  "pulse": {
+    "threshold": 6.47035222105665,
+    "calibration": 512,
+    "controls": 1024,
+    "crossings": 53,
+    "trials_per_level": 512,
+    "recovered": {
+      "8": 75,
+      "16": 491
+    }
+  }
+}

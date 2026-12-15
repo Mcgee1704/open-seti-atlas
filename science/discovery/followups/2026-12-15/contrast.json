@@ -1,0 +1,30 @@
+{
+  "all": {
+    "n": 41,
+    "positive": 19,
+    "median": -0.027280092289887037,
+    "rank": 47,
+    "reverse_rank": 35
+  },
+  "first20": {
+    "n": 20,
+    "positive": 10,
+    "median": -0.0022489653249475605,
+    "rank": 44,
+    "reverse_rank": 38
+  },
+  "last21": {
+    "n": 21,
+    "positive": 9,
+    "median": -0.051315376520338685,
+    "rank": 43,
+    "reverse_rank": 39
+  },
+  "drop_peak": {
+    "n": 40,
+    "positive": 18,
+    "median": -0.03788766468553412,
+    "rank": 50,
+    "reverse_rank": 32
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "0045-C26-b9-f133120": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_26882_DIAG_3I_ATLAS_0045.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10156022031,
+      "etag": "\"69443f00-25d58990f\"",
+      "tstart": 61027.31113425926,
+      "tsamp": 6.084537002666661,
+      "fch1": 7313.96484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "C26-b9-f133120": {
+        "sha256": "753e508f2f66e25ccd5947a6bf4bfc76164aa1c71f544b8fea03197100c23d6e",
+        "frequency_mhz": 7287.225723266602
+      }
+    }
+  },
+  "0046-C26-b9-f133120": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_27200_DIAG_3I_ATLAS_OFF_0046.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10154301541,
+      "etag": "\"69443ffa-25d3e5865\"",
+      "tstart": 61027.31481481482,
+      "tsamp": 6.084537002666661,
+      "fch1": 7313.96484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "C26-b9-f133120": {
+        "sha256": "d560b44d57ceb3c735feee780f99013af021546cdbc351e9d2429178305b8cb6",
+        "frequency_mhz": 7287.225723266602
+      }
+    }
+  }
+}

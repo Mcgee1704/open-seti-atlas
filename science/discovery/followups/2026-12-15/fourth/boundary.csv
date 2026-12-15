@@ -1,0 +1,3 @@
+candidate_id,scan,role,window_id,predicted_mhz,above,score,start_row,adjustment_bin,valid_trials
+GBT-61027-blc26-0049-C26-b9-f132096,0045,ON,C26-b9-f133120,7287.225233214782,False,2.1333125782145683,29,0,240
+GBT-61027-blc26-0049-C26-b9-f132096,0046,OFF,C26-b9-f133120,7287.2258692147825,False,2.9549381860695,7,-2,240
