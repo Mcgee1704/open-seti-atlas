@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="477" viewBox="0 0 1000 477" role="img" aria-labelledby="title description">
+<title id="title">Target-only cases in the top third of a simulated review queue</title>
+<desc id="description">Comparison of the trained ranker and the difference between maximum target and reference scores. Each strength has 136 target-only injections.</desc>
+<rect width="1000" height="477" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="34" y="40" text-anchor="start" font-size="25" font-weight="700" fill="#142f4a">Target-only injections in the first third of the review queue</text>
+<text x="35" y="69" text-anchor="start" font-size="15" font-weight="400" fill="#142f4a">Held-out frequency blocks 47–63   /   544 target-only cases   /   544 review slots among 1,632 cases</text>
+<text x="35" y="111" text-anchor="start" font-size="15" font-weight="700" fill="#142f4a">Amplitude</text>
+<text x="764" y="111" text-anchor="middle" font-size="15" font-weight="700" fill="#17589c">Ranker</text>
+<text x="902" y="111" text-anchor="middle" font-size="15" font-weight="700" fill="#a54516">Max ON − max OFF</text>
+<text x="165" y="111" text-anchor="middle" font-size="14" font-weight="400" fill="#142f4a">0%</text>
+<path d="M165 125 L165 380" stroke="#d7e1eb" stroke-width="1"/>
+<text x="297" y="111" text-anchor="middle" font-size="14" font-weight="400" fill="#142f4a">25%</text>
+<path d="M297 125 L297 380" stroke="#d7e1eb" stroke-width="1"/>
+<text x="429" y="111" text-anchor="middle" font-size="14" font-weight="400" fill="#142f4a">50%</text>
+<path d="M429 125 L429 380" stroke="#d7e1eb" stroke-width="1"/>
+<text x="561" y="111" text-anchor="middle" font-size="14" font-weight="400" fill="#142f4a">75%</text>
+<path d="M561 125 L561 380" stroke="#d7e1eb" stroke-width="1"/>
+<text x="693" y="111" text-anchor="middle" font-size="14" font-weight="400" fill="#142f4a">100%</text>
+<path d="M693 125 L693 380" stroke="#d7e1eb" stroke-width="1"/>
+<text x="35" y="158" text-anchor="start" font-size="16" font-weight="400" fill="#142f4a">2 × scale</text>
+<path d="M300.77836134453787 152 L238.76470588235293 152" stroke="#b3c2d0" stroke-width="4"/>
+<rect x="231.26470588235293" y="144.5" width="15" height="15" fill="#a54516"/>
+<circle cx="300.77836134453787" cy="152" r="5.6" fill="#17589c" stroke="white" stroke-width="1.5"/>
+<text x="764" y="158" text-anchor="middle" font-size="17" font-weight="700" fill="#17589c">25.7%</text>
+<text x="902" y="158" text-anchor="middle" font-size="17" font-weight="700" fill="#a54516">14.0%</text>
+<text x="35" y="210" text-anchor="start" font-size="16" font-weight="400" fill="#142f4a">4 × scale</text>
+<path d="M509.35084033613447 204 L479.4705882352941 204" stroke="#b3c2d0" stroke-width="4"/>
+<rect x="471.9705882352941" y="196.5" width="15" height="15" fill="#a54516"/>
+<circle cx="509.35084033613447" cy="204" r="5.6" fill="#17589c" stroke="white" stroke-width="1.5"/>
+<text x="764" y="210" text-anchor="middle" font-size="17" font-weight="700" fill="#17589c">65.2%</text>
+<text x="902" y="210" text-anchor="middle" font-size="17" font-weight="700" fill="#a54516">59.6%</text>
+<text x="35" y="262" text-anchor="start" font-size="16" font-weight="400" fill="#142f4a">6 × scale</text>
+<path d="M648.2142857142858 256 L630.8823529411765 256" stroke="#b3c2d0" stroke-width="4"/>
+<rect x="623.3823529411765" y="248.5" width="15" height="15" fill="#a54516"/>
+<circle cx="648.2142857142858" cy="256" r="5.6" fill="#17589c" stroke="white" stroke-width="1.5"/>
+<text x="764" y="262" text-anchor="middle" font-size="17" font-weight="700" fill="#17589c">91.5%</text>
+<text x="902" y="262" text-anchor="middle" font-size="17" font-weight="700" fill="#a54516">88.2%</text>
+<text x="35" y="314" text-anchor="start" font-size="16" font-weight="400" fill="#142f4a">10 × scale</text>
+<path d="M693.0 308 L693.0 308" stroke="#b3c2d0" stroke-width="4"/>
+<rect x="685.5" y="300.5" width="15" height="15" fill="#a54516"/>
+<circle cx="693.0" cy="308" r="5.6" fill="#17589c" stroke="white" stroke-width="1.5"/>
+<text x="764" y="314" text-anchor="middle" font-size="17" font-weight="700" fill="#17589c">100.0%</text>
+<text x="902" y="314" text-anchor="middle" font-size="17" font-weight="700" fill="#a54516">100.0%</text>
+<path d="M34 334 L970 334" stroke="#9bafbf" stroke-width="1"/>
+<text x="35" y="366" text-anchor="start" font-size="16" font-weight="700" fill="#142f4a">Overall</text>
+<path d="M537.8358718487395 360 L510.5294117647059 360" stroke="#b3c2d0" stroke-width="4"/>
+<rect x="503.0294117647059" y="352.5" width="15" height="15" fill="#a54516"/>
+<circle cx="537.8358718487395" cy="360" r="5.6" fill="#17589c" stroke="white" stroke-width="1.5"/>
+<text x="764" y="366" text-anchor="middle" font-size="17" font-weight="700" fill="#17589c">70.6%</text>
+<text x="902" y="366" text-anchor="middle" font-size="17" font-weight="700" fill="#a54516">65.4%</text>
+<text x="35" y="414" text-anchor="start" font-size="16" font-weight="700" fill="#142f4a">Overall difference   +5.17 percentage points   ·   95% block bootstrap interval   +3.99 to +6.95</text>
+<text x="35" y="447" text-anchor="start" font-size="15" font-weight="400" fill="#142f4a">Scale is the robust dispersion per row. Ties receive fractional credit. No windows are removed from the search.</text>
+</g>
+</svg>

@@ -36,6 +36,17 @@ block improved by 2.15–2.21×.
 query, all 81 tolerance settings and the full catalogue. These tests measure
 speed and agreement. The weak-signal recovery goal remains open.
 
+## Six-scan review order and checked GPU search
+
+A [local ranking pilot](science/accelerate/ranking/README.md) placed 70.61% of target-only
+injections in the first third of the review queue, compared with 65.44%
+for the simple target-minus-reference score. The pilot covers one
+observation. It retains every window and leaves detection thresholds
+unchanged. A separate GPU replay reproduced all 51 result files for
+9,792 decoded spectra in 16.83 seconds. The report includes the
+exhaustive training protocol, limitations and a comparison with
+SETI@home Classic.
+
 ## Run on Linux
 
 From the project directory, create the environment and run the pilot as shown below.

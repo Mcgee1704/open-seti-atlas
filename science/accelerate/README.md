@@ -5,6 +5,17 @@ A frequency index speeds up repeated comparisons of previously measured peaks.
 A separate filter speeds up the first search in local power spectra. Both are
 optional experiments. The historical results remain unchanged.
 
+## Six-scan review order and checked GPU search
+
+A [local ranking pilot](ranking/README.md) placed 70.61% of target-only
+injections in the first third of the review queue, compared with 65.44%
+for the simple target-minus-reference score. The pilot covers one
+observation. It retains every window and leaves detection thresholds
+unchanged. A separate GPU replay reproduced all 51 result files for
+9,792 decoded spectra in 16.83 seconds. The report includes the
+exhaustive training protocol, limitations and a comparison with
+SETI@home Classic.
+
 ## What changed
 
 | Workload | Previous implementation | New implementation | Speedup |
