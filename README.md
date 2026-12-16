@@ -2,7 +2,12 @@
 
 ![Open SETI Atlas — AI-2027 Edition](brand/open-seti-atlas-lockup.svg)
 
-Native Linux dashboard and command-line prototype for volunteer radio-data analysis.
+Open SETI Atlas is an **open citizen science project**. GitHub is where
+volunteers share questions, compare analyses and discuss the evidence.
+Anyone can [recheck an unresolved observation](CONTRIBUTING.md#recheck-an-open-case)
+independently, with or without an AI assistant. No team membership is required.
+
+The project provides a native Linux dashboard and a command-line prototype for radio-data analysis.
 The dashboard shows measured on-target and off-target waterfalls, work-unit progress
 and flagged frequency channels. Both interfaces use the same local queue and worker.
 
@@ -10,6 +15,13 @@ Start with the [volunteer computing guide](VOLUNTEER.md) to process one real
 3I/ATLAS work unit and share a reproducible result.
 
 Explore the [discovery register](science/discovery/README.md) for source-checked results, unresolved candidates and reproducible follow-up analyses. The first illustrated follow-up tracks 45 candidate frequencies across Green Bank and Murriyang. [English report](science/discovery/followups/2026-12-12/README.md) · [Deutscher Bericht](science/discovery/followups/2026-12-12/DE.md)
+
+## Research goal
+
+Can an AI-assisted search recover more weak radio signals **and** produce fewer
+false alarms than a classical search under the same compute budget? Our
+[weak-signal benchmark plan](science/weak-signal-benchmark.md) defines how to
+test both claims on independent observing days and report negative results.
 
 ## Run on Linux
 

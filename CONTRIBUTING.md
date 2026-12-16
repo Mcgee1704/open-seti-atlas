@@ -1,7 +1,26 @@
 # Contributing
 
-Open SETI Atlas develops reproducible radio candidate ranking and distributed
-execution. Issues and pull requests are welcome.
+Open SETI Atlas is open to anyone interested in radio astronomy. You can
+contribute a single independent check, ask a question or improve a method.
+Use GitHub issues to discuss observations and pull requests to share code
+and reproducible reports.
+
+## Recheck an open case
+
+1. Pick an unresolved observation in the [discovery register](science/discovery/README.md).
+   Search GitHub issues for its candidate ID. Join the existing discussion
+   or open an issue describing the question you want to test.
+2. Reproduce the original result on the same data. Then test one change,
+   such as a different way to check for interference in the reference scans.
+3. Post both results under the same ID. Include the data source, file checksum,
+   code version, command and uncertainties. Explain whether the difference
+   could change the interpretation. Agreement and inconclusive results are
+   useful too.
+4. Invite another contributor to repeat the check. A reproducible discrepancy
+   can justify a follow-up question even when its cause is still open.
+
+## Start with a work unit
+
 Start with the [volunteer computing guide](VOLUNTEER.md) to reproduce an analysis.
 
 Anyone can use an AI assistant to investigate an observation or improve a method.
@@ -10,6 +29,8 @@ assistant to compare the same frequency range in the target and reference scans
 and report where a flagged feature appears. Open a GitHub issue with the archive
 link, file digest, frequency range, command and a compact result so another
 person can check it. Link large telescope files at their source archive.
+
+## Propose a method change
 
 If you propose a change to the ranking, run the original and modified methods on
 the same inputs and include both results in your pull request.
