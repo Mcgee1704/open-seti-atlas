@@ -36,6 +36,16 @@ block improved by 2.15–2.21×.
 query, all 81 tolerance settings and the full catalogue. These tests measure
 speed and agreement. The weak-signal recovery goal remains open.
 
+## Weak lines and coherent frequency drift
+
+The [weak-line study](science/accelerate/weak/README.md) adds two checks to the
+[daily procedure](science/accelerate/weak/DAILY.md). In a confirmation trial on recorded
+voltages, the combined search localized 1,045 of 4,096 injected lines,
+up from 61. Noise flags rose from 95 to 151 out of 10,240. The compact
+GPU export reproduced both review lists in 4.34–4.40 seconds from disk
+using stored references. The report separates these timings from the
+additional checks on new channels.
+
 ## Four signal families and wider drift coverage
 
 The [four-family experiment](science/accelerate/classic/README.md) adds spikes,

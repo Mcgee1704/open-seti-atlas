@@ -2,4 +2,13 @@
 work/
 __pycache__/
 *.egg-info/
-models/*.json
+
+# Local weak-signal acquisitions, spectra and model artifacts
+/science/accelerate/weak/**/*.dat
+/science/accelerate/weak/**/*.part
+/science/accelerate/weak/**/*.raw
+/science/accelerate/weak/**/*.npy
+/science/accelerate/weak/**/*.npz
+/science/accelerate/weak/**/*.so
+/science/accelerate/weak/**/*.csv
+/models/

@@ -5,6 +5,16 @@ A frequency index speeds up repeated comparisons of previously measured peaks.
 A separate filter speeds up the first search in local power spectra. Both are
 optional experiments. The historical results remain unchanged.
 
+## Weak lines and coherent frequency drift
+
+The [weak-line study](weak/README.md) adds two checks to the
+[daily procedure](weak/DAILY.md). In a confirmation trial on recorded
+voltages, the combined search localized 1,045 of 4,096 injected lines,
+up from 61. Noise flags rose from 95 to 151 out of 10,240. The compact
+GPU export reproduced both review lists in 4.34–4.40 seconds from disk
+using stored references. The report separates these timings from the
+additional checks on new channels.
+
 ## Four signal families and wider drift coverage
 
 The [four-family experiment](classic/README.md) adds spikes,

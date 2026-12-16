@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="632" viewBox="0 0 1060 632">
+<title>Weak signals and first reads of 160 MiB on the GTX 1060</title>
+<rect width="1060" height="632" fill="#f7fafb"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="36" y="44" text-anchor="start" font-size="28" fill="#152e44" font-weight="700">How many weak signals do we recover?</text>
+<text x="36" y="76" text-anchor="start" font-size="18" fill="#4b6478" font-weight="400">Independent simulation with the same cutoffs as the Green Bank observation</text>
+<text x="300" y="120" text-anchor="start" font-size="17" fill="#152e44" font-weight="700">Located out of 4,096</text>
+<text x="690" y="120" text-anchor="start" font-size="17" fill="#152e44" font-weight="700">Noise flags out of 10,240</text>
+<text x="36" y="158" text-anchor="start" font-size="18" fill="#4b6478" font-weight="700">No drift correction</text>
+<rect x="300" y="143" width="240.000" height="16" rx="2" fill="#e3eaef"/>
+<rect x="300" y="143" width="26.031" height="16" rx="2" fill="#4b6478"/>
+<text x="605" y="158" text-anchor="end" font-size="18" fill="#4b6478" font-weight="700">141</text>
+<rect x="690" y="143" width="240.000" height="16" rx="2" fill="#e3eaef"/>
+<rect x="690" y="143" width="136.500" height="16" rx="2" fill="#4b6478"/>
+<text x="995" y="158" text-anchor="end" font-size="18" fill="#4b6478" font-weight="700">91</text>
+<text x="36" y="200" text-anchor="start" font-size="18" fill="#3874ad" font-weight="700">Priority list</text>
+<rect x="300" y="185" width="240.000" height="16" rx="2" fill="#e3eaef"/>
+<rect x="300" y="185" width="39.508" height="16" rx="2" fill="#3874ad"/>
+<text x="605" y="200" text-anchor="end" font-size="18" fill="#3874ad" font-weight="700">214</text>
+<rect x="690" y="185" width="240.000" height="16" rx="2" fill="#e3eaef"/>
+<rect x="690" y="185" width="136.500" height="16" rx="2" fill="#3874ad"/>
+<text x="995" y="200" text-anchor="end" font-size="18" fill="#3874ad" font-weight="700">91</text>
+<text x="36" y="242" text-anchor="start" font-size="18" fill="#007566" font-weight="700">Full combined list</text>
+<rect x="300" y="227" width="240.000" height="16" rx="2" fill="#e3eaef"/>
+<rect x="300" y="227" width="225.600" height="16" rx="2" fill="#007566"/>
+<text x="605" y="242" text-anchor="end" font-size="18" fill="#007566" font-weight="700">1,222</text>
+<rect x="690" y="227" width="240.000" height="16" rx="2" fill="#e3eaef"/>
+<rect x="690" y="227" width="217.500" height="16" rx="2" fill="#007566"/>
+<text x="995" y="242" text-anchor="end" font-size="18" fill="#007566" font-weight="700">145</text>
+<text x="36" y="282" text-anchor="start" font-size="16" fill="#4b6478" font-weight="400">The full list retains every original match. Each column has its own scale.</text>
+<rect x="36" y="307" width="986.000" height="1" rx="2" fill="#b6c8d3"/>
+<text x="36" y="354" text-anchor="start" font-size="26" fill="#152e44" font-weight="700">How long does a checked export take?</text>
+<text x="36" y="384" text-anchor="start" font-size="17" fill="#4b6478" font-weight="400">17 drift rates from disk  ·  Two runs with empty input page cache  ·  Logarithmic time axis</text>
+<rect x="301.0" y="407" width="1.000" height="153" rx="2" fill="#c4d2dc"/>
+<text x="301.0" y="585" text-anchor="middle" font-size="15" fill="#4b6478" font-weight="400">0.1 s</text>
+<rect x="438.5328308425991" y="407" width="1.000" height="153" rx="2" fill="#c4d2dc"/>
+<text x="438.5328308425991" y="585" text-anchor="middle" font-size="15" fill="#4b6478" font-weight="400">1 s</text>
+<rect x="576.0656616851982" y="407" width="1.000" height="153" rx="2" fill="#c4d2dc"/>
+<text x="576.0656616851982" y="585" text-anchor="middle" font-size="15" fill="#4b6478" font-weight="400">10 s</text>
+<rect x="713.5984925277974" y="407" width="1.000" height="153" rx="2" fill="#c4d2dc"/>
+<text x="713.5984925277974" y="585" text-anchor="middle" font-size="15" fill="#4b6478" font-weight="400">100 s</text>
+<text x="36" y="427" text-anchor="start" font-size="18" fill="#4b6478" font-weight="700">CPU with NumPy</text>
+<rect x="733.8582749597588" y="418" width="5.545" height="4" rx="2" fill="#4b6478"/>
+<circle cx="733.8582749597588" cy="420" r="5" stroke="#4b6478" fill="#4b6478" stroke-width="2"/>
+<circle cx="739.4035475712451" cy="420" r="5" stroke="#4b6478" fill="#f7fafb" stroke-width="2"/>
+<text x="1000" y="427" text-anchor="end" font-size="17" fill="#4b6478" font-weight="700">140.381  /  154.038 s</text>
+<text x="36" y="468" text-anchor="start" font-size="18" fill="#3874ad" font-weight="700">Full GPU return</text>
+<rect x="568.0406892160554" y="459" width="3.459" height="4" rx="2" fill="#3874ad"/>
+<circle cx="571.5000661613036" cy="461" r="5" stroke="#3874ad" fill="#3874ad" stroke-width="2"/>
+<circle cx="568.0406892160554" cy="461" r="5" stroke="#3874ad" fill="#f7fafb" stroke-width="2"/>
+<text x="1000" y="468" text-anchor="end" font-size="17" fill="#3874ad" font-weight="700">9.264  /  8.743 s</text>
+<text x="36" y="509" text-anchor="start" font-size="18" fill="#007566" font-weight="700">Compact GPU return</text>
+<rect x="526.2078980873648" y="500" width="0.862" height="4" rx="2" fill="#007566"/>
+<circle cx="526.2078980873648" cy="502" r="5" stroke="#007566" fill="#007566" stroke-width="2"/>
+<circle cx="527.0702905698154" cy="502" r="5" stroke="#007566" fill="#f7fafb" stroke-width="2"/>
+<text x="1000" y="509" text-anchor="end" font-size="17" fill="#007566" font-weight="700">4.340  /  4.403 s</text>
+<text x="36" y="550" text-anchor="start" font-size="18" fill="#aa451f" font-weight="700">Target for 1,000×</text>
+<rect x="321.25978243196147" y="541" width="5.545" height="4" rx="2" fill="#aa451f"/>
+<circle cx="321.25978243196147" cy="543" r="5" stroke="#aa451f" fill="#aa451f" stroke-width="2"/>
+<circle cx="326.80505504344774" cy="543" r="5" stroke="#aa451f" fill="#f7fafb" stroke-width="2"/>
+<text x="1000" y="550" text-anchor="end" font-size="17" fill="#aa451f" font-weight="700">0.140  /  0.154 s</text>
+<text x="36" y="615" text-anchor="start" font-size="15" fill="#4b6478" font-weight="400">Elapsed seconds in run order for each method  ·  Same windows and flags  ·  No confirmed source</text>
+</g></svg>

@@ -1,0 +1,550 @@
+{
+  "blc26": {
+    "initial_sum": {
+      "threshold": 10.340134254554297,
+      "recovered": 0,
+      "test_noise_flags": 0,
+      "test_rfi_flags": 10
+    },
+    "repeat": {
+      "threshold": 3.3542711672809538,
+      "recovered": 267,
+      "test_noise_flags": 8,
+      "test_rfi_flags": 13,
+      "per_level": {
+        "0.4": 0,
+        "0.65": 44,
+        "0.85": 100,
+        "1.05": 123
+      }
+    },
+    "strict_repeat": {
+      "threshold": 3.5504697383066306,
+      "recovered": 244,
+      "test_noise_flags": 1,
+      "test_rfi_flags": 1,
+      "per_level": {
+        "0.4": 0,
+        "0.65": 31,
+        "0.85": 91,
+        "1.05": 122
+      }
+    },
+    "comparison": {
+      "tested_groups": 512,
+      "on_spectra": 1536,
+      "short_localized": 8,
+      "repeat_localized": 244,
+      "both": 8,
+      "only_short": 0,
+      "only_repeat": 236,
+      "union": 244
+    },
+    "controls_before_vetting": {
+      "noise": {
+        "groups": 512,
+        "any_short_on": 123,
+        "repeat": 1,
+        "additional": 0,
+        "union": 123
+      },
+      "common_interference": {
+        "groups": 512,
+        "any_short_on": 438,
+        "repeat": 1,
+        "additional": 0,
+        "union": 438
+      }
+    },
+    "refinement": {
+      "before_mid": {
+        "median_hz": 0.37477003039221835,
+        "p90_hz": 0.7806051492034226
+      },
+      "after_mid": {
+        "median_hz": 0.12013747494480181,
+        "p90_hz": 0.29976525603237497
+      },
+      "before_end": {
+        "median_hz": 0.9871649831324338,
+        "p90_hz": 1.7505550010810824
+      },
+      "after_end": {
+        "median_hz": 0.3438321030199474,
+        "p90_hz": 0.7299533885847814
+      }
+    },
+    "fit_outcomes": {
+      "localized_before": 244,
+      "mid_worse": 29,
+      "mid_better": 194,
+      "would_lose_if_replaced": 0
+    }
+  },
+  "blc23": {
+    "blocks": [
+      1,
+      80
+    ],
+    "channel": 0,
+    "polarizations": 2,
+    "bytes": 167772160,
+    "samples_per_polarization": 41943040,
+    "sample_rate_hz": 2929687.5,
+    "seconds_observed": 14.316557653333334,
+    "reference_bin_hz": 2.7939677238464355,
+    "fine_bin_hz": 0.06984919309616089,
+    "ratio": 40,
+    "line_separation_hz": 0.6984919309616089,
+    "resolved_test_pair": true,
+    "levels": [
+      0.0003,
+      0.0004,
+      0.0005,
+      0.0006
+    ],
+    "first_trial": {
+      "zero": 276,
+      "bank": 1302,
+      "both": 216,
+      "only_zero": 60,
+      "only_bank": 1086,
+      "union": 1362,
+      "per_level": [
+        {
+          "zero": 12,
+          "bank": 24,
+          "both": 4,
+          "only_zero": 8,
+          "only_bank": 20,
+          "union": 32
+        },
+        {
+          "zero": 45,
+          "bank": 147,
+          "both": 19,
+          "only_zero": 26,
+          "only_bank": 128,
+          "union": 173
+        },
+        {
+          "zero": 97,
+          "bank": 436,
+          "both": 81,
+          "only_zero": 16,
+          "only_bank": 355,
+          "union": 452
+        },
+        {
+          "zero": 122,
+          "bank": 695,
+          "both": 112,
+          "only_zero": 10,
+          "only_bank": 583,
+          "union": 705
+        }
+      ],
+      "bank_minus_zero": 0.25048828125,
+      "interval": [
+        0.145745849609375,
+        0.345947265625
+      ]
+    },
+    "dc_reduction_db": 43.90469321474798,
+    "ordinary_cutoffs": [
+      7.971915813274646,
+      9.531682213050967
+    ],
+    "priority_cutoffs": [
+      7.971915813274646,
+      19.70253043194807
+    ],
+    "raw_review": {
+      "all": {
+        "zero": 137,
+        "bank": 124,
+        "both": 43,
+        "only_zero": 94,
+        "only_bank": 81,
+        "union": 218
+      },
+      "priority": {
+        "zero": 137,
+        "bank": 14,
+        "both": 13,
+        "only_zero": 124,
+        "only_bank": 1,
+        "union": 138
+      }
+    }
+  },
+  "confirmation": {
+    "ordinary": {
+      "both_ends": {
+        "zero": 61,
+        "bank": 1024,
+        "both": 40,
+        "only_zero": 21,
+        "only_bank": 984,
+        "union": 1045,
+        "per_level": [
+          {
+            "zero": 0,
+            "bank": 9,
+            "both": 0,
+            "only_zero": 0,
+            "only_bank": 9,
+            "union": 9
+          },
+          {
+            "zero": 7,
+            "bank": 104,
+            "both": 5,
+            "only_zero": 2,
+            "only_bank": 99,
+            "union": 106
+          },
+          {
+            "zero": 18,
+            "bank": 337,
+            "both": 10,
+            "only_zero": 8,
+            "only_bank": 327,
+            "union": 345
+          },
+          {
+            "zero": 36,
+            "bank": 574,
+            "both": 25,
+            "only_zero": 11,
+            "only_bank": 549,
+            "union": 585
+          }
+        ],
+        "bank_minus_zero": 0.235107421875,
+        "interval": [
+          0.150872802734375,
+          0.313720703125
+        ]
+      },
+      "noise": {
+        "zero": 95,
+        "bank": 68,
+        "both": 12,
+        "only_zero": 83,
+        "only_bank": 56,
+        "union": 151
+      }
+    },
+    "cautious": {
+      "both_ends": {
+        "zero": 61,
+        "bank": 84,
+        "both": 0,
+        "only_zero": 61,
+        "only_bank": 84,
+        "union": 145,
+        "per_level": [
+          {
+            "zero": 0,
+            "bank": 0,
+            "both": 0,
+            "only_zero": 0,
+            "only_bank": 0,
+            "union": 0
+          },
+          {
+            "zero": 7,
+            "bank": 0,
+            "both": 0,
+            "only_zero": 7,
+            "only_bank": 0,
+            "union": 7
+          },
+          {
+            "zero": 18,
+            "bank": 13,
+            "both": 0,
+            "only_zero": 18,
+            "only_bank": 13,
+            "union": 31
+          },
+          {
+            "zero": 36,
+            "bank": 71,
+            "both": 0,
+            "only_zero": 36,
+            "only_bank": 71,
+            "union": 107
+          }
+        ],
+        "bank_minus_zero": 0.005615234375,
+        "interval": [
+          -0.032232666015624994,
+          0.02979125976562491
+        ]
+      },
+      "noise": {
+        "zero": 95,
+        "bank": 0,
+        "both": 0,
+        "only_zero": 95,
+        "only_bank": 0,
+        "union": 95
+      }
+    }
+  },
+  "synthetic": {
+    "ordinary": {
+      "both_ends": {
+        "zero": 141,
+        "bank": 1176,
+        "both": 95,
+        "only_zero": 46,
+        "only_bank": 1081,
+        "union": 1222,
+        "per_level": [
+          {
+            "zero": 4,
+            "bank": 14,
+            "both": 2,
+            "only_zero": 2,
+            "only_bank": 12,
+            "union": 16
+          },
+          {
+            "zero": 21,
+            "bank": 120,
+            "both": 6,
+            "only_zero": 15,
+            "only_bank": 114,
+            "union": 135
+          },
+          {
+            "zero": 53,
+            "bank": 393,
+            "both": 36,
+            "only_zero": 17,
+            "only_bank": 357,
+            "union": 410
+          },
+          {
+            "zero": 63,
+            "bank": 649,
+            "both": 51,
+            "only_zero": 12,
+            "only_bank": 598,
+            "union": 661
+          }
+        ],
+        "bank_minus_zero": 0.252685546875,
+        "interval": [
+          0.151361083984375,
+          0.34619140625
+        ]
+      },
+      "noise": {
+        "zero": 91,
+        "bank": 64,
+        "both": 10,
+        "only_zero": 81,
+        "only_bank": 54,
+        "union": 145
+      }
+    },
+    "cautious": {
+      "both_ends": {
+        "zero": 141,
+        "bank": 79,
+        "both": 6,
+        "only_zero": 135,
+        "only_bank": 73,
+        "union": 214,
+        "per_level": [
+          {
+            "zero": 4,
+            "bank": 0,
+            "both": 0,
+            "only_zero": 4,
+            "only_bank": 0,
+            "union": 4
+          },
+          {
+            "zero": 21,
+            "bank": 0,
+            "both": 0,
+            "only_zero": 21,
+            "only_bank": 0,
+            "union": 21
+          },
+          {
+            "zero": 53,
+            "bank": 4,
+            "both": 1,
+            "only_zero": 52,
+            "only_bank": 3,
+            "union": 56
+          },
+          {
+            "zero": 63,
+            "bank": 75,
+            "both": 5,
+            "only_zero": 58,
+            "only_bank": 70,
+            "union": 133
+          }
+        ],
+        "bank_minus_zero": -0.01513671875,
+        "interval": [
+          -0.088873291015625,
+          0.026611328125
+        ]
+      },
+      "noise": {
+        "zero": 91,
+        "bank": 0,
+        "both": 0,
+        "only_zero": 91,
+        "only_bank": 0,
+        "union": 91
+      }
+    }
+  },
+  "verified_transforms": {
+    "planes": 17,
+    "checked_positions": 3499,
+    "zero_positions": 191,
+    "window_peak_checks": 174080,
+    "cpu_s": [
+      134.0843561719994,
+      131.46555046399953
+    ],
+    "bank_speedups": [
+      53.15928595402629,
+      49.92671176161901
+    ],
+    "single_speedup": 21.831857007369518,
+    "single_gain_over_previous": 1.2064105572887573,
+    "gpu_s": {
+      "first-0": 4.525141152997094,
+      "first-1": 2.52231296500031,
+      "reverse-0": 2.633170617998985,
+      "reverse-1": 3.347610373999487
+    },
+    "single_medians_s": {
+      "cpu": 7.466791398499481,
+      "original": 0.4126087839977117,
+      "scheduled": 0.3420135720007238
+    }
+  },
+  "first_read": {
+    "warm_vs_full_gpu": [
+      2.847957409787931,
+      2.7776404969204838
+    ],
+    "original_transfer": 2852126720,
+    "compact_transfer": 170571572,
+    "reduction_percent": 94.01949531891766,
+    "checked_maxima_in_controls": 1044480,
+    "single_cold_speedup": [
+      3.9151604421409947,
+      4.232603895345972
+    ],
+    "bank_cold_vs_cpu": [
+      32.346258930589336,
+      34.98430405223754
+    ],
+    "bank_cold_vs_full_gpu": [
+      2.134612039531649,
+      1.9856166560876551
+    ],
+    "cold_s": [
+      9.275330711996503,
+      2.369080615997518,
+      2.3451013500016415,
+      9.925885108998045,
+      140.38111882200246,
+      9.264107697999862,
+      4.339949145996798,
+      4.403064918999007,
+      8.742799040999671,
+      154.03816188800192
+    ],
+    "minimum_input_s": 0.2244608,
+    "ideal_cold_cap_single": 44.2210181421346,
+    "ideal_cold_cap_bank": 686.2586335253279
+  },
+  "storage": {
+    "original": {
+      "seconds": [
+        2.3063221850025,
+        2.3083466560019588
+      ],
+      "prep_s": 0,
+      "bytes": 168345600,
+      "minimum_input_s": 0.2244608,
+      "total_first_use_s": [
+        2.3063221850025,
+        2.3083466560019588
+      ]
+    },
+    "parallel": {
+      "seconds": [
+        2.782539240000915,
+        2.710355552000692
+      ],
+      "prep_s": 0,
+      "bytes": 168345600,
+      "minimum_input_s": 0.2244608,
+      "total_first_use_s": [
+        2.782539240000915,
+        2.710355552000692
+      ]
+    },
+    "packed": {
+      "seconds": [
+        1.931767238998873,
+        2.0906180309975753
+      ],
+      "prep_s": 4.2872754620002524,
+      "bytes": 168345920,
+      "minimum_input_s": 0.22446122666666668,
+      "total_first_use_s": [
+        6.219042700999125,
+        6.377893492997828
+      ],
+      "reads_to_recoup_prep": 15
+    },
+    "zstd": {
+      "seconds": [
+        1.4853373559999454,
+        1.6845397939978284
+      ],
+      "prep_s": 4.180503478997707,
+      "bytes": 151990355,
+      "minimum_input_s": 0.20265380666666666,
+      "total_first_use_s": [
+        5.665840834997653,
+        5.8650432729955355
+      ],
+      "reads_to_recoup_prep": 6
+    }
+  },
+  "daily_replay": {
+    "power": {
+      "windows": 1632,
+      "cutoff": 3.5504697383066306,
+      "flags": 12,
+      "seconds": 64.63051234699742
+    },
+    "voltage": {
+      "channel": 0,
+      "windows": 10240,
+      "rates": 17,
+      "crossings": 3499,
+      "zero_crossings": 191,
+      "total_s": 16.86959482400198,
+      "new_channels": 0
+    }
+  }
+}
