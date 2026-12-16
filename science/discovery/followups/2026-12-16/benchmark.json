@@ -1,0 +1,54 @@
+{
+  "short": {
+    "threshold": 5.169003726374547,
+    "calibration_today": 0,
+    "blocks": [
+      13,
+      17,
+      21,
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61
+    ],
+    "controls": 1248,
+    "crossings": 71,
+    "trials_per_level": 416,
+    "recovered": {
+      "8": 18,
+      "16": 403
+    }
+  },
+  "pulse": {
+    "threshold": 6.47035222105665,
+    "calibration_today": 0,
+    "blocks": [
+      13,
+      17,
+      21,
+      25,
+      29,
+      33,
+      37,
+      41,
+      45,
+      49,
+      53,
+      57,
+      61
+    ],
+    "controls": 1248,
+    "crossings": 41,
+    "trials_per_level": 416,
+    "recovered": {
+      "8": 56,
+      "16": 407
+    }
+  }
+}

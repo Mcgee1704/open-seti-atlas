@@ -1,0 +1,23 @@
+{
+  "previous": {
+    "candidate_id": "GBT-61027-blc26-0047-C26-b50-f81920",
+    "paired_scans": 41,
+    "rank": 47,
+    "reverse": 30,
+    "top4": 2
+  },
+  "holdout": {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b8-f111616",
+    "paired_scans": 35,
+    "rank": 16,
+    "reverse": 44,
+    "top4": 4
+  },
+  ".": {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b51-f112640",
+    "paired_scans": 6,
+    "rank": 50,
+    "reverse": 45,
+    "top4": 0
+  }
+}
