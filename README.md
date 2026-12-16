@@ -23,6 +23,19 @@ false alarms than a classical search under the same compute budget? Our
 [weak-signal benchmark plan](science/weak-signal-benchmark.md) defines how to
 test both claims on independent observing days and report negative results.
 
+## Milestone · 16 December 2026 · Faster searches across six scans
+
+Comparing **49,152 prepared spectral peaks** took **2.11–2.19 ms** with a
+frequency index, down from **13.58–13.79 s** with our NumPy loop. Both methods
+returned the same 51 matches in this stress test. The 6,301–6,425× speedup
+applies to the prepared query. Including index construction from loaded rows
+gave 213–288×. Searching the original spectral windows on a separate validation
+block improved by 2.15–2.21×.
+
+[Reproduce the benchmark](science/accelerate/README.md) to check the standard
+query, all 81 tolerance settings and the full catalogue. These tests measure
+speed and agreement. The weak-signal recovery goal remains open.
+
 ## Run on Linux
 
 From the project directory, create the environment and run the pilot as shown below.
