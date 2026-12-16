@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+<title id="title">Localization of injected patterns</title>
+<desc id="desc">Spikes, Gaussian profiles, triplets and periodic pulses. Each row represents 72 synthetic target cases.</desc>
+<rect width="900" height="340" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="40" fill="#17344a" font-size="24" font-weight="700">How often did the search locate the injected pattern?</text>
+<text x="30" y="68" fill="#17344a" font-size="15" font-weight="400">Four held-out frequency blocks   /   72 target cases per family   /   One observing day</text>
+<text x="30" y="116" fill="#17344a" font-size="17" font-weight="400">Single spikes</text>
+<rect x="208" y="96" height="26" width="540.00" fill="#e6edf2"/>
+<rect x="208" y="96" height="26" width="427.50" fill="#116a76"/>
+<text x="763" y="116" fill="#17344a" font-size="17" font-weight="700">57 / 72</text>
+<text x="30" y="164" fill="#17344a" font-size="17" font-weight="400">Gaussian profiles</text>
+<rect x="208" y="144" height="26" width="540.00" fill="#e6edf2"/>
+<rect x="208" y="144" height="26" width="337.50" fill="#116a76"/>
+<text x="763" y="164" fill="#17344a" font-size="17" font-weight="700">45 / 72</text>
+<text x="30" y="212" fill="#17344a" font-size="17" font-weight="400">Triplets</text>
+<rect x="208" y="192" height="26" width="540.00" fill="#e6edf2"/>
+<rect x="208" y="192" height="26" width="300.00" fill="#116a76"/>
+<text x="763" y="212" fill="#17344a" font-size="17" font-weight="700">40 / 72</text>
+<text x="30" y="260" fill="#17344a" font-size="17" font-weight="400">Periodic pulses</text>
+<rect x="208" y="240" height="26" width="540.00" fill="#e6edf2"/>
+<rect x="208" y="240" height="26" width="285.00" fill="#116a76"/>
+<text x="763" y="260" fill="#17344a" font-size="17" font-weight="700">38 / 72</text>
+<text x="30" y="307" fill="#17344a" font-size="15" font-weight="400">The injected scan and family were given for scoring. No detection threshold was applied.</text>
+</g>
+</svg>

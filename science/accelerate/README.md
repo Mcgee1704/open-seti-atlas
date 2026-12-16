@@ -5,6 +5,15 @@ A frequency index speeds up repeated comparisons of previously measured peaks.
 A separate filter speeds up the first search in local power spectra. Both are
 optional experiments. The historical results remain unchanged.
 
+## Four signal families and wider drift coverage
+
+The [four-family experiment](classic/README.md) adds spikes,
+Gaussian profiles, triplets and periodic pulses. It covers drift rates
+up to ±50 Hz/s. In a controlled test it localized 180 of 288 injected
+patterns within the correct scan and family. The supplemental pass
+took 218.35 seconds for 9,792 decoded spectra. The original search and
+all of its results remain available.
+
 ## Six-scan review order and checked GPU search
 
 A [local ranking pilot](ranking/README.md) placed 70.61% of target-only

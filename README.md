@@ -36,6 +36,15 @@ block improved by 2.15–2.21×.
 query, all 81 tolerance settings and the full catalogue. These tests measure
 speed and agreement. The weak-signal recovery goal remains open.
 
+## Four signal families and wider drift coverage
+
+The [four-family experiment](science/accelerate/classic/README.md) adds spikes,
+Gaussian profiles, triplets and periodic pulses. It covers drift rates
+up to ±50 Hz/s. In a controlled test it localized 180 of 288 injected
+patterns within the correct scan and family. The supplemental pass
+took 218.35 seconds for 9,792 decoded spectra. The original search and
+all of its results remain available.
+
 ## Six-scan review order and checked GPU search
 
 A [local ranking pilot](science/accelerate/ranking/README.md) placed 70.61% of target-only
