@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<title>Observing fields · Open SETI Atlas</title>
+<style>
+*{box-sizing:border-box}body{background:#071521;color:#e4f0f7;margin:auto;padding:26px 4vw 50px;max-width:1280px;font:16px/1.48 system-ui,sans-serif}
+header,.row,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{font-weight:600;letter-spacing:.07em;padding-bottom:18px;border-bottom:1px solid #284353}
+a,.key{color:#61e5c4}a{text-underline-offset:4px}h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.05em;line-height:1.04;margin:32px 0 16px}
+h2{font-size:24px;letter-spacing:-.03em;margin:28px 0 12px}p,small,footer,caption{color:#b0c9d8}p{margin:8px 0 16px}small,footer,caption{font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin:26px 0}
+.stats div{border-left:2px solid #63d8bb;padding-left:14px}b{font-variant-numeric:tabular-nums}.stats b{font-size:30px;display:block}
+section{padding:18px 22px;background:#0b1e2d;border:1px solid #233d50;border-radius:16px;margin:14px 0}
+section h2{margin:0}.tools{justify-content:flex-start}label{font-size:14px;color:#bed3e1}
+button,select{cursor:pointer;background:#122d41;border:1px solid #40617a;border-radius:7px;color:inherit;padding:8px 10px;font:inherit}
+button:hover,select:hover{border-color:#62e1c0}button:focus-visible,select:focus-visible{outline:3px solid white}
+svg{display:block;width:100%;margin-top:8px}#detail{color:#d2e8f4;min-height:1.6em;margin-top:4px}
+.scroll{overflow:auto}table{width:100%;text-align:right;font-size:15px;font-variant-numeric:tabular-nums;border-collapse:collapse;white-space:nowrap}
+td,th{padding:9px 12px;border-bottom:1px solid #263e4d}td:first-child,th:first-child{text-align:left;padding-left:2px}th,caption{color:#a7c2d5;font-weight:500}caption{text-align:left;padding:6px 0 12px;white-space:normal}
+tr.chosen{background:#153e4c}td button{padding:4px 8px}footer{margin-top:30px}#plot [tabindex]{cursor:pointer}#plot [tabindex]:focus{stroke:white;stroke-width:3}
+@media(max-width:600px){body{padding:14px}section{padding:14px}.stats{grid-template-columns:1fr 1fr}.stats b{font-size:24px}label,select{display:block}button,select{padding:6px}table{font-size:14px}.tools{gap:8px}}
+</style>
+<header><span>◉ &nbsp;OPEN SETI ATLAS</span><a href="https://github.com/Mcgee1704/open-seti-atlas/tree/main/science/research">Methods &amp; source ↗</a></header>
+<main><h1>Observing fields</h1>
+<p>Explore radio observations of 3I/ATLAS at Green Bank and the Allen Telescope Array. Positions show telescope directions. No marker establishes the origin of a signal.</p>
+<div id="stats" class="stats"></div>
+<section>
+<div class="row"><h2>Sky coverage</h2><div class="tools">
+<label>View <select id="site"><option value="">All sky</option><option>GBT</option><option>ATA</option></select></label>
+<label>Role <select id="role"><option value="">Both</option><option>Target</option><option>Control</option></select></label>
+<button id="reset">Reset</button></div></div>
+<svg id="plot" role="group" aria-label="Equatorial sky map. Tab to inspect markers or use the table."></svg>
+<small><span class="key">● Green Bank</span> &nbsp; <span style="color:#ffc076">● Allen Telescope Array</span> &nbsp; ○ Control &nbsp; · &nbsp; Right ascension increases to the left. Declination increases upward.</small>
+<div id="detail" aria-live="polite"></div><div class="scroll"><table id="sky"></table></div>
+<p>GBT marks count primary threshold crossings per scan. ATA marks count top-four ranks among 81 offsets per beam and frequency check. The two statistics have different units. Each ATA pair appears once per beam. The reverse beam is a simultaneous comparison.</p>
+<small>ATA positions average the scan directions in each beam. The moving target was observed at different epochs. Unplotted sky has no coverage in this release.</small>
+</section>
+<h2>How many test signals returned?</h2>
+<p id="intro"></p><div class="scroll"><table id="trial"></table></div>
+<div id="comparison"></div><p id="recovery"></p>
+<h2>Interference and repetition</h2><p id="rfi"></p>
+<p id="repeat"></p></main>
+<footer><span id="asof"></span> · <a href="https://github.com/Mcgee1704/open-seti-atlas/blob/main/science/research/public/summary.json">Aggregate data</a> · Coordinates from observation headers. The public file contains no individual detections.</footer>
+<script>
+'use strict';
+const data=__DATA__;
+const $=id=>document.getElementById(id);
+const fmt=x=>x.toLocaleString('en-US');
+const h=data.history,r=data.risk,f=data.patterns,t=data.trial;
+const stat=[['GBT windows',h.observations],['Primary marks',h.marked],['ATA scans',h.ata_scans],['Paired checks',h.ata_pairs]];
+$('stats').innerHTML=stat.map(([k,n])=>'<div><small>'+k+'</small><b>'+fmt(n)+'</b></div>').join('');
+const table=(id,title,headers,rows)=>{
+ $(id).innerHTML='<caption>'+title+'</caption><thead><tr>'+headers.map(k=>'<th scope="col">'+k+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody>';
+};
+let selected=null;
+function draw(){
+ const site=$('site').value,role=$('role').value;
+ const all=data.sky.filter(a=>!site||a.site===site);
+ const rows=all.filter(a=>!role||a.role===role);
+ const w=Math.max(310,$('plot').clientWidth),height=w<550?238:320;
+ const range=(key,lo,hi)=>{
+    if(!site||!all.length)return [lo,hi];
+    const v=all.map(a=>a[key]),a=Math.min(...v),b=Math.max(...v),gap=Math.max(.012,(b-a)*.22);
+    return [a-gap,b+gap];
+ };
+ const [xmin,xmax]=range('ra',0,360),[ymin,ymax]=range('dec',-90,90);
+ const left=site?72:42,right=w-(site?45:24),top=26,bottom=height-36;
+ const x=a=>right-(a-xmin)/(xmax-xmin)*(right-left);
+ const y=a=>bottom-(a-ymin)/(ymax-ymin)*(bottom-top);
+ const plot=$('plot');
+ plot.setAttribute('viewBox','0 0 '+w+' '+height);
+ plot.replaceChildren();
+ function add(name,attrs,text){
+   const el=document.createElementNS('http://www.w3.org/2000/svg',name);
+   for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
+   if(text!==undefined)el.textContent=text;
+   plot.append(el);return el;
+ }
+ const nx=w<500?(site?2:4):(site?5:8);
+ for(let i=0;i<=nx;i++){
+   const a=xmin+i*(xmax-xmin)/nx;
+   add('line',{x1:x(a),x2:x(a),y1:top,y2:bottom,stroke:'#284255'});
+   add('text',{x:x(a),y:bottom+22,'text-anchor':'middle',fill:'#afc8da','font-size':12},site?a.toFixed(3)+'°':Math.round(a/15)+'h');
+ }
+ for(let i=0;i<=4;i++){
+   const a=ymin+i*(ymax-ymin)/4;
+   add('line',{x1:left,x2:right,y1:y(a),y2:y(a),stroke:'#284255'});
+   add('text',{x:left-8,y:y(a)+4,'text-anchor':'end',fill:'#afc8da','font-size':12},a.toFixed(site?3:0)+'°');
+ }
+ table('sky','Select a row or marker to inspect a field. Rows follow the selected view.',['Field','UTC date','Role','RA °','Dec °','Scans','Checks','Marks'],rows.map(a=>['<button>'+a.site+' '+a.label+'</button>',a.day,a.role,a.ra.toFixed(5),a.dec.toFixed(5),fmt(a.visits),fmt(a.count),fmt(a.marks)]));
+ const focus=a=>{
+   selected=a;
+   $('detail').textContent=a.site+' · '+a.label+' · '+a.role+' · '+a.day+' UTC · '+fmt(a.marks)+' of '+fmt(a.count)+' marked';
+   [...$('sky').tBodies[0].rows].forEach((row,i)=>row.classList.toggle('chosen',rows[i]===a));
+   [...plot.querySelectorAll('circle')].forEach((c,i)=>c.setAttribute('r',rows[i]===a?10:6));
+ };
+ rows.forEach((a,i)=>{
+   const color=a.site==='GBT'?'#61e5c4':'#ffc076';
+   const el=add('circle',{cx:x(a.ra),cy:y(a.dec),r:6,fill:a.role==='Target'?color:'transparent',stroke:color,'stroke-width':2,tabindex:0,role:'button','aria-label':a.site+' '+a.label+' '+a.role});
+   el.onclick=()=>focus(a);el.onfocus=()=>focus(a);
+   el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();focus(a)}};
+   $('sky').tBodies[0].rows[i].querySelector('button').onclick=()=>focus(a);
+ });
+ if(!site)for(const id of ['ATA','GBT']){
+    const p=rows.find(a=>a.site===id);
+    if(p)add('text',{x:x(p.ra),y:y(p.dec)+(id==='ATA'?28:-18),'text-anchor':'middle',fill:'#f2f7fa','font-size':13},id);
+ }
+ if(rows.includes(selected))focus(selected);
+ else $('detail').textContent=rows.length?(site?'Local view in degrees. Axes are scaled independently.':'Markers overlap at sky scale. Choose a telescope to zoom in.'):'No coverage in this view.';
+}
+$('site').onchange=$('role').onchange=draw;
+$('reset').onclick=()=>{$('site').value=$('role').value='';selected=null;draw()};
+window.addEventListener('resize',draw);draw();
+$('intro').textContent='Section reduced '+data.section_day+' · '+fmt(f.windows)+' measured windows · '+fmt(f.primary_kept)+' primary marks preserved. '+(t.length?'Each test adds one synthetic line to a copy of a measured GBT control window. The unchanged twin measures background marks. A recovery must fall within two bins of the inserted anchor.':'Insufficient separate blocks for a calibrated experiment.');
+if(t.length){
+ table('trial','Cumulative results on '+data.blocks.evaluation+' held-out recorder blocks. The straight bank is an experimental reference.',['Methods included','Recovered','Control marks','Added recoveries','Added marks'],t.map(a=>[a.name,a.correct+' / '+a.trials,a.control_marks+' / '+a.trials,a.gain??'—',a.more_controls??'—']));
+ $('comparison').innerHTML='<div class="scroll"><table id="shapes"></table></div>';
+ table('shapes','Recovered by injected shape',['Shape',...t.map(a=>a.name)],Object.keys(t[0].by_shape).map(k=>[k,...t.map(a=>a.by_shape[k].join(' / '))]));
+ $('recovery').textContent='The pooled test combines curved tracks, steps, bursts, pulse trains and excess energy. Separate shape thresholds and the generated template are exploratory. Each addition can raise the background rate. The fixed searches marked '+f.new_on+' extra target and '+f.new_off+' extra control windows. Including the generated template gives '+fmt(data.review.distinct_additions)+' distinct extra windows for review. Comparable sensitivity at a fixed false-alarm rate remains untested.';
+}
+$('rfi').textContent='A local model predicts a control crossing from three target scans. '+(r.brier===undefined?'Insufficient labels for evaluation.':'Brier score '+r.brier.toFixed(6)+' versus '+r.constant_brier.toFixed(6)+' for a constant prediction on '+fmt(r.test)+' held-out groups. Lower is better.')+' The model cannot remove or reprioritize a mark.';
+$('repeat').textContent=h.same_frequency_pairs+' pairs of primary marks lie within 10 Hz in distinct GBT scans. '+h.on_off_pairs+' span target and control. ATA checks cover '+h.ata_followed+' selected GBT candidates. Frequency proximity alone cannot establish a common source.';
+$('asof').textContent='Archive reductions through '+data.archive_through;
+</script></html>
