@@ -18,6 +18,8 @@ Start with the [volunteer computing guide](VOLUNTEER.md) to process one real
 
 Explore the [discovery register](science/discovery/README.md) for source-checked results, unresolved candidates and reproducible follow-up analyses. The first illustrated follow-up tracks 45 candidate frequencies across Green Bank and Murriyang. [English report](science/discovery/followups/2026-12-12/README.md) · [Deutscher Bericht](science/discovery/followups/2026-12-12/DE.md)
 
+Read the [paired weak-line experiment](science/field-tests/2026-12-17/README.md), [local AI training and limitations](science/field-tests/2026-12-17/training.md) and [findings shared with contributors](science/field-tests/2026-12-17/contributions.md).
+
 ## Research goal
 
 Can an AI-assisted search recover more weak radio signals **and** produce fewer
