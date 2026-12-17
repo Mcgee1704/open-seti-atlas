@@ -14,6 +14,8 @@ previously localized lines across the four amplitudes in that experiment.
 
 [Follow-up on noise controls and faster input](controls/README.md)
 
+[Faster first pass and half-bin recovery tests](halfstep/README.md)
+
 ## Data and scope
 
 We thank Breakthrough Listen and the Green Bank Telescope team for the

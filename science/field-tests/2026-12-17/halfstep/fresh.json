@@ -1,0 +1,115 @@
+{
+  "audit": {
+    "positions": 165886,
+    "128": {
+      "max_score_difference": 0.0430443417167794,
+      "threshold_differences": 2,
+      "winner_changes": 3
+    },
+    "512": {
+      "max_score_difference": 0.00391735176518182,
+      "threshold_differences": 0,
+      "winner_changes": 2
+    }
+  },
+  "exact": {
+    "short": {
+      "prefix": [
+        169,
+        2
+      ],
+      "extended": [
+        109,
+        1
+      ],
+      "noise": 9,
+      "null": 0
+    },
+    "previous": {
+      "prefix": [
+        218,
+        2
+      ],
+      "extended": [
+        212,
+        1
+      ],
+      "noise": 9,
+      "null": 0
+    },
+    "strict_half": {
+      "prefix": [
+        233,
+        2
+      ],
+      "extended": [
+        229,
+        1
+      ],
+      "noise": 9,
+      "null": 0
+    },
+    "with_refit": {
+      "prefix": [
+        236,
+        4
+      ],
+      "extended": [
+        234,
+        3
+      ],
+      "noise": 9,
+      "null": 0
+    }
+  },
+  "approx": {
+    "short": {
+      "prefix": [
+        169,
+        2
+      ],
+      "extended": [
+        109,
+        1
+      ],
+      "noise": 9,
+      "null": 0
+    },
+    "previous": {
+      "prefix": [
+        218,
+        2
+      ],
+      "extended": [
+        212,
+        1
+      ],
+      "noise": 9,
+      "null": 0
+    },
+    "strict_half": {
+      "prefix": [
+        233,
+        2
+      ],
+      "extended": [
+        229,
+        1
+      ],
+      "noise": 9,
+      "null": 0
+    },
+    "with_refit": {
+      "prefix": [
+        236,
+        4
+      ],
+      "extended": [
+        234,
+        3
+      ],
+      "noise": 9,
+      "null": 0
+    }
+  }
+}
