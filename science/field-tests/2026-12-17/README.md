@@ -12,6 +12,8 @@ previously localized lines across the four amplitudes in that experiment.
 [Measurements](measurements.json) · [Reproduction](#reproduction) ·
 [How we train and use local AI](training.md) · [Findings for contributors](contributions.md)
 
+[Follow-up on noise controls and faster input](controls/README.md)
+
 ## Data and scope
 
 We thank Breakthrough Listen and the Green Bank Telescope team for the

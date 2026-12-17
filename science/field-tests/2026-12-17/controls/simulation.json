@@ -1,0 +1,922 @@
+[
+  {
+    "flagged": 27,
+    "weak_flagged": 0,
+    "windows": {
+      "short": {
+        "total": 27,
+        "targets": 27,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "refit": {
+        "total": 27,
+        "targets": 27,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "strict": {
+        "total": 31,
+        "targets": 31,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "both": {
+        "total": 31,
+        "targets": 31,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "union": {
+        "total": 40,
+        "targets": 40,
+        "weak_targets": 2,
+        "outside": 0
+      }
+    },
+    "prefix": {
+      "short": {
+        "all": 21,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 25,
+        "weak": 0,
+        "gain": 4,
+        "lost": 0
+      },
+      "strict": {
+        "all": 28,
+        "weak": 0,
+        "gain": 7,
+        "lost": 0
+      },
+      "both": {
+        "all": 29,
+        "weak": 0,
+        "gain": 8,
+        "lost": 0
+      },
+      "union": {
+        "all": 37,
+        "weak": 2,
+        "gain": 16,
+        "lost": 0
+      }
+    },
+    "extended": {
+      "short": {
+        "all": 13,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 24,
+        "weak": 0,
+        "gain": 11,
+        "lost": 0
+      },
+      "strict": {
+        "all": 22,
+        "weak": 0,
+        "gain": 9,
+        "lost": 0
+      },
+      "both": {
+        "all": 28,
+        "weak": 0,
+        "gain": 15,
+        "lost": 0
+      },
+      "union": {
+        "all": 36,
+        "weak": 2,
+        "gain": 23,
+        "lost": 0
+      }
+    },
+    "null_matches": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 0
+    },
+    "noise": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 0
+    },
+    "seed": 17124300
+  },
+  {
+    "flagged": 21,
+    "weak_flagged": 0,
+    "windows": {
+      "short": {
+        "total": 21,
+        "targets": 21,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "refit": {
+        "total": 21,
+        "targets": 21,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "strict": {
+        "total": 25,
+        "targets": 25,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "both": {
+        "total": 25,
+        "targets": 25,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "union": {
+        "total": 32,
+        "targets": 32,
+        "weak_targets": 0,
+        "outside": 0
+      }
+    },
+    "prefix": {
+      "short": {
+        "all": 19,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 21,
+        "weak": 0,
+        "gain": 2,
+        "lost": 0
+      },
+      "strict": {
+        "all": 24,
+        "weak": 0,
+        "gain": 5,
+        "lost": 0
+      },
+      "both": {
+        "all": 25,
+        "weak": 0,
+        "gain": 6,
+        "lost": 0
+      },
+      "union": {
+        "all": 32,
+        "weak": 0,
+        "gain": 13,
+        "lost": 0
+      }
+    },
+    "extended": {
+      "short": {
+        "all": 11,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 20,
+        "weak": 0,
+        "gain": 9,
+        "lost": 0
+      },
+      "strict": {
+        "all": 22,
+        "weak": 0,
+        "gain": 11,
+        "lost": 0
+      },
+      "both": {
+        "all": 24,
+        "weak": 0,
+        "gain": 13,
+        "lost": 0
+      },
+      "union": {
+        "all": 31,
+        "weak": 0,
+        "gain": 20,
+        "lost": 0
+      }
+    },
+    "null_matches": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 0
+    },
+    "noise": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 0
+    },
+    "seed": 17124301
+  },
+  {
+    "flagged": 22,
+    "weak_flagged": 0,
+    "windows": {
+      "short": {
+        "total": 22,
+        "targets": 22,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "refit": {
+        "total": 22,
+        "targets": 22,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "strict": {
+        "total": 28,
+        "targets": 28,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "both": {
+        "total": 28,
+        "targets": 28,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "union": {
+        "total": 38,
+        "targets": 38,
+        "weak_targets": 1,
+        "outside": 0
+      }
+    },
+    "prefix": {
+      "short": {
+        "all": 21,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 22,
+        "weak": 0,
+        "gain": 1,
+        "lost": 0
+      },
+      "strict": {
+        "all": 28,
+        "weak": 0,
+        "gain": 7,
+        "lost": 0
+      },
+      "both": {
+        "all": 28,
+        "weak": 0,
+        "gain": 7,
+        "lost": 0
+      },
+      "union": {
+        "all": 37,
+        "weak": 0,
+        "gain": 16,
+        "lost": 0
+      }
+    },
+    "extended": {
+      "short": {
+        "all": 13,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 21,
+        "weak": 0,
+        "gain": 8,
+        "lost": 0
+      },
+      "strict": {
+        "all": 25,
+        "weak": 0,
+        "gain": 12,
+        "lost": 0
+      },
+      "both": {
+        "all": 27,
+        "weak": 0,
+        "gain": 14,
+        "lost": 0
+      },
+      "union": {
+        "all": 35,
+        "weak": 0,
+        "gain": 22,
+        "lost": 0
+      }
+    },
+    "null_matches": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 0
+    },
+    "noise": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 3
+    },
+    "seed": 17124302
+  },
+  {
+    "flagged": 18,
+    "weak_flagged": 1,
+    "windows": {
+      "short": {
+        "total": 18,
+        "targets": 18,
+        "weak_targets": 1,
+        "outside": 0
+      },
+      "refit": {
+        "total": 18,
+        "targets": 18,
+        "weak_targets": 1,
+        "outside": 0
+      },
+      "strict": {
+        "total": 26,
+        "targets": 26,
+        "weak_targets": 1,
+        "outside": 0
+      },
+      "both": {
+        "total": 26,
+        "targets": 26,
+        "weak_targets": 1,
+        "outside": 0
+      },
+      "union": {
+        "total": 37,
+        "targets": 37,
+        "weak_targets": 2,
+        "outside": 0
+      }
+    },
+    "prefix": {
+      "short": {
+        "all": 17,
+        "weak": 1,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 18,
+        "weak": 1,
+        "gain": 1,
+        "lost": 0
+      },
+      "strict": {
+        "all": 26,
+        "weak": 1,
+        "gain": 9,
+        "lost": 0
+      },
+      "both": {
+        "all": 26,
+        "weak": 1,
+        "gain": 9,
+        "lost": 0
+      },
+      "union": {
+        "all": 37,
+        "weak": 2,
+        "gain": 20,
+        "lost": 0
+      }
+    },
+    "extended": {
+      "short": {
+        "all": 14,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 18,
+        "weak": 1,
+        "gain": 4,
+        "lost": 0
+      },
+      "strict": {
+        "all": 24,
+        "weak": 0,
+        "gain": 10,
+        "lost": 0
+      },
+      "both": {
+        "all": 26,
+        "weak": 1,
+        "gain": 12,
+        "lost": 0
+      },
+      "union": {
+        "all": 36,
+        "weak": 2,
+        "gain": 22,
+        "lost": 0
+      }
+    },
+    "null_matches": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 0
+    },
+    "noise": {
+      "short": 1,
+      "refit": 1,
+      "strict": 1,
+      "both": 1,
+      "union": 2
+    },
+    "seed": 17124303
+  },
+  {
+    "flagged": 27,
+    "weak_flagged": 0,
+    "windows": {
+      "short": {
+        "total": 27,
+        "targets": 27,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "refit": {
+        "total": 27,
+        "targets": 27,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "strict": {
+        "total": 28,
+        "targets": 28,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "both": {
+        "total": 28,
+        "targets": 28,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "union": {
+        "total": 37,
+        "targets": 37,
+        "weak_targets": 2,
+        "outside": 0
+      }
+    },
+    "prefix": {
+      "short": {
+        "all": 23,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 26,
+        "weak": 0,
+        "gain": 3,
+        "lost": 0
+      },
+      "strict": {
+        "all": 27,
+        "weak": 0,
+        "gain": 4,
+        "lost": 0
+      },
+      "both": {
+        "all": 27,
+        "weak": 0,
+        "gain": 4,
+        "lost": 0
+      },
+      "union": {
+        "all": 35,
+        "weak": 2,
+        "gain": 12,
+        "lost": 0
+      }
+    },
+    "extended": {
+      "short": {
+        "all": 11,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 23,
+        "weak": 0,
+        "gain": 12,
+        "lost": 0
+      },
+      "strict": {
+        "all": 22,
+        "weak": 0,
+        "gain": 11,
+        "lost": 0
+      },
+      "both": {
+        "all": 24,
+        "weak": 0,
+        "gain": 13,
+        "lost": 0
+      },
+      "union": {
+        "all": 31,
+        "weak": 2,
+        "gain": 20,
+        "lost": 0
+      }
+    },
+    "null_matches": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 0
+    },
+    "noise": {
+      "short": 1,
+      "refit": 1,
+      "strict": 1,
+      "both": 1,
+      "union": 2
+    },
+    "seed": 17124304
+  },
+  {
+    "flagged": 21,
+    "weak_flagged": 0,
+    "windows": {
+      "short": {
+        "total": 21,
+        "targets": 21,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "refit": {
+        "total": 21,
+        "targets": 21,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "strict": {
+        "total": 22,
+        "targets": 22,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "both": {
+        "total": 22,
+        "targets": 22,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "union": {
+        "total": 30,
+        "targets": 30,
+        "weak_targets": 0,
+        "outside": 0
+      }
+    },
+    "prefix": {
+      "short": {
+        "all": 18,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 21,
+        "weak": 0,
+        "gain": 3,
+        "lost": 0
+      },
+      "strict": {
+        "all": 22,
+        "weak": 0,
+        "gain": 4,
+        "lost": 0
+      },
+      "both": {
+        "all": 22,
+        "weak": 0,
+        "gain": 4,
+        "lost": 0
+      },
+      "union": {
+        "all": 30,
+        "weak": 0,
+        "gain": 12,
+        "lost": 0
+      }
+    },
+    "extended": {
+      "short": {
+        "all": 10,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 16,
+        "weak": 0,
+        "gain": 6,
+        "lost": 0
+      },
+      "strict": {
+        "all": 16,
+        "weak": 0,
+        "gain": 6,
+        "lost": 0
+      },
+      "both": {
+        "all": 17,
+        "weak": 0,
+        "gain": 7,
+        "lost": 0
+      },
+      "union": {
+        "all": 24,
+        "weak": 0,
+        "gain": 14,
+        "lost": 0
+      }
+    },
+    "null_matches": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 0
+    },
+    "noise": {
+      "short": 1,
+      "refit": 1,
+      "strict": 1,
+      "both": 1,
+      "union": 1
+    },
+    "seed": 17124305
+  },
+  {
+    "flagged": 21,
+    "weak_flagged": 0,
+    "windows": {
+      "short": {
+        "total": 21,
+        "targets": 21,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "refit": {
+        "total": 21,
+        "targets": 21,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "strict": {
+        "total": 24,
+        "targets": 24,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "both": {
+        "total": 24,
+        "targets": 24,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "union": {
+        "total": 36,
+        "targets": 36,
+        "weak_targets": 2,
+        "outside": 0
+      }
+    },
+    "prefix": {
+      "short": {
+        "all": 18,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 21,
+        "weak": 0,
+        "gain": 3,
+        "lost": 0
+      },
+      "strict": {
+        "all": 23,
+        "weak": 0,
+        "gain": 5,
+        "lost": 0
+      },
+      "both": {
+        "all": 24,
+        "weak": 0,
+        "gain": 6,
+        "lost": 0
+      },
+      "union": {
+        "all": 36,
+        "weak": 2,
+        "gain": 18,
+        "lost": 0
+      }
+    },
+    "extended": {
+      "short": {
+        "all": 9,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 18,
+        "weak": 0,
+        "gain": 9,
+        "lost": 0
+      },
+      "strict": {
+        "all": 18,
+        "weak": 0,
+        "gain": 9,
+        "lost": 0
+      },
+      "both": {
+        "all": 21,
+        "weak": 0,
+        "gain": 12,
+        "lost": 0
+      },
+      "union": {
+        "all": 31,
+        "weak": 2,
+        "gain": 22,
+        "lost": 0
+      }
+    },
+    "null_matches": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 0
+    },
+    "noise": {
+      "short": 2,
+      "refit": 2,
+      "strict": 2,
+      "both": 2,
+      "union": 3
+    },
+    "seed": 17124306
+  },
+  {
+    "flagged": 21,
+    "weak_flagged": 0,
+    "windows": {
+      "short": {
+        "total": 21,
+        "targets": 21,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "refit": {
+        "total": 21,
+        "targets": 21,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "strict": {
+        "total": 26,
+        "targets": 26,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "both": {
+        "total": 26,
+        "targets": 26,
+        "weak_targets": 0,
+        "outside": 0
+      },
+      "union": {
+        "total": 37,
+        "targets": 37,
+        "weak_targets": 3,
+        "outside": 0
+      }
+    },
+    "prefix": {
+      "short": {
+        "all": 17,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 21,
+        "weak": 0,
+        "gain": 4,
+        "lost": 0
+      },
+      "strict": {
+        "all": 24,
+        "weak": 0,
+        "gain": 7,
+        "lost": 0
+      },
+      "both": {
+        "all": 26,
+        "weak": 0,
+        "gain": 9,
+        "lost": 0
+      },
+      "union": {
+        "all": 37,
+        "weak": 3,
+        "gain": 20,
+        "lost": 0
+      }
+    },
+    "extended": {
+      "short": {
+        "all": 8,
+        "weak": 0,
+        "gain": 0,
+        "lost": 0
+      },
+      "refit": {
+        "all": 19,
+        "weak": 0,
+        "gain": 11,
+        "lost": 0
+      },
+      "strict": {
+        "all": 19,
+        "weak": 0,
+        "gain": 11,
+        "lost": 0
+      },
+      "both": {
+        "all": 24,
+        "weak": 0,
+        "gain": 16,
+        "lost": 0
+      },
+      "union": {
+        "all": 35,
+        "weak": 3,
+        "gain": 27,
+        "lost": 0
+      }
+    },
+    "null_matches": {
+      "short": 0,
+      "refit": 0,
+      "strict": 0,
+      "both": 0,
+      "union": 0
+    },
+    "noise": {
+      "short": 3,
+      "refit": 3,
+      "strict": 3,
+      "both": 3,
+      "union": 3
+    },
+    "seed": 17124307
+  }
+]
