@@ -1,0 +1,370 @@
+{
+  "archive_through": "2026-12-16",
+  "blocks": {
+    "calibration": 10,
+    "development": 31,
+    "evaluation": 10
+  },
+  "history": {
+    "ata_followed": 11,
+    "ata_nominal_top4": 21,
+    "ata_pairs": 346,
+    "ata_repeated_beam_checks": 78,
+    "ata_reverse_top4": 10,
+    "ata_scans": 41,
+    "marked": 4122,
+    "observations": 49152,
+    "off_library": 2032,
+    "on_off_pairs": 5,
+    "same_frequency_pairs": 11
+  },
+  "patterns": {
+    "additional_only": 772,
+    "extra_windows": 850,
+    "new_off": 367,
+    "new_on": 405,
+    "primary_kept": 876,
+    "windows": 9792
+  },
+  "review": {
+    "distinct_additions": 1412,
+    "generated_only": 640,
+    "overlap": 134
+  },
+  "risk": {
+    "brier": 0.16082595445312986,
+    "constant_brier": 0.1604903178852023,
+    "groups": 8192,
+    "heldout_off": 331,
+    "off_near_on": 16,
+    "off_positive": 1850,
+    "test": 1664,
+    "train": 6528
+  },
+  "schema": 1,
+  "section_day": "2026-12-16",
+  "shadow": {
+    "additional_only": 774,
+    "extra_windows": 866,
+    "new_off": 381,
+    "new_on": 393,
+    "primary_kept": 876,
+    "windows": 9792
+  },
+  "sky": [
+    {
+      "count": 8192,
+      "day": "2025-12-18",
+      "dec": 6.7298,
+      "label": "Scan 0045",
+      "marks": 693,
+      "ra": 162.6124,
+      "role": "Target",
+      "site": "GBT",
+      "visits": 1
+    },
+    {
+      "count": 8192,
+      "day": "2025-12-18",
+      "dec": 7.4889,
+      "label": "Scan 0046",
+      "marks": 687,
+      "ra": 162.6243,
+      "role": "Control",
+      "site": "GBT",
+      "visits": 1
+    },
+    {
+      "count": 8192,
+      "day": "2025-12-18",
+      "dec": 7.0812,
+      "label": "Scan 0047",
+      "marks": 712,
+      "ra": 162.5915,
+      "role": "Target",
+      "site": "GBT",
+      "visits": 1
+    },
+    {
+      "count": 8192,
+      "day": "2025-12-18",
+      "dec": 6.7469,
+      "label": "Scan 0048",
+      "marks": 660,
+      "ra": 163.2773,
+      "role": "Control",
+      "site": "GBT",
+      "visits": 1
+    },
+    {
+      "count": 8192,
+      "day": "2025-12-18",
+      "dec": 6.715,
+      "label": "Scan 0049",
+      "marks": 685,
+      "ra": 162.9268,
+      "role": "Target",
+      "site": "GBT",
+      "visits": 1
+    },
+    {
+      "count": 8192,
+      "day": "2025-12-18",
+      "dec": 5.7863,
+      "label": "Scan 0050",
+      "marks": 685,
+      "ra": 162.5756,
+      "role": "Control",
+      "site": "GBT",
+      "visits": 1
+    },
+    {
+      "count": 346,
+      "day": "2025-07-08",
+      "dec": -18.58154,
+      "label": "Beam 0",
+      "marks": 21,
+      "ra": 268.03761,
+      "role": "Target",
+      "site": "ATA",
+      "visits": 41
+    },
+    {
+      "count": 346,
+      "day": "2025-07-08",
+      "dec": -18.53414,
+      "label": "Beam 1",
+      "marks": 10,
+      "ra": 268.03761,
+      "role": "Control",
+      "site": "ATA",
+      "visits": 41
+    }
+  ],
+  "splits": {
+    "calibration": 144,
+    "development": 144,
+    "evaluation": 144
+  },
+  "trial": [
+    {
+      "by_shape": {
+        "burst": [
+          0,
+          24
+        ],
+        "curve": [
+          2,
+          24
+        ],
+        "linear": [
+          15,
+          24
+        ],
+        "pulsed": [
+          5,
+          24
+        ],
+        "step": [
+          2,
+          24
+        ],
+        "tone": [
+          20,
+          24
+        ]
+      },
+      "by_strength": {
+        "0.6": [
+          2,
+          36
+        ],
+        "1.0": [
+          11,
+          36
+        ],
+        "1.5": [
+          13,
+          36
+        ],
+        "2.25": [
+          18,
+          36
+        ]
+      },
+      "control_marks": 5,
+      "correct": 44,
+      "name": "Straight",
+      "trials": 144
+    },
+    {
+      "by_shape": {
+        "burst": [
+          0,
+          24
+        ],
+        "curve": [
+          3,
+          24
+        ],
+        "linear": [
+          15,
+          24
+        ],
+        "pulsed": [
+          5,
+          24
+        ],
+        "step": [
+          2,
+          24
+        ],
+        "tone": [
+          20,
+          24
+        ]
+      },
+      "by_strength": {
+        "0.6": [
+          2,
+          36
+        ],
+        "1.0": [
+          11,
+          36
+        ],
+        "1.5": [
+          13,
+          36
+        ],
+        "2.25": [
+          19,
+          36
+        ]
+      },
+      "control_marks": 12,
+      "correct": 45,
+      "gain": 1,
+      "gain_ci": [
+        0.0,
+        0.02112676056338028
+      ],
+      "more_controls": 7,
+      "name": "Pooled",
+      "trials": 144
+    },
+    {
+      "by_shape": {
+        "burst": [
+          3,
+          24
+        ],
+        "curve": [
+          16,
+          24
+        ],
+        "linear": [
+          15,
+          24
+        ],
+        "pulsed": [
+          10,
+          24
+        ],
+        "step": [
+          12,
+          24
+        ],
+        "tone": [
+          20,
+          24
+        ]
+      },
+      "by_strength": {
+        "0.6": [
+          3,
+          36
+        ],
+        "1.0": [
+          17,
+          36
+        ],
+        "1.5": [
+          26,
+          36
+        ],
+        "2.25": [
+          30,
+          36
+        ]
+      },
+      "control_marks": 14,
+      "correct": 76,
+      "gain": 31,
+      "gain_ci": [
+        0.13986013986013987,
+        0.2876712328767123
+      ],
+      "more_controls": 2,
+      "name": "Separate shapes",
+      "trials": 144
+    },
+    {
+      "by_shape": {
+        "burst": [
+          8,
+          24
+        ],
+        "curve": [
+          16,
+          24
+        ],
+        "linear": [
+          15,
+          24
+        ],
+        "pulsed": [
+          10,
+          24
+        ],
+        "step": [
+          12,
+          24
+        ],
+        "tone": [
+          20,
+          24
+        ]
+      },
+      "by_strength": {
+        "0.6": [
+          3,
+          36
+        ],
+        "1.0": [
+          17,
+          36
+        ],
+        "1.5": [
+          28,
+          36
+        ],
+        "2.25": [
+          33,
+          36
+        ]
+      },
+      "control_marks": 25,
+      "correct": 81,
+      "gain": 5,
+      "gain_ci": [
+        0.013793103448275862,
+        0.055944055944055944
+      ],
+      "more_controls": 11,
+      "name": "Generated",
+      "trials": 144,
+      "variants": 27
+    }
+  ]
+}
