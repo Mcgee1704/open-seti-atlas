@@ -1,6 +1,6 @@
 # Observing fields and the daily research pipeline
 
-[Download the interactive atlas](https://raw.githubusercontent.com/Mcgee1704/open-seti-atlas/main/science/research/public/index.html) and open the HTML file in a browser. It works offline. Choose a telescope for a close view, then select a row to inspect the observing date, pointing and counts. Sky positions describe telescope directions. The moving target was observed at different epochs.
+[Open the interactive sky atlas](https://mcgee1704.github.io/open-seti-atlas/) or [download the HTML file](https://raw.githubusercontent.com/Mcgee1704/open-seti-atlas/main/science/research/public/index.html) for offline use in a browser. Choose a telescope for a close view, then select a row to inspect the observing date, pointing and counts. Sky positions describe telescope directions. The moving target was observed at different epochs.
 
 ![Equatorial map of the two observing fields with cumulative counts](public/preview.svg)
 
@@ -10,7 +10,7 @@
 
 **The original search retained all 876 marks across 9,792 windows.** The extra searches found more injected signals and marked more unaltered controls. We cannot infer a gain in sensitivity at a fixed false-alarm rate. No new mark establishes an astronomical origin.
 
-The historical ledger covers the blc26 reductions from [14 December](../discovery/followups/2026-12-14/), [15 December](../discovery/followups/2026-12-15/) and [16 December](../discovery/followups/2026-12-16/). It contains 49,152 GBT measurements in 8,192 groups of six, including 4,122 primary marks. The injection trial and the new pattern measurements use only the last section. Later daily releases may move the interactive view to a newer section.
+The historical ledger covers the blc26 reductions from [14 December](https://github.com/Mcgee1704/open-seti-atlas/tree/999bd7485f878ec3ef7ba44ecb5f7f0deed65706/science/discovery/followups/2026-12-14/), [15 December](https://github.com/Mcgee1704/open-seti-atlas/tree/999bd7485f878ec3ef7ba44ecb5f7f0deed65706/science/discovery/followups/2026-12-15/) and [16 December](https://github.com/Mcgee1704/open-seti-atlas/tree/999bd7485f878ec3ef7ba44ecb5f7f0deed65706/science/discovery/followups/2026-12-16/). It contains 49,152 GBT measurements in 8,192 groups of six, including 4,122 primary marks. The injection trial and the new pattern measurements use only the last section. Later daily releases may move the interactive view to a newer section.
 
 ### 1 · Blind injection trial
 
