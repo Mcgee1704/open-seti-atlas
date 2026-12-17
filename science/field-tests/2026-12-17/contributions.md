@@ -35,7 +35,8 @@ several phases and vary the offset from a bin center when assessing a
 resolution claim. Include the number of noise flags after combining
 searches. In this example, calibrating standalone searches to 135 pilot
 flags each still produced 276 union flags versus 159 short flags on one
-new control. We found no defect in these two skills.
+new control. We shared this [worked radio example](https://github.com/Alhwyn/astronomer-skills/issues/1)
+with the authors of both skills. We found no defect in either skill.
 
 - **Measurement** The phase dependence was reproduced on a CPU.
 - **Origin** The added tones are artificial. The origin of the additional
