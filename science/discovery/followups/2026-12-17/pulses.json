@@ -1,0 +1,42 @@
+{
+  "windows": 832,
+  "threshold": 6.47035222105665,
+  "above": {
+    "ON": 116,
+    "OFF": 127
+  },
+  "within_two_bins": [
+    [
+      "GBT-61027-blc26-0047-C26-b14-f155648-pulse",
+      "GBT-61027-blc26-0048-C26-b14-f155648-pulse"
+    ]
+  ],
+  "strongest": {
+    "ON": {
+      "candidate_id": "GBT-61027-blc26-0049-C26-b6-f160768-pulse",
+      "window_id": "C26-b6-f160768",
+      "scan": "0049",
+      "role": "ON",
+      "score": 7.703407061883134,
+      "threshold": 6.47035222105665,
+      "above": true,
+      "frequency_mhz": 7295.937638729811,
+      "row": 34,
+      "duration_s": 6.084537002666661,
+      "offset_bins": -36.0
+    },
+    "OFF": {
+      "candidate_id": "GBT-61027-blc26-0050-C26-b7-f163840-pulse",
+      "window_id": "C26-b7-f163840",
+      "scan": "0050",
+      "role": "OFF",
+      "score": 8.992233268550194,
+      "threshold": 6.47035222105665,
+      "above": true,
+      "frequency_mhz": 7293.000035919249,
+      "row": 47,
+      "duration_s": 6.084537002666661,
+      "offset_bins": -275.0
+    }
+  }
+}

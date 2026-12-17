@@ -1,0 +1,21 @@
+{
+  "ON": {
+    "n": 219,
+    "all_positive": 174,
+    "above_without_peak": [
+      "GBT-61027-blc26-0045-C26-b1-f157696",
+      "GBT-61027-blc26-0047-C26-b16-f157696",
+      "GBT-61027-blc26-0047-C26-b22-f146432",
+      "GBT-61027-blc26-0047-C26-b24-f162816"
+    ],
+    "largest_error": 2.1582735598713043e-13
+  },
+  "OFF": {
+    "n": 203,
+    "all_positive": 168,
+    "above_without_peak": [
+      "GBT-61027-blc26-0048-C26-b24-f145408"
+    ],
+    "largest_error": 2.504663143554353e-13
+  }
+}

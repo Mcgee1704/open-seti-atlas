@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-17",
+  "instrument": "GBT blc26",
+  "target": "3I/ATLAS",
+  "observed": "2025-12-18",
+  "revision": "8c3e1bbaca0df19c8164ab28515fb0f81412c64a",
+  "manifest_sha256": "020119b38a81a2fd365ad29aa449008c68785d5e3fd03c9026b1dd223ab0d245",
+  "sources": [
+    "sources.json",
+    "samples.json",
+    "ata-samples.json",
+    "holdout/ata-samples.json",
+    "https://arxiv.org/pdf/2512.18142",
+    "https://seti.berkeley.edu/atlas/"
+  ],
+  "coverage": {
+    "strip": 5,
+    "complete_blocks": 26,
+    "total_blocks": 64,
+    "windows_added": 832,
+    "previous_windows": 8192,
+    "unscored_cached_scan_blocks": 90,
+    "missing_scan_blocks": 138
+  },
+  "population": {
+    "per_role": 2496,
+    "on": 219,
+    "off": 203,
+    "difference_percentage_points": 0.64,
+    "block_bootstrap_95_pct_interval_pp": [
+      -1.52,
+      2.96
+    ]
+  },
+  "primary": {
+    "candidate_id": "GBT-61027-blc26-0049-C26-b4-f151552",
+    "window_id": "C26-b4-f151552",
+    "scan": "0049",
+    "anchor_mhz": 7301.823745993547,
+    "rate_hz_s": -0.45,
+    "duration_s": 36.507222015999965,
+    "score": 6.187083343510754,
+    "reference_lines": 0,
+    "fixed_ON_covered": 2,
+    "fixed_ON_above": 0,
+    "fixed_ON_max": 3.1498561172287243,
+    "fixed_OFF_covered": 3,
+    "fixed_OFF_above": 0,
+    "fixed_OFF_max": 2.8468838657158053,
+    "drift_ON_covered": 2,
+    "drift_ON_above": 0,
+    "drift_ON_max": 2.740459820376191,
+    "drift_OFF_covered": 3,
+    "drift_OFF_above": 0,
+    "drift_OFF_max": 2.4132522875292874,
+    "eligible": true
+  },
+  "frequency_bin_hz": 2.7939677238464355,
+  "slope_step_hz_s": 0.05,
+  "uncertainty": "Selected grid estimates. No independent fit error or calibrated probability of origin.",
+  "measurement": "One short sloping feature. No fixed-profile repeat.",
+  "origin": "unresolved",
+  "independently_confirmed": false,
+  "novelty": "Additional frequency coverage. No new source established.",
+  "interference": "ATA excluded 7300–7307 MHz. GBT interference remains possible.",
+  "modulation": "undetermined",
+  "ata": {
+    "holdout": {
+      "candidate_id": "GBT-61027-blc26-0045-C26-b51-f112640",
+      "paired_scans": 35,
+      "rank": 23,
+      "reverse": 55,
+      "top4": 5
+    },
+    ".": {
+      "candidate_id": "GBT-61027-blc26-0049-C26-b4-f151552",
+      "paired_scans": 6,
+      "rank": 48,
+      "reverse": 54,
+      "top4": 0
+    }
+  },
+  "ata_holdout_group_swaps": {
+    "total": 128,
+    "anchor_at_least_observed": 24,
+    "any_position_at_least_observed": 124
+  },
+  "catalogue": {
+    "windows": 9024,
+    "crossings": 4544,
+    "matches": 15,
+    "new_matches": 0,
+    "comparisons_per_mode_involving_new": 1523414,
+    "tolerance_variants": 81,
+    "range_matches": [
+      8,
+      17
+    ]
+  },
+  "execution": {
+    "batch": "OpenCL",
+    "batch_sum_s": 17.90175,
+    "reference_checks": 156,
+    "fallbacks": 0,
+    "pair_wall_s": 0.903,
+    "pair_sections": [
+      "2026-12-14",
+      "2026-12-14/extension",
+      "2026-12-14/next",
+      "2026-12-14/next/remainder",
+      "2026-12-14/third",
+      "2026-12-14/third/remainder",
+      "2026-12-15",
+      "2026-12-15/fourth",
+      "2026-12-16",
+      "2026-12-17"
+    ],
+    "ranked_per_model": 832
+  },
+  "supplement": {
+    "classic": {
+      "seconds": 123.62203598700034,
+      "spectra": 4992,
+      "groups": 832,
+      "fits": 299520,
+      "distinct_track_trials": 16646800560,
+      "unavailable_edge_trials": 326119248
+    },
+    "weak_power": {
+      "windows": 832,
+      "cutoff": 3.5504697383066306,
+      "flags": 27,
+      "seconds": 16.872011990999454
+    },
+    "fixed_off": {
+      "groups": 832,
+      "original_marks": 27,
+      "persistent_off_to_review": 2,
+      "removed": 0,
+      "seconds": 0.013258181999844965,
+      "minimum_score": 3,
+      "additional_windows": 0
+    },
+    "voltage": {
+      "stream": "blc23",
+      "channel": 1,
+      "verified_pieces": 40,
+      "required": 80,
+      "next_piece": 41,
+      "status": "download_timeout",
+      "elapsed_limit_s": 300,
+      "new_channels": 0,
+      "reused_science_channels": 0,
+      "control_channel": 0,
+      "pending": [
+        "17 rates",
+        "33 rates",
+        "DC check"
+      ]
+    }
+  },
+  "follow_up": [
+    {
+      "window_id": "C26-b20-f48128",
+      "anchor_mhz": 7255.237403,
+      "test": "New epoch for both prior visits"
+    },
+    {
+      "candidate_id": "GBT-61027-blc26-0047-C26-b16-f157696",
+      "anchor_mhz": 7266.649246975219,
+      "rate_hz_s": -1.75,
+      "test": "Independent simultaneous ON and OFF beams"
+    },
+    {
+      "candidate_id": "GBT-61027-blc26-0047-C26-b22-f146432",
+      "anchor_mhz": 7249.103054674179,
+      "rate_hz_s": 0.45,
+      "test": "Independent simultaneous ON and OFF beams"
+    },
+    {
+      "candidate_id": "GBT-61027-blc26-0049-C26-b4-f151552",
+      "test": "Retune receiver, monitor local interference and compare simultaneous sites"
+    }
+  ],
+  "resume": "inventory.json"
+}
