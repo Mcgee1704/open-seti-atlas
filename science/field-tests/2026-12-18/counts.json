@@ -1,0 +1,549 @@
+{
+  "trials": 42074112000,
+  "threshold": 16.30225449,
+  "bound": 0.00999999995098814,
+  "duration_s": 44.73924266666667,
+  "bin_hz": 0.022351741790771484,
+  "step_hz_s": 0.0004996003610813204,
+  "cases": {
+    "confirm-neg": {
+      "stats": {
+        "seconds": 23.40972249699962,
+        "disagreements": 21,
+        "trials_including_repeats": 985005,
+        "empty": 0,
+        "one_crosses": 0,
+        "both_cross_but_differ": 0
+      },
+      "before": 159,
+      "crossings": 0,
+      "after": 159,
+      "added": 0,
+      "lost": 0,
+      "outside_before": 88,
+      "outside_after": 88,
+      "weak_flags_before": 18,
+      "weak_flags_after": 18,
+      "prefix": {
+        "before": {
+          "all": 0,
+          "weak": 0
+        },
+        "strict": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "with_refit": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "extended": {
+        "before": {
+          "all": 0,
+          "weak": 0
+        },
+        "strict": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "with_refit": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full": {
+        "before": {
+          "all": 0,
+          "weak": 0
+        },
+        "strict": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "with_refit": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "new-neg": {
+      "stats": {
+        "seconds": 23.304139322000083,
+        "disagreements": 25,
+        "trials_including_repeats": 984759,
+        "empty": 0,
+        "one_crosses": 0,
+        "both_cross_but_differ": 0
+      },
+      "before": 143,
+      "crossings": 0,
+      "after": 143,
+      "added": 0,
+      "lost": 0,
+      "outside_before": 89,
+      "outside_after": 89,
+      "weak_flags_before": 12,
+      "weak_flags_after": 12,
+      "prefix": {
+        "before": {
+          "all": 0,
+          "weak": 0
+        },
+        "strict": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "with_refit": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "extended": {
+        "before": {
+          "all": 0,
+          "weak": 0
+        },
+        "strict": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "with_refit": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full": {
+        "before": {
+          "all": 0,
+          "weak": 0
+        },
+        "strict": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "with_refit": {
+          "all": 0,
+          "weak": 0,
+          "gain": 0,
+          "weak_gain": 0,
+          "lost": 0,
+          "gain_pp_95": [
+            0.0,
+            0.0
+          ],
+          "weak_gain_pp_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "third": {
+      "stats": {
+        "seconds": 26.04195563700023,
+        "disagreements": 16,
+        "trials_including_repeats": 985012,
+        "empty": 1,
+        "one_crosses": 0,
+        "both_cross_but_differ": 0
+      },
+      "before": 142,
+      "after": 142,
+      "crossings": 0,
+      "added": 0,
+      "lost": 0
+    },
+    "new-pos": {
+      "stats": {
+        "seconds": 24.225208722999923,
+        "disagreements": 10,
+        "trials_including_repeats": 990310,
+        "empty": 0,
+        "one_crosses": 1,
+        "both_cross_but_differ": 0
+      },
+      "before": 2019,
+      "crossings": 2518,
+      "after": 2715,
+      "added": 696,
+      "lost": 0,
+      "outside_before": 91,
+      "outside_after": 91,
+      "weak_flags_before": 31,
+      "weak_flags_after": 71,
+      "prefix": {
+        "before": {
+          "all": 1913,
+          "weak": 19
+        },
+        "strict": {
+          "all": 2609,
+          "weak": 59,
+          "gain": 696,
+          "weak_gain": 40,
+          "lost": 0,
+          "gain_pp_95": [
+            13.4033203125,
+            20.5322265625
+          ],
+          "weak_gain_pp_95": [
+            1.85546875,
+            6.15234375
+          ]
+        },
+        "with_refit": {
+          "all": 2609,
+          "weak": 59,
+          "gain": 696,
+          "weak_gain": 40,
+          "lost": 0,
+          "gain_pp_95": [
+            13.4033203125,
+            20.5322265625
+          ],
+          "weak_gain_pp_95": [
+            1.85546875,
+            6.15234375
+          ]
+        }
+      },
+      "extended": {
+        "before": {
+          "all": 1906,
+          "weak": 18
+        },
+        "strict": {
+          "all": 2603,
+          "weak": 58,
+          "gain": 697,
+          "weak_gain": 40,
+          "lost": 0,
+          "gain_pp_95": [
+            13.4033203125,
+            20.5810546875
+          ],
+          "weak_gain_pp_95": [
+            1.85546875,
+            6.15234375
+          ]
+        },
+        "with_refit": {
+          "all": 2603,
+          "weak": 58,
+          "gain": 697,
+          "weak_gain": 40,
+          "lost": 0,
+          "gain_pp_95": [
+            13.4033203125,
+            20.5810546875
+          ],
+          "weak_gain_pp_95": [
+            1.85546875,
+            6.15234375
+          ]
+        }
+      },
+      "full": {
+        "before": {
+          "all": 1122,
+          "weak": 7
+        },
+        "strict": {
+          "all": 2479,
+          "weak": 48,
+          "gain": 1357,
+          "weak_gain": 41,
+          "lost": 0,
+          "gain_pp_95": [
+            25.9759521484375,
+            40.3076171875
+          ],
+          "weak_gain_pp_95": [
+            1.953125,
+            6.34765625
+          ]
+        },
+        "with_refit": {
+          "all": 2501,
+          "weak": 52,
+          "gain": 1379,
+          "weak_gain": 45,
+          "lost": 0,
+          "gain_pp_95": [
+            26.3427734375,
+            40.968017578124986
+          ],
+          "weak_gain_pp_95": [
+            2.24609375,
+            6.73828125
+          ]
+        }
+      }
+    },
+    "data": {
+      "stats": {
+        "seconds": 50.60075579499971,
+        "disagreements": 20,
+        "trials_including_repeats": 985054,
+        "empty": 1,
+        "one_crosses": 0,
+        "both_cross_but_differ": 0
+      },
+      "before": 234,
+      "crossings": 18,
+      "after": 234,
+      "added": 0,
+      "lost": 0,
+      "original_priorities": 138
+    },
+    "confirm-pos": {
+      "stats": {
+        "seconds": 42.748949283,
+        "disagreements": 11,
+        "trials_including_repeats": 989373,
+        "empty": 0,
+        "one_crosses": 0,
+        "both_cross_but_differ": 3
+      },
+      "before": 2068,
+      "crossings": 2723,
+      "after": 2949,
+      "added": 881,
+      "lost": 0,
+      "outside_before": 140,
+      "outside_after": 140,
+      "weak_flags_before": 46,
+      "weak_flags_after": 135,
+      "prefix": {
+        "before": {
+          "all": 1892,
+          "weak": 26
+        },
+        "strict": {
+          "all": 2773,
+          "weak": 115,
+          "gain": 881,
+          "weak_gain": 89,
+          "lost": 0,
+          "gain_pp_95": [
+            18.3349609375,
+            24.585571289062493
+          ],
+          "weak_gain_pp_95": [
+            6.54296875,
+            10.7421875
+          ]
+        },
+        "with_refit": {
+          "all": 2773,
+          "weak": 115,
+          "gain": 881,
+          "weak_gain": 89,
+          "lost": 0,
+          "gain_pp_95": [
+            18.3349609375,
+            24.585571289062493
+          ],
+          "weak_gain_pp_95": [
+            6.54296875,
+            10.7421875
+          ]
+        }
+      },
+      "extended": {
+        "before": {
+          "all": 1883,
+          "weak": 25
+        },
+        "strict": {
+          "all": 2766,
+          "weak": 114,
+          "gain": 883,
+          "weak_gain": 89,
+          "lost": 0,
+          "gain_pp_95": [
+            18.408203125,
+            24.609375
+          ],
+          "weak_gain_pp_95": [
+            6.54296875,
+            10.7421875
+          ]
+        },
+        "with_refit": {
+          "all": 2768,
+          "weak": 114,
+          "gain": 885,
+          "weak_gain": 89,
+          "lost": 0,
+          "gain_pp_95": [
+            18.4326171875,
+            24.6826171875
+          ],
+          "weak_gain_pp_95": [
+            6.54296875,
+            10.7421875
+          ]
+        }
+      },
+      "full": {
+        "before": {
+          "all": 942,
+          "weak": 10
+        },
+        "strict": {
+          "all": 2664,
+          "weak": 104,
+          "gain": 1722,
+          "weak_gain": 94,
+          "lost": 0,
+          "gain_pp_95": [
+            35.8642578125,
+            48.16955566406249
+          ],
+          "weak_gain_pp_95": [
+            6.8359375,
+            11.42578125
+          ]
+        },
+        "with_refit": {
+          "all": 2689,
+          "weak": 111,
+          "gain": 1747,
+          "weak_gain": 101,
+          "lost": 0,
+          "gain_pp_95": [
+            36.5234375,
+            48.779296875
+          ],
+          "weak_gain_pp_95": [
+            7.71484375,
+            11.9140625
+          ]
+        }
+      }
+    }
+  }
+}

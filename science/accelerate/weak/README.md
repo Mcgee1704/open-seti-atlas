@@ -1,5 +1,7 @@
 # Weak lines in Green Bank power spectra and voltages
 
+[Research guide](../../../science/README.md) · [Data and skill credits](../../../RESEARCH-CREDITS.md#astronomical-signal-hunter)
+
 **16 December 2026 · Open SETI Atlas 0.5.0 · Daily search supplement**
 
 Adding a coherent drift search to the original spectrum localized **1,045

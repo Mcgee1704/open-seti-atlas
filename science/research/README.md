@@ -1,5 +1,7 @@
 # Observing fields and the daily research pipeline
 
+[Research guide](../../science/README.md) · [Data and skill credits](../../RESEARCH-CREDITS.md#observations-and-reference-data)
+
 [Open the interactive sky atlas](https://mcgee1704.github.io/open-seti-atlas/) or [download the HTML file](https://raw.githubusercontent.com/Mcgee1704/open-seti-atlas/main/science/research/public/index.html) for offline use in a browser. Choose a telescope for a close view, then select a row to inspect the observing date, pointing and counts. Sky positions describe telescope directions. The moving target was observed at different epochs.
 
 ![Equatorial map of the two observing fields with cumulative counts](public/preview.svg)

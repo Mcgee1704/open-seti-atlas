@@ -1,0 +1,874 @@
+{
+  "bands": [
+    {
+      "seed": 18120400,
+      "control": {
+        "projection_s": 0.0654608710001412,
+        "full_grid_s": 23.426917015000072,
+        "disagreements": 0,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 0,
+        "different_winner": 0,
+        "trials_including_repeats": 6209,
+        "empty": 0,
+        "flags": {
+          "short": 2,
+          "previous": 2,
+          "projected": 2,
+          "exhaustive": 2,
+          "combined": 2
+        },
+        "prefix": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        }
+      },
+      "injected": {
+        "projection_s": 0.06508467799994833,
+        "full_grid_s": 24.771414180000193,
+        "disagreements": 0,
+        "full_only": 3,
+        "projected_only": 0,
+        "both": 5,
+        "different_winner": 1,
+        "trials_including_repeats": 6272,
+        "empty": 0,
+        "flags": {
+          "short": 3,
+          "previous": 3,
+          "projected": 7,
+          "exhaustive": 9,
+          "combined": 9
+        },
+        "prefix": {
+          "short": 1,
+          "previous": 2,
+          "projected": 6,
+          "exhaustive": 8,
+          "combined": 8,
+          "missed_by_projection": 2,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 1,
+          "previous": 1,
+          "projected": 6,
+          "exhaustive": 8,
+          "combined": 8,
+          "missed_by_projection": 2,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 4,
+          "exhaustive": 8,
+          "combined": 8,
+          "missed_by_projection": 4,
+          "unique_to_projection": 0
+        }
+      }
+    },
+    {
+      "seed": 18120401,
+      "control": {
+        "projection_s": 0.06393953099995997,
+        "full_grid_s": 43.6995490889999,
+        "disagreements": 1,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 0,
+        "different_winner": 0,
+        "trials_including_repeats": 6251,
+        "empty": 0,
+        "flags": {
+          "short": 1,
+          "previous": 1,
+          "projected": 1,
+          "exhaustive": 1,
+          "combined": 1
+        },
+        "prefix": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        }
+      },
+      "injected": {
+        "projection_s": 0.24729340799967758,
+        "full_grid_s": 49.26505000200041,
+        "disagreements": 0,
+        "full_only": 2,
+        "projected_only": 0,
+        "both": 3,
+        "different_winner": 0,
+        "trials_including_repeats": 6230,
+        "empty": 0,
+        "flags": {
+          "short": 4,
+          "previous": 4,
+          "projected": 6,
+          "exhaustive": 7,
+          "combined": 7
+        },
+        "prefix": {
+          "short": 2,
+          "previous": 3,
+          "projected": 5,
+          "exhaustive": 6,
+          "combined": 6,
+          "missed_by_projection": 1,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 2,
+          "previous": 2,
+          "projected": 4,
+          "exhaustive": 6,
+          "combined": 6,
+          "missed_by_projection": 2,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 1,
+          "projected": 4,
+          "exhaustive": 6,
+          "combined": 6,
+          "missed_by_projection": 2,
+          "unique_to_projection": 0
+        }
+      }
+    },
+    {
+      "seed": 18120402,
+      "control": {
+        "projection_s": 0.0671632129997306,
+        "full_grid_s": 23.891456758000004,
+        "disagreements": 0,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 0,
+        "different_winner": 0,
+        "trials_including_repeats": 6188,
+        "empty": 0,
+        "flags": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0
+        },
+        "prefix": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        }
+      },
+      "injected": {
+        "projection_s": 0.08754644999999073,
+        "full_grid_s": 38.367149040000186,
+        "disagreements": 0,
+        "full_only": 2,
+        "projected_only": 0,
+        "both": 2,
+        "different_winner": 0,
+        "trials_including_repeats": 6209,
+        "empty": 0,
+        "flags": {
+          "short": 2,
+          "previous": 2,
+          "projected": 3,
+          "exhaustive": 5,
+          "combined": 5
+        },
+        "prefix": {
+          "short": 1,
+          "previous": 1,
+          "projected": 2,
+          "exhaustive": 4,
+          "combined": 4,
+          "missed_by_projection": 2,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 1,
+          "previous": 1,
+          "projected": 2,
+          "exhaustive": 4,
+          "combined": 4,
+          "missed_by_projection": 2,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 1,
+          "previous": 1,
+          "projected": 2,
+          "exhaustive": 4,
+          "combined": 4,
+          "missed_by_projection": 2,
+          "unique_to_projection": 0
+        }
+      }
+    },
+    {
+      "seed": 18120403,
+      "control": {
+        "projection_s": 0.1438179240003592,
+        "full_grid_s": 73.36296880600003,
+        "disagreements": 0,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 0,
+        "different_winner": 0,
+        "trials_including_repeats": 6125,
+        "empty": 0,
+        "flags": {
+          "short": 1,
+          "previous": 1,
+          "projected": 1,
+          "exhaustive": 1,
+          "combined": 1
+        },
+        "prefix": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        }
+      },
+      "injected": {
+        "projection_s": 0.1872950260003563,
+        "full_grid_s": 188.32038702299997,
+        "disagreements": 0,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 2,
+        "different_winner": 0,
+        "trials_including_repeats": 6125,
+        "empty": 0,
+        "flags": {
+          "short": 1,
+          "previous": 1,
+          "projected": 3,
+          "exhaustive": 3,
+          "combined": 3
+        },
+        "prefix": {
+          "short": 0,
+          "previous": 1,
+          "projected": 3,
+          "exhaustive": 3,
+          "combined": 3,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 1,
+          "projected": 3,
+          "exhaustive": 3,
+          "combined": 3,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 2,
+          "exhaustive": 2,
+          "combined": 2,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        }
+      }
+    },
+    {
+      "seed": 18120404,
+      "control": {
+        "projection_s": 0.1075892520002526,
+        "full_grid_s": 72.75437906499974,
+        "disagreements": 1,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 0,
+        "different_winner": 0,
+        "trials_including_repeats": 6230,
+        "empty": 0,
+        "flags": {
+          "short": 1,
+          "previous": 1,
+          "projected": 1,
+          "exhaustive": 1,
+          "combined": 1
+        },
+        "prefix": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        }
+      },
+      "injected": {
+        "projection_s": 0.08124575700003334,
+        "full_grid_s": 52.33646285500026,
+        "disagreements": 0,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 2,
+        "different_winner": 0,
+        "trials_including_repeats": 6251,
+        "empty": 0,
+        "flags": {
+          "short": 2,
+          "previous": 2,
+          "projected": 4,
+          "exhaustive": 4,
+          "combined": 4
+        },
+        "prefix": {
+          "short": 1,
+          "previous": 1,
+          "projected": 3,
+          "exhaustive": 4,
+          "combined": 4,
+          "missed_by_projection": 1,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 1,
+          "previous": 1,
+          "projected": 3,
+          "exhaustive": 4,
+          "combined": 4,
+          "missed_by_projection": 1,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 2,
+          "exhaustive": 3,
+          "combined": 3,
+          "missed_by_projection": 1,
+          "unique_to_projection": 0
+        }
+      }
+    },
+    {
+      "seed": 18120405,
+      "control": {
+        "projection_s": 0.1096997609997743,
+        "full_grid_s": 33.79276440600006,
+        "disagreements": 0,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 0,
+        "different_winner": 0,
+        "trials_including_repeats": 6209,
+        "empty": 0,
+        "flags": {
+          "short": 3,
+          "previous": 3,
+          "projected": 3,
+          "exhaustive": 3,
+          "combined": 3
+        },
+        "prefix": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        }
+      },
+      "injected": {
+        "projection_s": 0.07820045000016762,
+        "full_grid_s": 27.20175022400008,
+        "disagreements": 0,
+        "full_only": 3,
+        "projected_only": 0,
+        "both": 1,
+        "different_winner": 1,
+        "trials_including_repeats": 6230,
+        "empty": 0,
+        "flags": {
+          "short": 3,
+          "previous": 3,
+          "projected": 4,
+          "exhaustive": 7,
+          "combined": 7
+        },
+        "prefix": {
+          "short": 0,
+          "previous": 1,
+          "projected": 2,
+          "exhaustive": 5,
+          "combined": 5,
+          "missed_by_projection": 3,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 1,
+          "projected": 2,
+          "exhaustive": 5,
+          "combined": 5,
+          "missed_by_projection": 3,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 1,
+          "projected": 2,
+          "exhaustive": 5,
+          "combined": 5,
+          "missed_by_projection": 3,
+          "unique_to_projection": 0
+        }
+      }
+    },
+    {
+      "seed": 18120406,
+      "control": {
+        "projection_s": 0.07720461799999612,
+        "full_grid_s": 36.06834331000027,
+        "disagreements": 0,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 0,
+        "different_winner": 0,
+        "trials_including_repeats": 6146,
+        "empty": 0,
+        "flags": {
+          "short": 1,
+          "previous": 1,
+          "projected": 1,
+          "exhaustive": 1,
+          "combined": 1
+        },
+        "prefix": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        }
+      },
+      "injected": {
+        "projection_s": 0.08892051800012268,
+        "full_grid_s": 37.550584159999744,
+        "disagreements": 0,
+        "full_only": 1,
+        "projected_only": 0,
+        "both": 6,
+        "different_winner": 1,
+        "trials_including_repeats": 6167,
+        "empty": 0,
+        "flags": {
+          "short": 2,
+          "previous": 2,
+          "projected": 7,
+          "exhaustive": 8,
+          "combined": 8
+        },
+        "prefix": {
+          "short": 1,
+          "previous": 1,
+          "projected": 6,
+          "exhaustive": 8,
+          "combined": 8,
+          "missed_by_projection": 2,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 1,
+          "projected": 6,
+          "exhaustive": 8,
+          "combined": 8,
+          "missed_by_projection": 2,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 6,
+          "exhaustive": 8,
+          "combined": 8,
+          "missed_by_projection": 2,
+          "unique_to_projection": 0
+        }
+      }
+    },
+    {
+      "seed": 18120407,
+      "control": {
+        "projection_s": 0.06829604699942138,
+        "full_grid_s": 25.661073971000405,
+        "disagreements": 0,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 0,
+        "different_winner": 0,
+        "trials_including_repeats": 6146,
+        "empty": 0,
+        "flags": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0
+        },
+        "prefix": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 0,
+          "projected": 0,
+          "exhaustive": 0,
+          "combined": 0,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        }
+      },
+      "injected": {
+        "projection_s": 0.08311433800008672,
+        "full_grid_s": 26.931745001999843,
+        "disagreements": 0,
+        "full_only": 0,
+        "projected_only": 0,
+        "both": 3,
+        "different_winner": 1,
+        "trials_including_repeats": 6209,
+        "empty": 0,
+        "flags": {
+          "short": 2,
+          "previous": 2,
+          "projected": 5,
+          "exhaustive": 5,
+          "combined": 5
+        },
+        "prefix": {
+          "short": 2,
+          "previous": 2,
+          "projected": 5,
+          "exhaustive": 5,
+          "combined": 5,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "extended": {
+          "short": 1,
+          "previous": 2,
+          "projected": 5,
+          "exhaustive": 5,
+          "combined": 5,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        },
+        "full": {
+          "short": 0,
+          "previous": 1,
+          "projected": 5,
+          "exhaustive": 5,
+          "combined": 5,
+          "missed_by_projection": 0,
+          "unique_to_projection": 0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "control": {
+      "flags": {
+        "short": 9,
+        "previous": 9,
+        "projected": 9,
+        "exhaustive": 9,
+        "combined": 9
+      },
+      "prefix": {
+        "short": 0,
+        "previous": 0,
+        "projected": 0,
+        "exhaustive": 0,
+        "combined": 0,
+        "missed_by_projection": 0,
+        "unique_to_projection": 0
+      },
+      "extended": {
+        "short": 0,
+        "previous": 0,
+        "projected": 0,
+        "exhaustive": 0,
+        "combined": 0,
+        "missed_by_projection": 0,
+        "unique_to_projection": 0
+      },
+      "full": {
+        "short": 0,
+        "previous": 0,
+        "projected": 0,
+        "exhaustive": 0,
+        "combined": 0,
+        "missed_by_projection": 0,
+        "unique_to_projection": 0
+      },
+      "full_only": 0,
+      "projected_only": 0,
+      "both": 0,
+      "different_winner": 0,
+      "disagreements": 2,
+      "empty": 0,
+      "projection_s_median": 0.07275033249970875,
+      "full_grid_s_median": 34.93055385800017
+    },
+    "injected": {
+      "flags": {
+        "short": 19,
+        "previous": 19,
+        "projected": 39,
+        "exhaustive": 48,
+        "combined": 48
+      },
+      "prefix": {
+        "short": 8,
+        "previous": 12,
+        "projected": 32,
+        "exhaustive": 43,
+        "combined": 43,
+        "missed_by_projection": 11,
+        "unique_to_projection": 0,
+        "projected_gain_pp_95": [
+          2.5390625,
+          5.46875
+        ],
+        "exhaustive_gain_pp_95": [
+          4.4921875,
+          7.817382812499929
+        ],
+        "combined_gain_pp_95": [
+          4.4921875,
+          7.817382812499929
+        ]
+      },
+      "extended": {
+        "short": 6,
+        "previous": 10,
+        "projected": 31,
+        "exhaustive": 43,
+        "combined": 43,
+        "missed_by_projection": 12,
+        "unique_to_projection": 0,
+        "projected_gain_pp_95": [
+          2.5390625,
+          5.859375
+        ],
+        "exhaustive_gain_pp_95": [
+          4.6875,
+          8.3984375
+        ],
+        "combined_gain_pp_95": [
+          4.6875,
+          8.3984375
+        ]
+      },
+      "full": {
+        "short": 1,
+        "previous": 4,
+        "projected": 27,
+        "exhaustive": 41,
+        "combined": 41,
+        "missed_by_projection": 14,
+        "unique_to_projection": 0,
+        "projected_gain_pp_95": [
+          2.9296875,
+          6.254882812499929
+        ],
+        "exhaustive_gain_pp_95": [
+          5.078125,
+          9.5703125
+        ],
+        "combined_gain_pp_95": [
+          5.078125,
+          9.5703125
+        ]
+      },
+      "full_only": 11,
+      "projected_only": 0,
+      "both": 24,
+      "different_winner": 4,
+      "disagreements": 0,
+      "empty": 0,
+      "projection_s_median": 0.08533039400003872,
+      "full_grid_s_median": 37.958866599999965
+    }
+  }
+}

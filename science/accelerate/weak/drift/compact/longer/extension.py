@@ -51,10 +51,10 @@ def load(old, extra):
     return raw.reshape(-1, 4)
 
 
-def noise(seed):
+def noise(seed, length=BINS):
     rng = np.random.default_rng(seed)
-    x = np.empty((BINS, 4), dtype="i1")
-    for start in range(0, BINS, N // 64):
+    x = np.empty((length, 4), dtype="i1")
+    for start in range(0, length, N // 64):
         v = x[start : start + N // 64]
         v[:] = np.clip(np.rint(rng.normal(0, 32, size=v.shape)), -128, 127)
     return x
@@ -64,6 +64,7 @@ def inject(x, plan):
     # The same integer carriers repeat every N/64 samples. Fractional
     # frequency and drift continue in physical time beyond the prefix.
     size = N // 64
+    ensure(len(x) in (BINS, 2 * BINS) and len(x) % size == 0, "Injection length")
     rms = np.sqrt(
         (x[:N].astype("f4") ** 2).mean(axis=0, dtype=float).reshape(2, 2).sum(axis=1)
     )
@@ -76,7 +77,7 @@ def inject(x, plan):
             )
             waves[g, pol] = np.fft.ifft(waves[g, pol], norm="forward")
     y = np.empty_like(x)
-    for start in range(0, BINS, size):
+    for start in range(0, len(x), size):
         u = (np.arange(size, dtype="f8") + start) / N - 0.5
         t2 = u * u
         tones = np.zeros((2, size), dtype="c8")
@@ -91,7 +92,10 @@ def inject(x, plan):
             np.rint(z + x[start : start + size]), -128, 127
         ).astype("i1")
     rng = np.random.default_rng(17123512)
-    for i in np.r_[rng.integers(0, N, 32), rng.integers(N, BINS, 32)]:
+    checks = [rng.integers(0, N, 32), rng.integers(N, BINS, 32)]
+    if len(x) > BINS:
+        checks.append(rng.integers(BINS, len(x), 64))
+    for i in np.concatenate(checks):
         u = i / N - 0.5
         turns = (
             carrier * i % N / N

@@ -1,5 +1,7 @@
 # Findings for the projects behind this work
 
+[Research guide](../../../science/README.md) · [Data and skill credits](../../../RESEARCH-CREDITS.md#observations-and-reference-data)
+
 [Experiment](README.md) · [AI and training](training.md) · [Measurements](measurements.json)
 
 We thank the observing teams and the authors of all seven skills. Links below
@@ -17,7 +19,8 @@ are zero. The next 125 headers show 16,384 each. The nominal ratio of
 134,217,728 payload bytes to 8,192 packet bytes is 16,384. Our conservative
 choice was to start at block 1. The [format and timing guides](https://github.com/UCBerkeleySETI/breakthrough/tree/master/doc)
 could help readers by explaining the startup counter convention. We cannot
-infer payload damage from those values alone.
+infer payload damage from those values alone. We asked about the
+[startup convention in issue #20](https://github.com/UCBerkeleySETI/breakthrough/issues/20).
 
 To reproduce the first two checks, read 7,168 bytes at offsets 0 and
 134,224,896 of the [source file](https://bldata.berkeley.edu/ATLAS/GB_ATLAS_raw/blc23_guppi_61027_17226_DIAG_3I_ATLAS_0013.0000.raw)

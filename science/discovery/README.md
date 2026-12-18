@@ -1,5 +1,7 @@
 # Discovery register
 
+[Research guide](../README.md) · [Data and skill credits](../../RESEARCH-CREDITS.md#observations-and-reference-data)
+
 Use this register to search for previously unrecognized features and revisit unexplained observations with new methods. Each record links to the telescope data and retains the original model assessment. Add dated follow-ups under the same candidate ID so others can see which hypotheses have been tested.
 
 ## Green Bank 3I/ATLAS · 2025-12-18

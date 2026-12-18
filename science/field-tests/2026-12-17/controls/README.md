@@ -1,5 +1,7 @@
 # How many extra lines can we recover at the same observed noise count?
 
+[Research guide](../../../../science/README.md) · [Data and skill credits](../../../../RESEARCH-CREDITS.md#statistical-analysis)
+
 **Open SETI Atlas · 17 December 2026 · Exploratory follow-up**
 
 On a recorded background we localized **20 of 1,024** injected lines at the

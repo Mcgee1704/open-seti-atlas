@@ -1,5 +1,7 @@
 # What the AI learns and who makes the decision
 
+[Research guide](../../../science/README.md) · [Data and skill credits](../../../RESEARCH-CREDITS.md#research-skills)
+
 **Open SETI Atlas · 17 December 2026** · [Field experiment](README.md)
 
 A review score answers a practical question. If an observer can look at

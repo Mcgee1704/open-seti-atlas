@@ -60,3 +60,13 @@ against held-out examples before considering integration. CI checks public
 fixtures without credentials. A model's claims about signal origin still need
 scientific review. Maintainers can inspect pending submissions with
 `gh pr list --state open`.
+
+## Credit sources and share findings
+
+When a result depends on an external dataset, skill or example, cite the
+original team and the revision used. Link the experiment to its entry in
+[Data and skill credits](RESEARCH-CREDITS.md) and link back from that entry.
+Record exactly what was tested and what remains uncertain. Include negative
+results and [check existing discussions](RESEARCH-CREDITS.md#share-a-new-finding)
+before proposing a new issue or change. Use public project channels for
+reproducible findings and keep private materials local.

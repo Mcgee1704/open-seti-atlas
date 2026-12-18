@@ -1,0 +1,54 @@
+{
+  "separation_hz": 0.04470348358154297,
+  "offset_in_old_bins": 0.25,
+  "trials": [
+    {
+      "blocks": 125,
+      "phase_degrees": 0,
+      "depth_db": null,
+      "resolved": false
+    },
+    {
+      "blocks": 125,
+      "phase_degrees": 90,
+      "depth_db": null,
+      "resolved": false
+    },
+    {
+      "blocks": 125,
+      "phase_degrees": 180,
+      "depth_db": null,
+      "resolved": false
+    },
+    {
+      "blocks": 125,
+      "phase_degrees": 270,
+      "depth_db": null,
+      "resolved": false
+    },
+    {
+      "blocks": 250,
+      "phase_degrees": 0,
+      "depth_db": 5.095242235058288,
+      "resolved": false
+    },
+    {
+      "blocks": 250,
+      "phase_degrees": 90,
+      "depth_db": null,
+      "resolved": false
+    },
+    {
+      "blocks": 250,
+      "phase_degrees": 180,
+      "depth_db": null,
+      "resolved": false
+    },
+    {
+      "blocks": 250,
+      "phase_degrees": 270,
+      "depth_db": null,
+      "resolved": false
+    }
+  ]
+}

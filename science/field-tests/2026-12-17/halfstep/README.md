@@ -1,5 +1,7 @@
 # A faster first pass and a separate half-bin search
 
+[Research guide](../../../../science/README.md) · [Data and skill credits](../../../../RESEARCH-CREDITS.md#gpu-optimization)
+
 **Open SETI Atlas · 17 December 2026 · Green Bank blc23, scan 0013, channel 0**
 
 The 33-rate first pass took **4.132 s** on one GTX 1060 and i7-6700K,
@@ -11,6 +13,10 @@ The weakest group improved on one of them.
 [Data and original study](../README.md) · [Earlier controls](../controls/README.md) ·
 [Speed](speed.json) · [Complete shifted grid](complete.json) ·
 [Selected neighbours](selected.json) · [Fresh simulations](fresh.json)
+
+[Next experiment with twice the duration](../../2026-12-18/README.md) ·
+[Paired arithmetic](../../2026-12-18/math/README.md) ·
+[Additional per-band validation](../../2026-12-18/check_groups.py)
 
 ## Original 80 blocks, unchanged search
 

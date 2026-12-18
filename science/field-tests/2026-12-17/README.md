@@ -1,5 +1,7 @@
 # When a longer observation helps a weak line
 
+[Research guide](../../../science/README.md) · [Data and skill credits](../../../RESEARCH-CREDITS.md#research-skills)
+
 **Open SETI Atlas · 17 December 2026 · Green Bank · single-computer experiment**
 
 Extending a coherent measurement from 14.32 to 22.37 seconds reduced the native

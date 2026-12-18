@@ -1,5 +1,7 @@
 # What survived the follow-up of 45 candidate channels?
 
+[Radio Astronomer](../../../../RESEARCH-CREDITS.md#radio-astronomer) · [Data sources](../../../../RESEARCH-CREDITS.md#observations-and-reference-data)
+
 [Deutsch · Bericht und Anleitung](DE.md)
 
 **12 December 2026 · Green Bank Telescope · 3I/ATLAS.** We followed all 45 channels from the [original candidate register](../../gbt-0013.json). No candidate met the recurring narrow-line test. The strongest lead from the original classifier, channel 514 at 2062.494278 MHz, has a measurable instrumental explanation. These are Open SETI Atlas measurements of public Breakthrough Listen observations from 18 December 2025. All 45 IDs remain available for future searches. The CSV records channel 514’s model dependence and keeps the remaining channels open for other signal hypotheses. [Results for each candidate (CSV)](candidate-summary.csv) · [Observatory release](https://seti.berkeley.edu/atlas/)
