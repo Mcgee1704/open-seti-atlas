@@ -39,3 +39,5 @@ Publish a dated follow-up through an issue or pull request with the ID, data dig
 **[17 December 2026 · Short drift search](followups/2026-12-17/README.md)** adds 832 windows in the fifth strip and tests the previous lead in 35 held-out ATA pairs. No new matching pair or independent confirmation was found. [Measurements](followups/2026-12-17/events.csv) · [Next blocks](followups/2026-12-17/inventory.json)
 
 **[18 December 2026 · Completion of strip five](followups/2026-12-18/README.md)** adds 1,216 windows. Neither prior long track showed a target excess at the second telescope. [Measurements](followups/2026-12-18/events.csv) · [Interpretation](followups/2026-12-18/interpretation.json)
+
+**[19 December 2026 · Sixth strip](followups/2026-12-19/README.md)** adds 2,048 windows and completes 14 truncated comparisons. A rising fit at 7181.664372 MHz awaits a held-out check. [Measurements](followups/2026-12-19/events.csv) · [Interpretation](followups/2026-12-19/interpretation.json)

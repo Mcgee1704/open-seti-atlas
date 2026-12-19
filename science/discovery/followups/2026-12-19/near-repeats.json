@@ -1,0 +1,15 @@
+{
+  "windows": 12288,
+  "pairs": 184320,
+  "one_crossing_by_role": {
+    "ON-OFF": 8673,
+    "ON-ON": 5734,
+    "OFF-ON": 8385,
+    "OFF-OFF": 5554
+  },
+  "within_tolerance": {
+    "ON-OFF": 2,
+    "ON-ON": 2,
+    "OFF-ON": 4
+  }
+}

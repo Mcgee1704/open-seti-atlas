@@ -1,0 +1,52 @@
+{
+  "fixed": {
+    "maximum": 3.991273140876003,
+    "rank": 8,
+    "median_rank": 39,
+    "top4": 4,
+    "count_rank": 10
+  },
+  "reverse": {
+    "maximum": 3.5780181945645415,
+    "rank": 20,
+    "median_rank": 5,
+    "top4": 5,
+    "count_rank": 5
+  },
+  "free": {
+    "maximum": 4.918511119639355,
+    "rank": 3,
+    "median_rank": 5,
+    "top4": 2,
+    "count_rank": 46
+  },
+  "free_reverse": {
+    "maximum": 4.299398517111094,
+    "rank": 29,
+    "median_rank": 15,
+    "top4": 3,
+    "count_rank": 31
+  },
+  "without_strongest": {
+    "removed": "fil_60864_29579_65100708_JPLH_ATLAS_0001",
+    "maximum": 3.715066762277015,
+    "rank": 20,
+    "median_rank": 40,
+    "top4": 3,
+    "count_rank": 27
+  },
+  "first20": {
+    "maximum": 3.292594845662413,
+    "rank": 25,
+    "median_rank": 53,
+    "top4": 2,
+    "count_rank": 20
+  },
+  "last21": {
+    "maximum": 3.991273140876003,
+    "rank": 5,
+    "median_rank": 27,
+    "top4": 2,
+    "count_rank": 23
+  }
+}

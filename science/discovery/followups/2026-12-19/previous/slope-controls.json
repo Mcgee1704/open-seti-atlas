@@ -1,0 +1,85 @@
+{
+  "anchors": [
+    {
+      "mode": "fixed",
+      "beam": 0,
+      "offset_bins": 0,
+      "maximum": 3.991273140876003,
+      "second": 3.715066762277015,
+      "scan": "fil_60864_29579_65100708_JPLH_ATLAS_0001",
+      "free_slope": 0.5,
+      "max_rank": 8,
+      "second_rank": 3
+    },
+    {
+      "mode": "fixed",
+      "beam": 1,
+      "offset_bins": 0,
+      "maximum": 3.5780181945645415,
+      "second": 3.563688386682665,
+      "scan": "fil_60864_19074_64459533_JPLH_ATLAS_0001",
+      "free_slope": -0.25,
+      "max_rank": 20,
+      "second_rank": 3
+    },
+    {
+      "mode": "near",
+      "beam": 0,
+      "offset_bins": 0,
+      "maximum": 4.778463355375248,
+      "second": 3.991273140876003,
+      "scan": "fil_60864_32822_65298645_JPLH_ATLAS_0001",
+      "free_slope": -1.85,
+      "max_rank": 1,
+      "second_rank": 2
+    },
+    {
+      "mode": "near",
+      "beam": 1,
+      "offset_bins": 0,
+      "maximum": 3.617352320355228,
+      "second": 3.6150900068615526,
+      "scan": "fil_60864_17864_64385681_JPLH_ATLAS_0001",
+      "free_slope": -1.9,
+      "max_rank": 42,
+      "second_rank": 14
+    },
+    {
+      "mode": "free",
+      "beam": 0,
+      "offset_bins": 0,
+      "maximum": 4.918511119639355,
+      "second": 4.778463355375248,
+      "scan": "fil_60864_29579_65100708_JPLH_ATLAS_0001",
+      "free_slope": 0.5,
+      "max_rank": 3,
+      "second_rank": 1
+    },
+    {
+      "mode": "free",
+      "beam": 1,
+      "offset_bins": 0,
+      "maximum": 4.299398517111094,
+      "second": 3.9899529321680345,
+      "scan": "fil_60864_28365_65026611_JPLH_ATLAS_0001",
+      "free_slope": 0.7,
+      "max_rank": 29,
+      "second_rank": 38
+    }
+  ],
+  "exceeding_at_any_slope": [
+    3,
+    1
+  ],
+  "exceeding_at_near_slope": [
+    1,
+    0
+  ],
+  "tested_rates": [
+    -2.0,
+    -1.95,
+    -1.9,
+    -1.85
+  ],
+  "selection": "Exploratory after viewing the two highest free contrasts. No calibrated false alarm probability."
+}

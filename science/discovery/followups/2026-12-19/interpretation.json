@@ -1,0 +1,431 @@
+{
+  "analysis_date": "2026-12-19",
+  "observation_date": "2025-12-18",
+  "target": "3I/ATLAS",
+  "source_revision": "8b341ac7519d451556eeb43d29773c1f9613aee4",
+  "manifest_sha256": "35d822a2fc54afff1b83382bc60ba2ad7d02fa65b91e4c13f52306801de9fa57",
+  "sources": [
+    "sources.json",
+    "samples.json",
+    "previous/ata-samples.json",
+    "second/ata-samples.json",
+    "https://arxiv.org/pdf/2512.18142",
+    "https://seti.berkeley.edu/atlas/",
+    "ata-samples.json"
+  ],
+  "coverage": {
+    "windows": 2048,
+    "rows": 12288,
+    "center_mhz_range": [
+      7128.842353820801,
+      7313.501358032227
+    ],
+    "origin_bandwidth_hz": 5859375.0
+  },
+  "rates": {
+    "blocks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "windows": 2048,
+    "counts": {
+      "0045": 174,
+      "0046": 189,
+      "0047": 188,
+      "0048": 189,
+      "0049": 163,
+      "0050": 151
+    },
+    "on": 525,
+    "off": 529,
+    "n_per_role": 6144,
+    "delta": -0.000651041666666667,
+    "delta_block_interval_95": [
+      -0.011067708333333332,
+      0.009765625
+    ],
+    "pair_differences": [
+      -15,
+      -1,
+      12
+    ],
+    "at_least_of_20": 13,
+    "at_least_of_8": 6
+  },
+  "selected": {
+    "candidate_id": "GBT-61027-blc26-0049-C26-b45-f165888",
+    "window_id": "C26-b45-f165888",
+    "scan": "0049",
+    "anchor_mhz": 7181.664372143417,
+    "rate_hz_s": 0.5,
+    "duration_s": 48.676296021333286,
+    "score": 6.460718632798014,
+    "reference_lines": 0,
+    "fixed_ON_covered": 2,
+    "fixed_ON_above": 0,
+    "fixed_ON_max": 3.4284956006020226,
+    "fixed_OFF_covered": 3,
+    "fixed_OFF_above": 0,
+    "fixed_OFF_max": 2.6299796074492083,
+    "drift_ON_covered": 2,
+    "drift_ON_above": 0,
+    "drift_ON_max": 2.055611269161855,
+    "drift_OFF_covered": 3,
+    "drift_OFF_above": 0,
+    "drift_OFF_max": 2.741680383728558,
+    "eligible": true
+  },
+  "frequency_bin_hz": 2.7939677238464355,
+  "slope_step_hz_s": 0.05,
+  "uncertainty": "Selected grid fits, no independent parameter errors. The block interval describes variation within one observing date.",
+  "origin": "unresolved",
+  "independently_confirmed": false,
+  "novelty": "Additional frequency coverage. No new astronomical source established.",
+  "modulation": "undetermined",
+  "ata": {
+    "previous": {
+      "candidate_id": "GBT-61027-blc26-0049-C26-b45-f140288",
+      "paired_scans": 41,
+      "rank": 8,
+      "reverse": 20,
+      "top4": 4,
+      "top_counts": [
+        4,
+        5
+      ],
+      "difference": -1,
+      "fixed": 188,
+      "any_of_81": 256,
+      "any_of_162": 256,
+      "without_strongest_rank": 20,
+      "power_correlation": {
+        "median": 0.03512292727828026,
+        "rank": 55,
+        "control_median": 0.04604035243391991
+      }
+    },
+    "second": {
+      "candidate_id": "GBT-61027-blc26-0049-C26-b63-f151552",
+      "paired_scans": 41,
+      "rank": 25,
+      "reverse": 60,
+      "top4": 1,
+      "top_counts": [
+        1,
+        4
+      ],
+      "difference": -3,
+      "fixed": 224,
+      "any_of_81": 256,
+      "any_of_162": 256,
+      "without_strongest_rank": 79,
+      "power_correlation": {
+        "median": 0.04772869497537613,
+        "rank": 46,
+        "control_median": 0.05206521227955818
+      }
+    },
+    "pilot": {
+      "candidate_id": "GBT-61027-blc26-0049-C26-b45-f165888",
+      "paired_scans": 6,
+      "rank": 14,
+      "reverse": 40,
+      "top4": 2,
+      "reverse_top4": 0
+    }
+  },
+  "beam_assignments": 256,
+  "catalogue": {
+    "windows": 12288,
+    "crossings": 6196,
+    "matches": 15,
+    "involves_new": 0,
+    "comparisons_per_mode_involving_new": 4978990,
+    "tolerance_variants": 81,
+    "range_matches": [
+      8,
+      17
+    ]
+  },
+  "execution": {
+    "batch": "opencl",
+    "batch_sum_s": 40.40834199499659,
+    "reference_checks": 384,
+    "fallbacks": 0,
+    "pair_wall_s": 1.719,
+    "pair_sections": [
+      "2026-12-14",
+      "2026-12-14/extension",
+      "2026-12-14/next",
+      "2026-12-14/next/remainder",
+      "2026-12-14/third",
+      "2026-12-14/third/remainder",
+      "2026-12-15",
+      "2026-12-15/fourth",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "ranked_per_model": 2048
+  },
+  "supplement": {
+    "classic": {
+      "seconds": 265.4086101830035,
+      "spectra": 12288,
+      "groups": 2048,
+      "fits": 737280,
+      "distinct_track_trials": 40976739840,
+      "unavailable_edge_trials": 802755072
+    },
+    "weak_power": {
+      "windows": 2048,
+      "cutoff": 3.5504697383066306,
+      "flags": 22,
+      "seconds": 29.628560785000445
+    },
+    "fixed_off": {
+      "original_marks": 22,
+      "persistent_off_to_review": 2,
+      "removed": 0,
+      "seconds": 0.013178800996684004
+    },
+    "voltage": {
+      "channel": 2,
+      "status": "pending",
+      "new_channels": 0,
+      "required": 80,
+      "cached": 75,
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS_raw/blc23_guppi_61027_17226_DIAG_3I_ATLAS_0013.0000.raw",
+      "verified_blocks": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "missing_blocks": [
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "limit_s": 300,
+      "reused_channels": 0,
+      "control_channel": 0,
+      "pending": [
+        "17 rates",
+        "16 intermediate rates",
+        "channel center review"
+      ]
+    }
+  },
+  "resume": "inventory.json",
+  "shape": {
+    "best_slopes_hz_s": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "score_without_strongest": 5.700844603273906,
+    "positive_rows": 8,
+    "recorder_offset_bins": 166242.0
+  },
+  "interpretation": "No target excess or new primary repeat. Both halves of the selected rising fit favor +0.50 Hz/s. The pilot has two top-four visits versus zero reversed, but the maximum ranks only 14 of 81. Origin unresolved. Persistent reference power disfavors a directional interpretation of the stronger stationary feature.",
+  "next_test": "Rank the difference in top-four visit counts between beam directions among 81 positions. Use the held-out visits only.",
+  "additional_checks": {
+    "recovered_trials": {
+      "previously_incomplete": 14,
+      "complete": 14,
+      "crossings": 0,
+      "peak": 3.7294694252647806
+    },
+    "weaker_companions": {
+      "windows": 12288,
+      "pairs": 184320,
+      "one_crossing_by_role": {
+        "ON-OFF": 8673,
+        "ON-ON": 5734,
+        "OFF-ON": 8385,
+        "OFF-OFF": 5554
+      },
+      "within_tolerance": {
+        "ON-OFF": 2,
+        "ON-ON": 2,
+        "OFF-ON": 4
+      }
+    },
+    "reference_persistence": {
+      "anchor_mhz": 7272.406612,
+      "reference_top_four_rows": [
+        49,
+        44,
+        37
+      ],
+      "rows_per_visit": 49,
+      "assessment": "likely interference",
+      "source": "visit-pair.csv"
+    },
+    "exploratory_slope_control": "previous/slope-controls.json"
+  },
+  "follow_up": [
+    {
+      "candidate_id": "GBT-61027-blc26-0049-C26-b45-f165888",
+      "priority": 1,
+      "remaining_pairs": 35,
+      "exclude_zero_based": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40
+      ],
+      "rate_hz_s": 0.5,
+      "test": "Rank the difference in top-four visit counts between beam directions among 81 positions. Use the held-out visits only.",
+      "plan": "pilot-control.json"
+    },
+    {
+      "candidate_id": "GBT-61027-blc26-0049-C26-b45-f140288",
+      "priority": 2,
+      "test": "Check a separate epoch with a prespecified slope range."
+    },
+    {
+      "priority": 3,
+      "test": "New epoch at 7255.237403 MHz with simultaneous reference beams, different receiver tuning and a second observatory."
+    }
+  ]
+}

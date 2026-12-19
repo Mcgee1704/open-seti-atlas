@@ -1,0 +1,32 @@
+{
+  "median_beam0": {
+    "median": 0.023989912122488022,
+    "rank": 16,
+    "control_median": 0.0
+  },
+  "median_beam1": {
+    "median": 0.008781940676271915,
+    "rank": 30,
+    "control_median": 0.0006173363653942943
+  },
+  "correlation": {
+    "median": 0.03512292727828026,
+    "rank": 55,
+    "control_median": 0.04604035243391991
+  },
+  "max_simultaneous_min": {
+    "median": 1.3069489002227783,
+    "rank": 70,
+    "control_median": 1.3780186176300049
+  },
+  "peak0": {
+    "median": 2.4298882484436035,
+    "rank": 7,
+    "control_median": 2.336852550506592
+  },
+  "peak1": {
+    "median": 2.3725998401641846,
+    "rank": 29,
+    "control_median": 2.3285629749298096
+  }
+}

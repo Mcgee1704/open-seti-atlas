@@ -1,0 +1,156 @@
+[
+  {
+    "candidate_id": "GBT-61027-blc26-0047-C26-b0-f175104",
+    "other_tests": 378,
+    "above": 0,
+    "peak": {
+      "scan": "0047",
+      "block": 19,
+      "frequency_mhz": 7257.812479676483,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 4.104631818197366,
+      "start_row": 7,
+      "adjustment_bin": -2,
+      "valid_trials": 210
+    },
+    "fixed_refit_minus_grid_score": 6.180087552820623e-09,
+    "grid_reconstruction_error": 9.769962616701378e-15,
+    "relative_bin": 174769.94073665363,
+    "anchor_mhz": 7313.476542176483,
+    "reference_lines": 0
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0047-C26-b14-f194560",
+    "other_tests": 378,
+    "above": 0,
+    "peak": {
+      "scan": "0049",
+      "block": 27,
+      "frequency_mhz": 7234.320674557239,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 4.256768624579054,
+      "start_row": 20,
+      "adjustment_bin": 0,
+      "valid_trials": 190
+    },
+    "fixed_refit_minus_grid_score": -1.7763568394002505e-15,
+    "grid_reconstruction_error": 1.7763568394002505e-15,
+    "relative_bin": 194206.5,
+    "anchor_mhz": 7272.406612057239,
+    "reference_lines": 3
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0049-C26-b19-f191488",
+    "other_tests": 378,
+    "above": 0,
+    "peak": {
+      "scan": "0047",
+      "block": 25,
+      "frequency_mhz": 7240.18825610819,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 4.212572384668034,
+      "start_row": 28,
+      "adjustment_bin": 0,
+      "valid_trials": 170
+    },
+    "fixed_refit_minus_grid_score": 7.999566342675735e-09,
+    "grid_reconstruction_error": 4.1744385725905886e-14,
+    "relative_bin": 191269.26100423178,
+    "anchor_mhz": 7257.76638110819,
+    "reference_lines": 0
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0047-C26-b24-f177152",
+    "other_tests": 378,
+    "above": 0,
+    "peak": {
+      "scan": "0047",
+      "block": 18,
+      "frequency_mhz": 7260.735628921757,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 3.726016066163884,
+      "start_row": 1,
+      "adjustment_bin": -1,
+      "valid_trials": 170
+    },
+    "fixed_refit_minus_grid_score": 1.2441388719253155e-07,
+    "grid_reconstruction_error": 8.881784197001252e-15,
+    "relative_bin": 177110.07325520832,
+    "anchor_mhz": 7243.157503921757,
+    "reference_lines": 0
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0047-C26-b27-f166912",
+    "other_tests": 378,
+    "above": 0,
+    "peak": {
+      "scan": "0047",
+      "block": 28,
+      "frequency_mhz": 7231.467327779307,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 4.389152014255421,
+      "start_row": 31,
+      "adjustment_bin": 0,
+      "valid_trials": 190
+    },
+    "fixed_refit_minus_grid_score": 9.701012526619479e-08,
+    "grid_reconstruction_error": 5.329070518200751e-15,
+    "relative_bin": 166883.09128027342,
+    "anchor_mhz": 7234.397015279307,
+    "reference_lines": 1
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0049-C26-b45-f165888",
+    "other_tests": 378,
+    "above": 0,
+    "peak": {
+      "scan": "0045",
+      "block": 11,
+      "frequency_mhz": 7281.273747143417,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 4.008523748142164,
+      "start_row": 25,
+      "adjustment_bin": 0,
+      "valid_trials": 210
+    },
+    "fixed_refit_minus_grid_score": -2.1847428754995235e-08,
+    "grid_reconstruction_error": 1.270095140171179e-13,
+    "relative_bin": 166263.23297102866,
+    "anchor_mhz": 7181.664372143417,
+    "reference_lines": 0
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b59-f195584",
+    "other_tests": 378,
+    "above": 0,
+    "peak": {
+      "scan": "0047",
+      "block": 20,
+      "frequency_mhz": 7254.825628030795,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 3.8778028975787735,
+      "start_row": 17,
+      "adjustment_bin": -2,
+      "valid_trials": 170
+    },
+    "fixed_refit_minus_grid_score": -9.126464384223709e-08,
+    "grid_reconstruction_error": 1.7763568394002505e-15,
+    "relative_bin": 195229.78542285156,
+    "anchor_mhz": 7140.567815530795,
+    "reference_lines": 0
+  }
+]
