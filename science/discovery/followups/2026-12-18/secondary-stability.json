@@ -1,0 +1,258 @@
+[
+  {
+    "candidate_id": "GBT-61027-blc26-0049-C26-b63-f151552",
+    "duration_rows": 16,
+    "whole": {
+      "free": {
+        "part": "whole",
+        "rate_hz_s": 0.5,
+        "adjustment_bins": 0,
+        "score": 6.020484256753458
+      },
+      "stationary": {
+        "part": "whole",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": 1,
+        "score": 1.3370709791706432
+      },
+      "original": {
+        "part": "whole",
+        "rate_hz_s": 0.5,
+        "adjustment_bins": 0,
+        "score": 6.020484256753458
+      }
+    },
+    "first": {
+      "free": {
+        "part": "first",
+        "rate_hz_s": 0.5,
+        "adjustment_bins": 0,
+        "score": 4.787368435103548
+      },
+      "stationary": {
+        "part": "first",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": 2,
+        "score": 2.3905254756224488
+      },
+      "original": {
+        "part": "first",
+        "rate_hz_s": 0.5,
+        "adjustment_bins": 0,
+        "score": 4.787368435103548
+      }
+    },
+    "last": {
+      "free": {
+        "part": "last",
+        "rate_hz_s": 0.6,
+        "adjustment_bins": 1,
+        "score": 4.24804483317652
+      },
+      "stationary": {
+        "part": "last",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": 1,
+        "score": 2.0300098729976837
+      },
+      "original": {
+        "part": "last",
+        "rate_hz_s": 0.5,
+        "adjustment_bins": 0,
+        "score": 3.726882052850895
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0047-C26-b48-f133120",
+    "duration_rows": 16,
+    "whole": {
+      "free": {
+        "part": "whole",
+        "rate_hz_s": -0.35,
+        "adjustment_bins": 0,
+        "score": 6.001741600327098
+      },
+      "stationary": {
+        "part": "whole",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": 2,
+        "score": 1.2002331765736198
+      },
+      "original": {
+        "part": "whole",
+        "rate_hz_s": -0.35,
+        "adjustment_bins": 0,
+        "score": 6.001741600327098
+      }
+    },
+    "first": {
+      "free": {
+        "part": "first",
+        "rate_hz_s": -0.35,
+        "adjustment_bins": 0,
+        "score": 4.066488550238782
+      },
+      "stationary": {
+        "part": "first",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": -2,
+        "score": 1.4022356001013323
+      },
+      "original": {
+        "part": "first",
+        "rate_hz_s": -0.35,
+        "adjustment_bins": 0,
+        "score": 4.066488550238782
+      }
+    },
+    "last": {
+      "free": {
+        "part": "last",
+        "rate_hz_s": -0.35,
+        "adjustment_bins": 0,
+        "score": 4.421255818802602
+      },
+      "stationary": {
+        "part": "last",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": 0,
+        "score": 0.6636336779321613
+      },
+      "original": {
+        "part": "last",
+        "rate_hz_s": -0.35,
+        "adjustment_bins": 0,
+        "score": 4.421255818802602
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0047-C26-b33-f151552",
+    "duration_rows": 16,
+    "whole": {
+      "free": {
+        "part": "whole",
+        "rate_hz_s": 1.55,
+        "adjustment_bins": 0,
+        "score": 5.9518325518688355
+      },
+      "stationary": {
+        "part": "whole",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": -2,
+        "score": 2.1657441022822717
+      },
+      "original": {
+        "part": "whole",
+        "rate_hz_s": 1.55,
+        "adjustment_bins": 0,
+        "score": 5.9518325518688355
+      }
+    },
+    "first": {
+      "free": {
+        "part": "first",
+        "rate_hz_s": 1.45,
+        "adjustment_bins": 1,
+        "score": 3.290690905751958
+      },
+      "stationary": {
+        "part": "first",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": 1,
+        "score": 1.2186439960311732
+      },
+      "original": {
+        "part": "first",
+        "rate_hz_s": 1.55,
+        "adjustment_bins": 0,
+        "score": 3.2743953586561205
+      }
+    },
+    "last": {
+      "free": {
+        "part": "last",
+        "rate_hz_s": 1.55,
+        "adjustment_bins": 0,
+        "score": 5.142766957170454
+      },
+      "stationary": {
+        "part": "last",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": -1,
+        "score": 1.9916783117486083
+      },
+      "original": {
+        "part": "last",
+        "rate_hz_s": 1.55,
+        "adjustment_bins": 0,
+        "score": 5.142766957170454
+      }
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0049-C26-b53-f135168",
+    "duration_rows": 8,
+    "whole": {
+      "free": {
+        "part": "whole",
+        "rate_hz_s": 0.8,
+        "adjustment_bins": 0,
+        "score": 5.9651815494154095
+      },
+      "stationary": {
+        "part": "whole",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": 2,
+        "score": 1.6110501932403027
+      },
+      "original": {
+        "part": "whole",
+        "rate_hz_s": 0.75,
+        "adjustment_bins": 0,
+        "score": 5.937441167228406
+      }
+    },
+    "first": {
+      "free": {
+        "part": "first",
+        "rate_hz_s": 0.95,
+        "adjustment_bins": -1,
+        "score": 4.674488207104027
+      },
+      "stationary": {
+        "part": "first",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": 1,
+        "score": 1.9378623268153183
+      },
+      "original": {
+        "part": "first",
+        "rate_hz_s": 0.75,
+        "adjustment_bins": 0,
+        "score": 4.2751574950983215
+      }
+    },
+    "last": {
+      "free": {
+        "part": "last",
+        "rate_hz_s": 0.6,
+        "adjustment_bins": -1,
+        "score": 4.200042878762428
+      },
+      "stationary": {
+        "part": "last",
+        "rate_hz_s": 0.0,
+        "adjustment_bins": 2,
+        "score": 1.2431704478042254
+      },
+      "original": {
+        "part": "last",
+        "rate_hz_s": 0.75,
+        "adjustment_bins": 0,
+        "score": 4.12165232938843
+      }
+    }
+  }
+]

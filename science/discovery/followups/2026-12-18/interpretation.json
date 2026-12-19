@@ -1,0 +1,262 @@
+{
+  "analysis_date": "2026-12-18",
+  "observation_date": "2025-12-18",
+  "target": "3I/ATLAS",
+  "source_revision": "f1c29eff11abd3e47022f7b9a29b9893d2aa53e1",
+  "manifest_sha256": "4d249e3be0047a0202730acf98eb699044395b64371b87a4d7c3f82b3405439c",
+  "sources": [
+    "sources.json",
+    "samples.json",
+    "previous/ata-samples.json",
+    "second/ata-samples.json",
+    "https://arxiv.org/pdf/2512.18142",
+    "https://seti.berkeley.edu/atlas/"
+  ],
+  "coverage": {
+    "windows": 1216,
+    "rows": 7296,
+    "center_mhz_range": [
+      7128.933906555176,
+      7237.421035766602
+    ],
+    "origin_bandwidth_hz": 3479003.90625
+  },
+  "rates": {
+    "blocks": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "windows": 1216,
+    "counts": {
+      "0045": 107,
+      "0046": 104,
+      "0047": 95,
+      "0048": 90,
+      "0049": 110,
+      "0050": 92
+    },
+    "on": 312,
+    "off": 286,
+    "n_per_role": 3648,
+    "delta": 0.00712719298245614,
+    "delta_block_interval_95": [
+      -0.003289473684210526,
+      0.017817982456140347
+    ],
+    "pair_differences": [
+      3,
+      5,
+      18
+    ],
+    "at_least_of_20": 2,
+    "at_least_of_8": 1
+  },
+  "selected": {
+    "candidate_id": "GBT-61027-blc26-0049-C26-b45-f140288",
+    "window_id": "C26-b45-f140288",
+    "scan": "0049",
+    "anchor_mhz": 7181.737665706821,
+    "rate_hz_s": -1.95,
+    "duration_s": 36.507222015999965,
+    "score": 6.124098037241267,
+    "reference_lines": 0,
+    "fixed_ON_covered": 2,
+    "fixed_ON_above": 0,
+    "fixed_ON_max": 2.910005054848689,
+    "fixed_OFF_covered": 3,
+    "fixed_OFF_above": 0,
+    "fixed_OFF_max": 2.9546737972317274,
+    "drift_ON_covered": 1,
+    "drift_ON_above": 0,
+    "drift_ON_max": 2.462668273294254,
+    "drift_OFF_covered": 3,
+    "drift_OFF_above": 0,
+    "drift_OFF_max": 3.38284353526658,
+    "eligible": true
+  },
+  "frequency_bin_hz": 2.7939677238464355,
+  "slope_step_hz_s": 0.05,
+  "uncertainty": "Selected grid fits, no independent parameter errors. The block interval describes variation within one observing date.",
+  "origin": "unresolved",
+  "independently_confirmed": false,
+  "novelty": "Additional frequency coverage. No new astronomical source established.",
+  "modulation": "undetermined",
+  "ata": {
+    "previous": {
+      "candidate_id": "GBT-61027-blc26-0047-C26-b16-f157696",
+      "paired_scans": 41,
+      "rank": 32,
+      "reverse": 1,
+      "top4": 3,
+      "top_counts": [
+        3,
+        3
+      ],
+      "difference": 0,
+      "fixed": 160,
+      "any_of_81": 256,
+      "any_of_162": 256,
+      "without_strongest_rank": 56,
+      "power_correlation": {
+        "median": 0.0587061382830143,
+        "rank": 40,
+        "control_median": 0.057523056864738464
+      }
+    },
+    "second": {
+      "candidate_id": "GBT-61027-blc26-0047-C26-b22-f146432",
+      "paired_scans": 41,
+      "rank": 67,
+      "reverse": 33,
+      "top4": 1,
+      "top_counts": [
+        1,
+        2
+      ],
+      "difference": -1,
+      "fixed": 224,
+      "any_of_81": 256,
+      "any_of_162": 256,
+      "without_strongest_rank": 75,
+      "power_correlation": {
+        "median": 0.058667492121458054,
+        "rank": 40,
+        "control_median": 0.056844498962163925
+      }
+    }
+  },
+  "beam_assignments": 256,
+  "catalogue": {
+    "windows": 10240,
+    "crossings": 5142,
+    "matches": 15,
+    "involves_new": 0,
+    "comparisons_per_mode_involving_new": 2412775,
+    "tolerance_variants": 81,
+    "range_matches": [
+      8,
+      17
+    ]
+  },
+  "execution": {
+    "batch": "opencl",
+    "batch_sum_s": 30.9671121880001,
+    "reference_checks": 228,
+    "fallbacks": 0,
+    "pair_wall_s": 2.202,
+    "pair_sections": [
+      "2026-12-14",
+      "2026-12-14/extension",
+      "2026-12-14/next",
+      "2026-12-14/next/remainder",
+      "2026-12-14/third",
+      "2026-12-14/third/remainder",
+      "2026-12-15",
+      "2026-12-15/fourth",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18"
+    ],
+    "ranked_per_model": 1216
+  },
+  "supplement": {
+    "classic": {
+      "seconds": 185.79216566800005,
+      "spectra": 7296,
+      "groups": 1216,
+      "fits": 437760,
+      "distinct_track_trials": 24329939280,
+      "unavailable_edge_trials": 476635824
+    },
+    "weak_power": {
+      "windows": 1216,
+      "cutoff": 3.5504697383066306,
+      "flags": 2,
+      "seconds": 29.132984385999862
+    },
+    "fixed_off": {
+      "original_marks": 2,
+      "persistent_off_to_review": 0,
+      "removed": 0,
+      "seconds": 0.009635579000132566
+    },
+    "voltage": {
+      "status": "checked",
+      "channel": 1,
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS_raw/blc23_guppi_61027_17226_DIAG_3I_ATLAS_0013.0000.raw",
+      "input_sha256": "10e5d3b17c69aef63947e12966b67e1621dfa51a7410d0f24b63ac0180b898cb",
+      "blocks": [
+        1,
+        80
+      ],
+      "rates": 17,
+      "bins_per_rate": 41943040,
+      "windows": 10240,
+      "total_s": 186.28891847000023,
+      "input_s": 158.0140735340001,
+      "new_channels": 1,
+      "fallback": null
+    },
+    "intermediate": {
+      "channel": 1,
+      "windows": 10240,
+      "rates": 33,
+      "checked_extra_maxima": 163840,
+      "original_marks": 236,
+      "combined_marks": 259,
+      "added": 23,
+      "removed": 0,
+      "near_dc_to_review": 2,
+      "seconds": 13.386937367999963
+    }
+  },
+  "resume": "inventory.json",
+  "shape": {
+    "best_slopes_hz_s": [
+      -2.0,
+      -2.0,
+      -1.45
+    ],
+    "score_without_strongest": 5.228587865898948,
+    "positive_rows": 6,
+    "recorder_offset_bins": 140117.5
+  },
+  "interpretation": "The 7181.737666 MHz track has no fixed-profile repeat. Widening the slope test to \u00b14 Hz/s left the maximum at -2.00 Hz/s. Neither prior long track showed a target excess at ATA. The top contrast at 7266.649247 MHz occurred in the reversed beam.",
+  "next_test": "New epoch at 7255.237403 MHz with simultaneous reference beams, different receiver tuning and a second observatory."
+}
