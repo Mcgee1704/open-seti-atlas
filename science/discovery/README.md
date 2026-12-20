@@ -41,3 +41,5 @@ Publish a dated follow-up through an issue or pull request with the ID, data dig
 **[18 December 2026 · Completion of strip five](followups/2026-12-18/README.md)** adds 1,216 windows. Neither prior long track showed a target excess at the second telescope. [Measurements](followups/2026-12-18/events.csv) · [Interpretation](followups/2026-12-18/interpretation.json)
 
 **[19 December 2026 · Sixth strip](followups/2026-12-19/README.md)** adds 2,048 windows and completes 14 truncated comparisons. A rising fit at 7181.664372 MHz awaits a held-out check. [Measurements](followups/2026-12-19/events.csv) · [Interpretation](followups/2026-12-19/interpretation.json)
+
+**[20 December 2026 · Seventh strip](followups/2026-12-20/README.md)** tests 35 reserved ATA visits. The planned comparison did not confirm the rising track. An exploratory median difference warrants a new observing date. [Measurements](followups/2026-12-20/events.csv) · [Interpretation](followups/2026-12-20/interpretation.json)

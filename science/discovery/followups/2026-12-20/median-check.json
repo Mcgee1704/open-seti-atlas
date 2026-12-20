@@ -1,0 +1,68 @@
+{
+  "exploratory": true,
+  "held_out": {
+    "target": 2.352591915721364,
+    "reverse": 1.8706887714718379,
+    "difference": 0.48190314424952607,
+    "target_rank": 1,
+    "reverse_rank": 79,
+    "difference_rank": 1,
+    "paired_median": 0.386477232870611,
+    "paired_rank": 2,
+    "target_wins": 26,
+    "visits": 35
+  },
+  "pilot": {
+    "target": 2.541560541893629,
+    "reverse": 1.9027846528676657,
+    "difference": 0.6387758890259634,
+    "target_rank": 3,
+    "reverse_rank": 65,
+    "difference_rank": 2,
+    "paired_median": 0.6397031728199384,
+    "paired_rank": 1,
+    "target_wins": 5,
+    "visits": 6
+  },
+  "first": {
+    "target": 2.40258525728459,
+    "reverse": 1.866900717985552,
+    "difference": 0.5356845392990379,
+    "target_rank": 4,
+    "reverse_rank": 78,
+    "difference_rank": 2,
+    "paired_median": 0.45561952903652614,
+    "paired_rank": 2,
+    "target_wins": 12,
+    "visits": 17
+  },
+  "last": {
+    "target": 2.2414993668091796,
+    "reverse": 2.006259475355891,
+    "difference": 0.2352398914532885,
+    "target_rank": 8,
+    "reverse_rank": 58,
+    "difference_rank": 10,
+    "paired_median": 0.3747522725848399,
+    "paired_rank": 3,
+    "target_wins": 14,
+    "visits": 18
+  },
+  "assignments": 128,
+  "fixed_at_least": 2,
+  "grid_at_least": 3,
+  "leave_group_out_ranks": [
+    4,
+    2,
+    1,
+    2,
+    1,
+    1,
+    1
+  ],
+  "first_place_rates_hz_s": [
+    -0.3,
+    0.5,
+    0.55
+  ]
+}

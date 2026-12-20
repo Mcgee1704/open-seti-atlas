@@ -1,0 +1,14 @@
+{
+  "exploratory": true,
+  "permutations": 255,
+  "seed": 20261220,
+  "max_error": 1.7763568394002505e-15,
+  "original": 0.4819031442495274,
+  "shuffled_anchor_quantiles": [
+    -0.08842648161336168,
+    0.14696827534088674,
+    0.36590317460673333
+  ],
+  "fixed_at_least": 1,
+  "any_position_at_least": 8
+}

@@ -1,0 +1,3 @@
+section,candidate_id,test_scan,role,predicted_mhz,drift_hz_s,prior_trials,possible,prior_score,next_window,new_section,valid_trials,score,above
+2026-12-20,GBT-61027-blc26-0049-C26-b12-f230400,0045,ON,7278.161671807449,1.55,0,210,,C26-b12-f231424,forced edge,210,2.0687355855379055,False
+2026-12-20,GBT-61027-blc26-0049-C26-b12-f230400,0046,OFF,7278.162164707449,1.55,0,210,,C26-b12-f231424,forced edge,210,2.005620661129253,False
