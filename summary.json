@@ -1,140 +1,140 @@
 {
-  "archive_through": "2026-12-19",
+  "archive_through": "2026-12-20",
   "blocks": {
     "calibration": 13,
     "development": 38,
     "evaluation": 13
   },
   "history": {
-    "ata_followed": 17,
-    "ata_nominal_top4": 37,
-    "ata_pairs": 557,
+    "ata_followed": 19,
+    "ata_nominal_top4": 42,
+    "ata_pairs": 604,
     "ata_repeated_beam_checks": 78,
-    "ata_reverse_top4": 25,
+    "ata_reverse_top4": 28,
     "ata_scans": 41,
-    "marked": 6196,
-    "observations": 73728,
-    "off_library": 3050,
-    "on_off_pairs": 6,
-    "same_frequency_pairs": 12
+    "marked": 7249,
+    "observations": 86016,
+    "off_library": 3560,
+    "on_off_pairs": 14,
+    "same_frequency_pairs": 24
   },
   "patterns": {
-    "additional_only": 1278,
-    "extra_windows": 1400,
-    "new_off": 592,
-    "new_on": 686,
-    "primary_kept": 1054,
+    "additional_only": 1262,
+    "extra_windows": 1393,
+    "new_off": 598,
+    "new_on": 664,
+    "primary_kept": 1053,
     "windows": 12288
   },
   "review": {
-    "distinct_additions": 1912,
-    "generated_only": 634,
-    "overlap": 337
+    "distinct_additions": 2061,
+    "generated_only": 799,
+    "overlap": 244
   },
   "risk": {
-    "brier": 0.1641482164770367,
-    "constant_brier": 0.16380185372720918,
-    "groups": 12288,
-    "heldout_off": 512,
-    "off_near_on": 24,
-    "off_positive": 2789,
-    "test": 2496,
-    "train": 9792
+    "brier": 0.1635506616618938,
+    "constant_brier": 0.16338065203456945,
+    "groups": 14336,
+    "heldout_off": 595,
+    "off_near_on": 30,
+    "off_positive": 3253,
+    "test": 2912,
+    "train": 11424
   },
   "schema": 1,
-  "section_day": "2026-12-19",
+  "section_day": "2026-12-20",
   "shadow": {
-    "additional_only": 971,
-    "extra_windows": 1067,
-    "new_off": 449,
-    "new_on": 522,
-    "primary_kept": 1054,
+    "additional_only": 1043,
+    "extra_windows": 1155,
+    "new_off": 502,
+    "new_on": 541,
+    "primary_kept": 1053,
     "windows": 12288
   },
   "sky": [
     {
-      "count": 12288,
+      "count": 14336,
       "day": "2025-12-18",
       "dec": 6.7298,
       "label": "Scan 0045",
-      "marks": 1048,
+      "marks": 1236,
       "ra": 162.6124,
       "role": "Target",
       "site": "GBT",
       "visits": 1
     },
     {
-      "count": 12288,
+      "count": 14336,
       "day": "2025-12-18",
       "dec": 7.4889,
       "label": "Scan 0046",
-      "marks": 1055,
+      "marks": 1208,
       "ra": 162.6243,
       "role": "Control",
       "site": "GBT",
       "visits": 1
     },
     {
-      "count": 12288,
+      "count": 14336,
       "day": "2025-12-18",
       "dec": 7.0812,
       "label": "Scan 0047",
-      "marks": 1060,
+      "marks": 1249,
       "ra": 162.5915,
       "role": "Target",
       "site": "GBT",
       "visits": 1
     },
     {
-      "count": 12288,
+      "count": 14336,
       "day": "2025-12-18",
       "dec": 6.7469,
       "label": "Scan 0048",
-      "marks": 997,
+      "marks": 1177,
       "ra": 163.2773,
       "role": "Control",
       "site": "GBT",
       "visits": 1
     },
     {
-      "count": 12288,
+      "count": 14336,
       "day": "2025-12-18",
       "dec": 6.715,
       "label": "Scan 0049",
-      "marks": 1038,
+      "marks": 1204,
       "ra": 162.9268,
       "role": "Target",
       "site": "GBT",
       "visits": 1
     },
     {
-      "count": 12288,
+      "count": 14336,
       "day": "2025-12-18",
       "dec": 5.7863,
       "label": "Scan 0050",
-      "marks": 998,
+      "marks": 1175,
       "ra": 162.5756,
       "role": "Control",
       "site": "GBT",
       "visits": 1
     },
     {
-      "count": 557,
+      "count": 604,
       "day": "2025-07-08",
       "dec": -18.58154,
       "label": "Beam 0",
-      "marks": 37,
+      "marks": 42,
       "ra": 268.03761,
       "role": "Target",
       "site": "ATA",
       "visits": 41
     },
     {
-      "count": 557,
+      "count": 604,
       "day": "2025-07-08",
       "dec": -18.53414,
       "label": "Beam 1",
-      "marks": 25,
+      "marks": 28,
       "ra": 268.03761,
       "role": "Control",
       "site": "ATA",
@@ -150,27 +150,27 @@
     {
       "by_shape": {
         "burst": [
-          0,
+          2,
           24
         ],
         "curve": [
-          0,
+          2,
           24
         ],
         "linear": [
-          15,
+          17,
           24
         ],
         "pulsed": [
-          9,
+          8,
           24
         ],
         "step": [
-          10,
+          9,
           24
         ],
         "tone": [
-          17,
+          19,
           24
         ]
       },
@@ -180,35 +180,91 @@
           36
         ],
         "1.0": [
-          7,
+          12,
           36
         ],
         "1.5": [
-          20,
+          18,
           36
         ],
         "2.25": [
-          21,
+          24,
           36
         ]
       },
-      "control_marks": 16,
-      "correct": 51,
+      "control_marks": 10,
+      "correct": 57,
       "name": "Straight",
       "trials": 144
     },
     {
       "by_shape": {
         "burst": [
-          0,
+          2,
           24
         ],
         "curve": [
-          0,
+          2,
           24
         ],
         "linear": [
+          17,
+          24
+        ],
+        "pulsed": [
+          8,
+          24
+        ],
+        "step": [
+          9,
+          24
+        ],
+        "tone": [
+          19,
+          24
+        ]
+      },
+      "by_strength": {
+        "0.6": [
+          3,
+          36
+        ],
+        "1.0": [
+          12,
+          36
+        ],
+        "1.5": [
+          18,
+          36
+        ],
+        "2.25": [
+          24,
+          36
+        ]
+      },
+      "control_marks": 18,
+      "correct": 57,
+      "gain": 0,
+      "gain_ci": [
+        0.0,
+        0.0
+      ],
+      "more_controls": 8,
+      "name": "Pooled",
+      "trials": 144
+    },
+    {
+      "by_shape": {
+        "burst": [
+          6,
+          24
+        ],
+        "curve": [
           15,
+          24
+        ],
+        "linear": [
+          17,
           24
         ],
         "pulsed": [
@@ -216,103 +272,47 @@
           24
         ],
         "step": [
-          11,
+          17,
           24
         ],
         "tone": [
-          17,
+          19,
           24
         ]
       },
       "by_strength": {
         "0.6": [
-          3,
+          4,
           36
         ],
         "1.0": [
-          7,
+          16,
           36
         ],
         "1.5": [
-          20,
+          28,
           36
         ],
         "2.25": [
-          22,
+          35,
           36
         ]
       },
-      "control_marks": 17,
-      "correct": 52,
-      "gain": 1,
+      "control_marks": 25,
+      "correct": 83,
+      "gain": 26,
       "gain_ci": [
-        0.0,
-        0.02097902097902098
+        0.13793103448275862,
+        0.2206896551724138
       ],
-      "more_controls": 1,
-      "name": "Pooled",
-      "trials": 144
-    },
-    {
-      "by_shape": {
-        "burst": [
-          5,
-          24
-        ],
-        "curve": [
-          17,
-          24
-        ],
-        "linear": [
-          15,
-          24
-        ],
-        "pulsed": [
-          12,
-          24
-        ],
-        "step": [
-          15,
-          24
-        ],
-        "tone": [
-          17,
-          24
-        ]
-      },
-      "by_strength": {
-        "0.6": [
-          3,
-          36
-        ],
-        "1.0": [
-          15,
-          36
-        ],
-        "1.5": [
-          29,
-          36
-        ],
-        "2.25": [
-          34,
-          36
-        ]
-      },
-      "control_marks": 23,
-      "correct": 81,
-      "gain": 29,
-      "gain_ci": [
-        0.16083916083916083,
-        0.2397673594709494
-      ],
-      "more_controls": 6,
+      "more_controls": 7,
       "name": "Separate shapes",
       "trials": 144
     },
     {
       "by_shape": {
         "burst": [
-          5,
+          6,
           24
         ],
         "curve": [
@@ -320,51 +320,51 @@
           24
         ],
         "linear": [
-          15,
+          17,
           24
         ],
         "pulsed": [
-          12,
+          9,
           24
         ],
         "step": [
-          15,
+          17,
           24
         ],
         "tone": [
-          17,
+          19,
           24
         ]
       },
       "by_strength": {
         "0.6": [
-          3,
+          4,
           36
         ],
         "1.0": [
-          15,
+          18,
           36
         ],
         "1.5": [
-          29,
+          28,
           36
         ],
         "2.25": [
-          34,
+          35,
           36
         ]
       },
-      "control_marks": 27,
-      "correct": 81,
-      "gain": 0,
+      "control_marks": 30,
+      "correct": 85,
+      "gain": 2,
       "gain_ci": [
         0.0,
-        0.0
+        0.034722222222222224
       ],
-      "more_controls": 4,
+      "more_controls": 5,
       "name": "Generated",
       "trials": 144,
-      "variants": 31
+      "variants": 30
     }
   ]
 }
