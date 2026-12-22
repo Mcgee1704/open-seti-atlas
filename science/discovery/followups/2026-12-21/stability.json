@@ -1,0 +1,62 @@
+{
+  "whole": {
+    "free": {
+      "part": "whole",
+      "rate_hz_s": 0.2,
+      "adjustment_bins": 0,
+      "score": 6.380773210290332
+    },
+    "stationary": {
+      "part": "whole",
+      "rate_hz_s": 0.0,
+      "adjustment_bins": 0,
+      "score": 3.3339809316122264
+    },
+    "original": {
+      "part": "whole",
+      "rate_hz_s": 0.2,
+      "adjustment_bins": 0,
+      "score": 6.380773210290332
+    }
+  },
+  "first": {
+    "free": {
+      "part": "first",
+      "rate_hz_s": 0.15,
+      "adjustment_bins": 0,
+      "score": 5.15703243281677
+    },
+    "stationary": {
+      "part": "first",
+      "rate_hz_s": 0.0,
+      "adjustment_bins": 1,
+      "score": 4.6379913874721534
+    },
+    "original": {
+      "part": "first",
+      "rate_hz_s": 0.2,
+      "adjustment_bins": 0,
+      "score": 5.110747401562516
+    }
+  },
+  "last": {
+    "free": {
+      "part": "last",
+      "rate_hz_s": 0.2,
+      "adjustment_bins": 0,
+      "score": 3.913028610856982
+    },
+    "stationary": {
+      "part": "last",
+      "rate_hz_s": 0.0,
+      "adjustment_bins": 0,
+      "score": 2.951175039412759
+    },
+    "original": {
+      "part": "last",
+      "rate_hz_s": 0.2,
+      "adjustment_bins": 0,
+      "score": 3.913028610856982
+    }
+  }
+}

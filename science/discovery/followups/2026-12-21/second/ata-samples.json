@@ -1,0 +1,1894 @@
+{
+  "GBT-61027-blc26-0047-C26-b23-f206848": {
+    "fil_60864_18267_64410278_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.21142361111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.872568666666666,
+        "src_dej": -18.58343,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_18267_64410278_JPLH_ATLAS_0001/LoB.C0736/fil_60864_18267_64410278_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944aa07-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "539200eec8e87619fbe7ba38fe6d4fa82242abf9eccee381ef61c6931f764b36"
+      },
+      "1": {
+        "tstart": 60864.21142361111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.872568666666666,
+        "src_dej": -18.536030216684722,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_18267_64410278_JPLH_ATLAS_0001/LoB.C0736/fil_60864_18267_64410278_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944aa36-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "2672421762d807513961081e8abeba5f9cf90a34904d586f3b9c9044dd24eb89"
+      }
+    },
+    "fil_60864_18670_64434875_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.21608796297,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.872383333333335,
+        "src_dej": -18.58333,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_18670_64434875_JPLH_ATLAS_0001/LoB.C0736/fil_60864_18670_64434875_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944b493-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "11d757b59942e79aa701bfc56706480034b94ac4e0026463b7e13731d822fc98"
+      },
+      "1": {
+        "tstart": 60864.21608796297,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.872383333333335,
+        "src_dej": -18.535930216684722,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_18670_64434875_JPLH_ATLAS_0001/LoB.C0736/fil_60864_18670_64434875_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944b4c3-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "da0e183950ff1e38250c4e9218b0c57013cf65d61584c98d179aaed115b3602d"
+      }
+    },
+    "fil_60864_19074_64459533_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.22076388889,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.87219866666667,
+        "src_dej": -18.58323,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_19074_64459533_JPLH_ATLAS_0001/LoB.C0736/fil_60864_19074_64459533_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944befd-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "151098fa148b5a87b80b92d6fdf11101c77045032ad898dcddf41993fefc1b41"
+      },
+      "1": {
+        "tstart": 60864.22076388889,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.87219866666667,
+        "src_dej": -18.535830216684722,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_19074_64459533_JPLH_ATLAS_0001/LoB.C0736/fil_60864_19074_64459533_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944bf2d-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "873a967007adacec2a6360fc0f79d1dbf0c659ed4c033fd44471216941ebd676"
+      }
+    },
+    "fil_60864_19477_64484130_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.22542824074,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.87201333333333,
+        "src_dej": -18.58313,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_19477_64484130_JPLH_ATLAS_0001/LoB.C0736/fil_60864_19477_64484130_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944c978-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "efcf80c2c028324a41a0f4a8e1ca64363e35597d4fcaa8d40d4ea4d025d88331"
+      },
+      "1": {
+        "tstart": 60864.22542824074,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.87201333333333,
+        "src_dej": -18.535730216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_19477_64484130_JPLH_ATLAS_0001/LoB.C0736/fil_60864_19477_64484130_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944c9a6-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "121f86da0d9826b94f7879b152838486ad1394c654721ac51b8b7bd59f2e40ab"
+      }
+    },
+    "fil_60864_19881_64508789_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.230104166665,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.871854666666664,
+        "src_dej": -18.58304,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_19881_64508789_JPLH_ATLAS_0001/LoB.C0736/fil_60864_19881_64508789_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944d40f-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "891dabfa3e46a825ff4cc50654a0a2852d49c343755c6b3aca828fbd9386e275"
+      },
+      "1": {
+        "tstart": 60864.230104166665,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.871854666666664,
+        "src_dej": -18.535640216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_19881_64508789_JPLH_ATLAS_0001/LoB.C0736/fil_60864_19881_64508789_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944d441-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "b0dcfa44015eddd8eabf1230f029e46174ae1c4878dec51b5f00b1ea9d9e2a43"
+      }
+    },
+    "fil_60864_20284_64533386_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.234768518516,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.871669333333333,
+        "src_dej": -18.58294,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_20284_64533386_JPLH_ATLAS_0001/LoB.C0736/fil_60864_20284_64533386_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944de52-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "81ae185c4a8e9ea6e90ed86c94d8bfbab82b461db42a33bb89a4c1228e942bf9"
+      },
+      "1": {
+        "tstart": 60864.234768518516,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.871669333333333,
+        "src_dej": -18.535540216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_20284_64533386_JPLH_ATLAS_0001/LoB.C0736/fil_60864_20284_64533386_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944de80-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "3f73b7febf62baaa4cbbe8f4e5136b8bd6f72dc628a1b028a55c16aabb734009"
+      }
+    },
+    "fil_60864_20688_64558044_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.23944444444,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.871484000000002,
+        "src_dej": -18.58284,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_20688_64558044_JPLH_ATLAS_0001/LoB.C0736/fil_60864_20688_64558044_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944e8c5-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "c47133c1b7dcb424000413e18acbbbfbad5897491ce5d7a067a930328c37f97a"
+      },
+      "1": {
+        "tstart": 60864.23944444444,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.871484000000002,
+        "src_dej": -18.535440216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_20688_64558044_JPLH_ATLAS_0001/LoB.C0736/fil_60864_20688_64558044_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944e8fb-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "305669a6503900cce4b445dd92bece09f7fef368d909d8a209a99b8fa8bee148"
+      }
+    },
+    "fil_60864_21494_64607238_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.248773148145,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.871139999999997,
+        "src_dej": -18.58265,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_21494_64607238_JPLH_ATLAS_0001/LoB.C0736/fil_60864_21494_64607238_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944fe4d-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "1957028ed2d827a30e0206f34bf3bfa4ee87ce6998e2e2d8bbd78ff40364e05e"
+      },
+      "1": {
+        "tstart": 60864.248773148145,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.871139999999997,
+        "src_dej": -18.535250216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_21494_64607238_JPLH_ATLAS_0001/LoB.C0736/fil_60864_21494_64607238_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6944fe7b-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "3f9a525d5fc5e173d1846f2a969587a97cd7a2bc7b0665d24ef31d0c11ef33d6"
+      }
+    },
+    "fil_60864_21898_64631896_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.25344907407,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.870954666666666,
+        "src_dej": -18.58255,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_21898_64631896_JPLH_ATLAS_0001/LoB.C0736/fil_60864_21898_64631896_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694509c5-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "6010e47ed65407eb6eb5d518d4e612ba95e047198550f9f2dc0379eb23aa7ee9"
+      },
+      "1": {
+        "tstart": 60864.25344907407,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.870954666666666,
+        "src_dej": -18.535150216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_21898_64631896_JPLH_ATLAS_0001/LoB.C0736/fil_60864_21898_64631896_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694509f4-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "6d40f3c6b1354352e668b67a99e2dbba01fe4b3f7f8fd70acb1965c9500a8777"
+      }
+    },
+    "fil_60864_22302_64656555_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.258125,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.87076933333333,
+        "src_dej": -18.58244,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_22302_64656555_JPLH_ATLAS_0001/LoB.C0736/fil_60864_22302_64656555_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945144c-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "842fd1acb8cb8ca4077ef555c3c4330fca27f90c306b6c342a8cf3950591f10d"
+      },
+      "1": {
+        "tstart": 60864.258125,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.87076933333333,
+        "src_dej": -18.53504021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_22302_64656555_JPLH_ATLAS_0001/LoB.C0736/fil_60864_22302_64656555_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945147c-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "4fdeb2386e648082cc7c3ae543d026530222cccd99ef318567cc9686de660a49"
+      }
+    },
+    "fil_60864_22705_64681152_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.26278935185,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.870610666666668,
+        "src_dej": -18.58236,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_22705_64681152_JPLH_ATLAS_0001/LoB.C0736/fil_60864_22705_64681152_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69451efc-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "59f9a443fb326e465cd24c310aaf38b0ca058fcc62065ab75a5f2d2fd35b5da9"
+      },
+      "1": {
+        "tstart": 60864.26278935185,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.870610666666668,
+        "src_dej": -18.534960216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_22705_64681152_JPLH_ATLAS_0001/LoB.C0736/fil_60864_22705_64681152_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69451f2c-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "b5becb667c03a6bec8c05043b908ed4cd2cecbd29e88148ebf73446b361b71f7"
+      }
+    },
+    "fil_60864_23109_64705810_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.26746527778,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.870425333333333,
+        "src_dej": -18.58225,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_23109_64705810_JPLH_ATLAS_0001/LoB.C0736/fil_60864_23109_64705810_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694529ac-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "162df37b2ced22bd713cc199ec300fa57a195f4db670ce9ec7ec473a12ed2aa4"
+      },
+      "1": {
+        "tstart": 60864.26746527778,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.870425333333333,
+        "src_dej": -18.53485021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_23109_64705810_JPLH_ATLAS_0001/LoB.C0736/fil_60864_23109_64705810_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694529df-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "7a4f090f2b18a28142ef4d5512189f20e327e4957649752cbaa8c31f22789a8d"
+      }
+    },
+    "fil_60864_23513_64730468_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.272141203706,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.87024,
+        "src_dej": -18.58215,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_23513_64730468_JPLH_ATLAS_0001/LoB.C0736/fil_60864_23513_64730468_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945341f-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "2c189bd426be6094831cb6e436751722f63d8af7d99edbecd6dae27c12840712"
+      },
+      "1": {
+        "tstart": 60864.272141203706,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.87024,
+        "src_dej": -18.53475021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_23513_64730468_JPLH_ATLAS_0001/LoB.C0736/fil_60864_23513_64730468_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945345d-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "cec51bd48c5dff2aca3cc9b4fecfaa12c9491aee001d48451e54ace77d6505ad"
+      }
+    },
+    "fil_60864_23917_64755126_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.27681712963,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.870054666666668,
+        "src_dej": -18.58205,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_23917_64755126_JPLH_ATLAS_0001/LoB.C0736/fil_60864_23917_64755126_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69453e9c-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "66d43af6bdb5e064f0a06df7ffac4469f489e6cedd3cc0bcb6bdd265a132b824"
+      },
+      "1": {
+        "tstart": 60864.27681712963,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.870054666666668,
+        "src_dej": -18.53465021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_23917_64755126_JPLH_ATLAS_0001/LoB.C0736/fil_60864_23917_64755126_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69453eca-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "a6fd1c1d300d110514ac28efe09215d9c3ca22f433aa0bac9926d5fe6bec4cf9"
+      }
+    },
+    "fil_60864_24724_64804382_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.286157407405,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.869710666666666,
+        "src_dej": -18.58185,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_24724_64804382_JPLH_ATLAS_0001/LoB.C0736/fil_60864_24724_64804382_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69455437-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "35b38af1a5ac02abdbdc2977e369506288c6b26f004bcab88b7a0743330da241"
+      },
+      "1": {
+        "tstart": 60864.286157407405,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.869710666666666,
+        "src_dej": -18.53445021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_24724_64804382_JPLH_ATLAS_0001/LoB.C0736/fil_60864_24724_64804382_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69455465-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "41a0126915116856761c51b028d096aeb34eff5145e7d272be74e1779d76a2d7"
+      }
+    },
+    "fil_60864_25129_64829101_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.29084490741,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.869525333333335,
+        "src_dej": -18.58175,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_25129_64829101_JPLH_ATLAS_0001/LoB.C0736/fil_60864_25129_64829101_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69455f6c-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "3175167f482ddfae9bcc6a27af0f39adfe4e53fec735d826b7f75a8908eefe61"
+      },
+      "1": {
+        "tstart": 60864.29084490741,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.869525333333335,
+        "src_dej": -18.53435021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_25129_64829101_JPLH_ATLAS_0001/LoB.C0736/fil_60864_25129_64829101_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69455f9b-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "ce21c3158f2b2b58220bf56ae498f406f751029e0bbf147e3474f528129e54da"
+      }
+    },
+    "fil_60864_25533_64853759_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.29552083334,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.869366,
+        "src_dej": -18.58166,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_25533_64853759_JPLH_ATLAS_0001/LoB.C0736/fil_60864_25533_64853759_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694569b5-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "a1b73ccd56dbd307c10460320384ecb380b8e7ba4a311039ef0b0e29dbde4d8e"
+      },
+      "1": {
+        "tstart": 60864.29552083334,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.869366,
+        "src_dej": -18.53426021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_25533_64853759_JPLH_ATLAS_0001/LoB.C0736/fil_60864_25533_64853759_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694569ef-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "6f4923095561e8c6503a5aad309b8d9c265680f487c00744b1587b5e9d73f64e"
+      }
+    },
+    "fil_60864_25937_64878417_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.30019675926,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.869180666666665,
+        "src_dej": -18.58156,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_25937_64878417_JPLH_ATLAS_0001/LoB.C0736/fil_60864_25937_64878417_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69457509-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "ebe6a47736ba1904a252e79e76d44ebddab8446811bab6b5ad3c12b8ee3ef7a7"
+      },
+      "1": {
+        "tstart": 60864.30019675926,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.869180666666665,
+        "src_dej": -18.53416021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_25937_64878417_JPLH_ATLAS_0001/LoB.C0736/fil_60864_25937_64878417_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69457538-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "3263c9047ef0e1435b81e5ff8b84e2b430ca3236e7a17a085ca63b9352191b2d"
+      }
+    },
+    "fil_60864_26342_64903137_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.30488425926,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86899533333333,
+        "src_dej": -18.58145,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_26342_64903137_JPLH_ATLAS_0001/LoB.C0736/fil_60864_26342_64903137_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69457f5b-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "ae7976feba1e159d3bd5e3d0b64066bc14dafad5add5d0fdcc05023fd2507ac0"
+      },
+      "1": {
+        "tstart": 60864.30488425926,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86899533333333,
+        "src_dej": -18.534050216684722,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_26342_64903137_JPLH_ATLAS_0001/LoB.C0736/fil_60864_26342_64903137_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69457f8b-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "3f493514d17ad24c02e829391a21ecbcd2e0ac500bc56de697f390d6b2ea28ff"
+      }
+    },
+    "fil_60864_26746_64927795_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.30956018518,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86881,
+        "src_dej": -18.58135,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_26746_64927795_JPLH_ATLAS_0001/LoB.C0736/fil_60864_26746_64927795_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69458991-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "29910dbeeed39022f83e0503937ff8faf730dec86a6598df78df86ca1026289a"
+      },
+      "1": {
+        "tstart": 60864.30956018518,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86881,
+        "src_dej": -18.533950216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_26746_64927795_JPLH_ATLAS_0001/LoB.C0736/fil_60864_26746_64927795_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694589c0-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "dd4519b0511d7619fd8070312177053166eee7ac99d1e44da948ebec25bae246"
+      }
+    },
+    "fil_60864_27150_64952453_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.31423611111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.868651333333332,
+        "src_dej": -18.58126,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_27150_64952453_JPLH_ATLAS_0001/LoB.C0736/fil_60864_27150_64952453_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694593bb-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "f032aecb18972c2ede1b1bcb163e43d9a81a250834d69b9bc48db91616de137b"
+      },
+      "1": {
+        "tstart": 60864.31423611111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.868651333333332,
+        "src_dej": -18.533860216684722,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_27150_64952453_JPLH_ATLAS_0001/LoB.C0736/fil_60864_27150_64952453_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694593ea-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "abd939f37d6478cd0d0c8d8a157bab649b924d083eac702b566a5bfd98351095"
+      }
+    },
+    "fil_60864_27960_65001892_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.32361111111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86828,
+        "src_dej": -18.58105,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_27960_65001892_JPLH_ATLAS_0001/LoB.C0736/fil_60864_27960_65001892_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945a831-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "9b0ac12dfeef160ad1d52ddfca730f2f1095de0180b9af46c1fb02d708c9adc7"
+      },
+      "1": {
+        "tstart": 60864.32361111111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86828,
+        "src_dej": -18.533650216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_27960_65001892_JPLH_ATLAS_0001/LoB.C0736/fil_60864_27960_65001892_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945a861-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "7e78642875e339923677bc4586a18f65c7454f4562350e0a87c678bbf92f4e01"
+      }
+    },
+    "fil_60864_28365_65026611_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.32829861111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.868094666666664,
+        "src_dej": -18.58094,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_28365_65026611_JPLH_ATLAS_0001/LoB.C0736/fil_60864_28365_65026611_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945b261-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "4deba4f6103e0a22f5e83f849f84257d9ab9a5811a127a02f3aadf0b3747c114"
+      },
+      "1": {
+        "tstart": 60864.32829861111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.868094666666664,
+        "src_dej": -18.53354021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_28365_65026611_JPLH_ATLAS_0001/LoB.C0736/fil_60864_28365_65026611_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945b290-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "8e4ae409bdf6931a1912d38d09cc9afc596256adce5d8e003f918ac9c57a1337"
+      }
+    },
+    "fil_60864_28770_65051330_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.33298611111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.867936,
+        "src_dej": -18.58085,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_28770_65051330_JPLH_ATLAS_0001/LoB.C0736/fil_60864_28770_65051330_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945bc95-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "093cd21f903df1c8f5fe2655ad29b907a81eebac64a23effe87415370d40966c"
+      },
+      "1": {
+        "tstart": 60864.33298611111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.867936,
+        "src_dej": -18.533450216684724,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_28770_65051330_JPLH_ATLAS_0001/LoB.C0736/fil_60864_28770_65051330_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945bcc4-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "e38882a61fd96647a8fa8c464ae5665879d1a2a8925fbfc72c1b231c8f969cbb"
+      }
+    },
+    "fil_60864_29174_65075988_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.33766203704,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.867750666666666,
+        "src_dej": -18.58075,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_29174_65075988_JPLH_ATLAS_0001/LoB.C0736/fil_60864_29174_65075988_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945c6cd-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "31ae4d3e26e169f07993f4960b77142bfaa3a42ec2e2dade1cc08a9fd087311d"
+      },
+      "1": {
+        "tstart": 60864.33766203704,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.867750666666666,
+        "src_dej": -18.53335021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_29174_65075988_JPLH_ATLAS_0001/LoB.C0736/fil_60864_29174_65075988_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945c6fb-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "e870c71207d00ac773005179f3c02677e53e1023beb4f45fbe9a791fe569e015"
+      }
+    },
+    "fil_60864_29579_65100708_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.34234953704,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.867564666666667,
+        "src_dej": -18.58064,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_29579_65100708_JPLH_ATLAS_0001/LoB.C0736/fil_60864_29579_65100708_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945d0ff-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "ed31051c54b6cc42ec14348003537a6578043bf3878cfdd7c4dc065b4cee3b8c"
+      },
+      "1": {
+        "tstart": 60864.34234953704,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.867564666666667,
+        "src_dej": -18.53324021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_29579_65100708_JPLH_ATLAS_0001/LoB.C0736/fil_60864_29579_65100708_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945d12d-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "7f084877de396032f08d407b642f4e6ce2c24ed18a1f02b6172be9a6763d4e9b"
+      }
+    },
+    "fil_60864_29985_65125488_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.34704861111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.867379333333332,
+        "src_dej": -18.58053,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_29985_65125488_JPLH_ATLAS_0001/LoB.C0736/fil_60864_29985_65125488_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945db2f-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "6975e5854f08166a4775529f9da1ec476e6a9e9c8664dcc1023911eacf3fc2d4"
+      },
+      "1": {
+        "tstart": 60864.34704861111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.867379333333332,
+        "src_dej": -18.53313021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_29985_65125488_JPLH_ATLAS_0001/LoB.C0736/fil_60864_29985_65125488_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945db5e-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "e86394ca90fee8d142b99836494337704b4f6ee57b55a28d41531a7d5ce00acb"
+      }
+    },
+    "fil_60864_30390_65150207_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.35173611111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.867220666666668,
+        "src_dej": -18.58044,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_30390_65150207_JPLH_ATLAS_0001/LoB.C0736/fil_60864_30390_65150207_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945e582-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "7862fd9024baebbc1ff26e15cd3d6ec18246b04259f389e37ecea348a61853a4"
+      },
+      "1": {
+        "tstart": 60864.35173611111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.867220666666668,
+        "src_dej": -18.53304021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_30390_65150207_JPLH_ATLAS_0001/LoB.C0736/fil_60864_30390_65150207_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945e5b7-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "f12b21dab30ef39623c62f2ce61dece2f839a2518fedda9379ef143f8f0a0700"
+      }
+    },
+    "fil_60864_31200_65199645_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.36111111111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86685,
+        "src_dej": -18.58023,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_31200_65199645_JPLH_ATLAS_0001/LoB.C0736/fil_60864_31200_65199645_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945f9fe-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "2b5bdf586226250c60277765bd205340a28def4dba1e24184e6cc808b2f9877d"
+      },
+      "1": {
+        "tstart": 60864.36111111111,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86685,
+        "src_dej": -18.532830216684722,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_31200_65199645_JPLH_ATLAS_0001/LoB.C0736/fil_60864_31200_65199645_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6945fa2b-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "7ca07d341e581d2777ec93b49efd6f4e3bb6419f7cb39f7b4af8d928cdb563aa"
+      }
+    },
+    "fil_60864_31606_65224426_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.36581018518,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.866664,
+        "src_dej": -18.58012,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_31606_65224426_JPLH_ATLAS_0001/LoB.C0736/fil_60864_31606_65224426_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69460430-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "26bcc1f4deb883084ab8c73f0ab40132ea53bba57778ccc5b30ac9d6cf010b84"
+      },
+      "1": {
+        "tstart": 60864.36581018518,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.866664,
+        "src_dej": -18.532720216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_31606_65224426_JPLH_ATLAS_0001/LoB.C0736/fil_60864_31606_65224426_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6946045e-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "a9cc9224d2b764c787b9e33999c0930d3e259ea7469165ed8c6ca6e5b353874a"
+      }
+    },
+    "fil_60864_32012_65249206_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.37050925926,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.866505333333336,
+        "src_dej": -18.58003,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_32012_65249206_JPLH_ATLAS_0001/LoB.C0736/fil_60864_32012_65249206_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69460e61-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "d020b561b0d31223cf2e6a5fca193b9179a41dac9c602f83228500057a576a55"
+      },
+      "1": {
+        "tstart": 60864.37050925926,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.866505333333336,
+        "src_dej": -18.532630216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_32012_65249206_JPLH_ATLAS_0001/LoB.C0736/fil_60864_32012_65249206_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69460e90-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "f8b2010b2b09ead1e0eb78df9635f2d942568682148660b93e825f196c696c09"
+      }
+    },
+    "fil_60864_32417_65273925_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.37519675926,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86632,
+        "src_dej": -18.57992,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_32417_65273925_JPLH_ATLAS_0001/LoB.C0736/fil_60864_32417_65273925_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694618ae-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "f3d9597f95f53223e1bd3bbdc57d07dea920616dadff0f433267d905eb203939"
+      },
+      "1": {
+        "tstart": 60864.37519675926,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86632,
+        "src_dej": -18.532520216684723,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_32417_65273925_JPLH_ATLAS_0001/LoB.C0736/fil_60864_32417_65273925_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694618dc-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "ea10c9e7f51a1357ae4a7b31a76a226e4b31b6f03dbc6acd3fa19cc9abebf797"
+      }
+    },
+    "fil_60864_32822_65298645_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.37988425926,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.866134666666667,
+        "src_dej": -18.57982,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_32822_65298645_JPLH_ATLAS_0001/LoB.C0736/fil_60864_32822_65298645_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694622e8-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "1eedc11d220998590335dcb3a9080c512b22b4050aee11dd9035d2c21efa395c"
+      },
+      "1": {
+        "tstart": 60864.37988425926,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.866134666666667,
+        "src_dej": -18.532420216684724,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_32822_65298645_JPLH_ATLAS_0001/LoB.C0736/fil_60864_32822_65298645_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69462316-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "352e6f0e658596bbbbd4da0a50f403c310d4afdc47249a3715e66fddb40c8745"
+      }
+    },
+    "fil_60864_33228_65323425_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.38458333333,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.865949333333333,
+        "src_dej": -18.57971,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_33228_65323425_JPLH_ATLAS_0001/LoB.C0736/fil_60864_33228_65323425_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69462d2e-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "79c5a25e97e7a3781966e54714dea71fe0731a362b43cb6b43d363717b29969c"
+      },
+      "1": {
+        "tstart": 60864.38458333333,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.865949333333333,
+        "src_dej": -18.53231021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_33228_65323425_JPLH_ATLAS_0001/LoB.C0736/fil_60864_33228_65323425_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"69462d5e-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "5c166082c7a99a10b5ec212af80e7fc3a5530223da2be61ce24f55f9b1f85046"
+      }
+    },
+    "fil_60864_33635_65348266_JPLH_ATLAS_0001": {
+      "0": {
+        "tstart": 60864.38929398148,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86579,
+        "src_dej": -18.57962,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_33635_65348266_JPLH_ATLAS_0001/LoB.C0736/fil_60864_33635_65348266_JPLH_ATLAS_0001-beam0000.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 0,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"6946378f-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "b3c0166bfea0b0a26c37592c1c5c75cd75813463c34ba8ac1705bd0099654bcf"
+      },
+      "1": {
+        "tstart": 60864.38929398148,
+        "tsamp": 16.777216,
+        "fch1": 7239.750000953674,
+        "foff": 1.9073486328125e-06,
+        "src_raj": 17.86579,
+        "src_dej": -18.53222021668472,
+        "url": "https://bldata.berkeley.edu/ATLAS/ATA_ATLAS/2025-07-08-04:52:40/fil_60864_33635_65348266_JPLH_ATLAS_0001/LoB.C0736/fil_60864_33635_65348266_JPLH_ATLAS_0001-beam0001.fbh5",
+        "shape": [
+          19,
+          1,
+          50331648
+        ],
+        "chunk": [
+          1,
+          1,
+          262144
+        ],
+        "ibeam": 1,
+        "source_name": "JPLH_ATLAS",
+        "size": 4782367488,
+        "etag": "\"694637be-11d0d2300\"",
+        "day": "2025-07-08-04:52:40",
+        "center_mhz": 7246.003161430359,
+        "sha256": "bfe7e2dc04158ccfe7db566d15d5d3f14df87141a45a50c77dfa0a97b8ff509b"
+      }
+    }
+  }
+}

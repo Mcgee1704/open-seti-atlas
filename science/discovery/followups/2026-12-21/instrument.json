@@ -1,0 +1,18 @@
+{
+  "candidate_id": "GBT-61027-blc26-0047-C26-b16-f250880",
+  "fixed_refit_minus_grid_score": -5.092225219271995e-08,
+  "other_tests": 342,
+  "above": 0,
+  "peak": {
+    "scan": "0048",
+    "block": 56,
+    "frequency_mhz": 7149.200350008874,
+    "original": false,
+    "role": "OFF",
+    "above": false,
+    "score": 4.157294007431982,
+    "start_row": 28,
+    "adjustment_bin": -1,
+    "valid_trials": 190
+  }
+}

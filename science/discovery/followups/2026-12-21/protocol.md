@@ -1,0 +1,5 @@
+# December 21 follow-up plan
+
+Test [the two fixed profiles](../2026-12-20/pilot-control.json) on the 35 reserved ATA visits at each frequency. Keep both six-visit pilots out. The 97.35 s Green Bank fit at 7134.655483 MHz uses −0.65 Hz/s and the 18.25 s fit at 7246.003161 MHz uses +0.10 Hz/s. Rank the difference in top-four visit counts across the 81 frequency positions. Evaluate the difference of medians, paired wins, peak rank and strongest-visit removal separately. Check common beam power and show the effect of slope choice. Both profiles share the same 35 visits.
+
+Search strip eight using the [previous inventory](../2026-12-20/inventory.json). Use offsets 231424 through 263168 in steps of 1024 across recorder blocks 0–63. Require all six scans in a block. Retain all original thresholds and selection rules. The two forced edge comparisons from the previous day did not count toward the primary survey. Test the new selected fit on visits 1, 9, 17, 25, 33 and 41 as an exploratory pilot, keeping the other 35 separate.

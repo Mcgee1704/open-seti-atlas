@@ -1,0 +1,158 @@
+{
+  "windows": 1856,
+  "threshold": 6.47035222105665,
+  "above": {
+    "OFF": 218,
+    "ON": 237
+  },
+  "within_two_bins": [
+    [
+      "GBT-61027-blc26-0045-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0046-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0045-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0047-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0045-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0048-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0045-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0049-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0045-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0050-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0046-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0047-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0046-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0048-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0046-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0049-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0046-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0050-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0047-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0048-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0047-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0049-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0047-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0050-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0048-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0049-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0048-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0050-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0049-C26-b14-f233472-pulse",
+      "GBT-61027-blc26-0050-C26-b14-f233472-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0045-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0046-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0045-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0047-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0045-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0048-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0045-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0049-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0045-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0050-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0046-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0047-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0046-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0048-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0046-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0049-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0046-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0050-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0047-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0048-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0047-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0049-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0047-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0050-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0048-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0049-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0048-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0050-C26-b14-f252928-pulse"
+    ],
+    [
+      "GBT-61027-blc26-0049-C26-b14-f252928-pulse",
+      "GBT-61027-blc26-0050-C26-b14-f252928-pulse"
+    ]
+  ],
+  "strongest": {
+    "ON": {
+      "candidate_id": "GBT-61027-blc26-0047-C26-b14-f252928-pulse",
+      "window_id": "C26-b14-f252928",
+      "scan": "0047",
+      "role": "ON",
+      "score": 302.9485320140814,
+      "threshold": 6.47035222105665,
+      "above": true,
+      "frequency_mhz": 7272.243852261454,
+      "row": 36,
+      "duration_s": 6.084537002666661,
+      "offset_bins": -467.5
+    },
+    "OFF": {
+      "candidate_id": "GBT-61027-blc26-0048-C26-b14-f252928-pulse",
+      "window_id": "C26-b14-f252928",
+      "scan": "0048",
+      "role": "OFF",
+      "score": 317.82484600733846,
+      "threshold": 6.47035222105665,
+      "above": true,
+      "frequency_mhz": 7272.24385086447,
+      "row": 23,
+      "duration_s": 6.084537002666661,
+      "offset_bins": -467.0
+    }
+  }
+}

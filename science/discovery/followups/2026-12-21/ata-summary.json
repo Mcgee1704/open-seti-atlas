@@ -1,0 +1,44 @@
+{
+  "0": {
+    "best_at_lead": {
+      "candidate_id": "GBT-61027-blc26-0047-C26-b16-f250880",
+      "day": "2025-07-08",
+      "scan": "fil_60864_30795_65174926_JPLH_ATLAS_0001",
+      "target_beam": 0,
+      "anchor_mhz": 7266.387850008874,
+      "rate_hz_s": 0.2,
+      "anchor_offset_bins": 0,
+      "duration_rows": 4,
+      "start_row": 3,
+      "adjustment_bin": 2,
+      "on_score": 3.168181668731652,
+      "simultaneous_off_score": 0.07730963068040377,
+      "margin": 3.090872038051248
+    },
+    "rank_of_81": 15,
+    "scans": 6,
+    "scans_top4": 1,
+    "top4_count_rank_of_81": 21
+  },
+  "1": {
+    "best_at_lead": {
+      "candidate_id": "GBT-61027-blc26-0047-C26-b16-f250880",
+      "day": "2025-07-08",
+      "scan": "fil_60864_17864_64385681_JPLH_ATLAS_0001",
+      "target_beam": 1,
+      "anchor_mhz": 7266.387850008874,
+      "rate_hz_s": 0.2,
+      "anchor_offset_bins": 0,
+      "duration_rows": 4,
+      "start_row": 14,
+      "adjustment_bin": 2,
+      "on_score": 2.378547878795423,
+      "simultaneous_off_score": -1.1016140948964352,
+      "margin": 2.378547878795423
+    },
+    "rank_of_81": 71,
+    "scans": 6,
+    "scans_top4": 0,
+    "top4_count_rank_of_81": 81
+  }
+}

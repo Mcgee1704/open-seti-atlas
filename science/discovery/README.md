@@ -43,3 +43,5 @@ Publish a dated follow-up through an issue or pull request with the ID, data dig
 **[19 December 2026 · Sixth strip](followups/2026-12-19/README.md)** adds 2,048 windows and completes 14 truncated comparisons. A rising fit at 7181.664372 MHz awaits a held-out check. [Measurements](followups/2026-12-19/events.csv) · [Interpretation](followups/2026-12-19/interpretation.json)
 
 **[20 December 2026 · Seventh strip](followups/2026-12-20/README.md)** tests 35 reserved ATA visits. The planned comparison did not confirm the rising track. An exploratory median difference warrants a new observing date. [Measurements](followups/2026-12-20/events.csv) · [Interpretation](followups/2026-12-20/interpretation.json)
+
+**[21 December 2026 · Eighth strip](followups/2026-12-21/README.md)** tests two fixed profiles at 35 reserved ATA visits each. Neither showed more top-four visits in the target beam. The July 30 session does not cover these frequencies. [Measurements](followups/2026-12-21/events.csv) · [Interpretation](followups/2026-12-21/interpretation.json)
