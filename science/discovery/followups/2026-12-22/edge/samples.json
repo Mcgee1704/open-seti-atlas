@@ -1,0 +1,29 @@
+{
+  "0045": {
+    "header": {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_26882_DIAG_3I_ATLAS_0045.rawspec.0000.h5",
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "chunk": [
+        1,
+        1,
+        1048576
+      ],
+      "size": 10156022031,
+      "etag": "\"69443f00-25d58990f\"",
+      "tstart": 61027.31113425926,
+      "tsamp": 6.084537002666661,
+      "fch1": 7313.96484375,
+      "foff": -2.7939677238464355e-06
+    },
+    "windows": {
+      "C26-b47-f264192": {
+        "sha256": "a73dfeda60465d1807fdf67b0e4cd561ad8c0b136540c7a9a06943d4eca85598",
+        "frequency_mhz": 7175.531387329102
+      }
+    }
+  }
+}

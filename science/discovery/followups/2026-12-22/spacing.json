@@ -1,0 +1,22 @@
+{
+  "anchor_mhz": 7272.2981,
+  "spacing_hz": 54250,
+  "covered": 54,
+  "flagged_steps": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "interpretation": "Exploratory reference check. Shared epoch and selected spacing. No transmitter identification.",
+  "refined_anchor_mhz": 7272.2981069236985,
+  "refined_spacing_hz": 54253.26526187564,
+  "refined_steps": [
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "refined_covered": 30
+}

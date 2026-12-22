@@ -1,0 +1,129 @@
+{
+  "strip_eight": {
+    "blocks": 64,
+    "windows": 2048,
+    "measurements": 12288,
+    "new_slices": {
+      "0045": [],
+      "0046": [
+        63
+      ],
+      "0047": [],
+      "0048": [
+        60,
+        61,
+        62,
+        63
+      ],
+      "0049": [
+        47,
+        61,
+        62,
+        63
+      ],
+      "0050": [
+        46,
+        47,
+        63
+      ]
+    },
+    "reused": {
+      "0045": [
+        46,
+        47,
+        60,
+        61,
+        62,
+        63
+      ],
+      "0046": [
+        46,
+        47,
+        60,
+        61,
+        62
+      ],
+      "0047": [
+        46,
+        47,
+        60,
+        61,
+        62,
+        63
+      ],
+      "0048": [
+        46,
+        47
+      ],
+      "0049": [
+        46,
+        60
+      ],
+      "0050": [
+        60,
+        61,
+        62
+      ]
+    },
+    "ON": {
+      "fits": 6144,
+      "crossings": 539
+    },
+    "OFF": {
+      "fits": 6144,
+      "crossings": 560
+    }
+  },
+  "spacing": {
+    "anchor_mhz": 7272.2981,
+    "spacing_hz": 54250,
+    "covered": 54,
+    "flagged_steps": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "interpretation": "Exploratory reference check. Shared epoch and selected spacing. No transmitter identification.",
+    "refined_anchor_mhz": 7272.2981069236985,
+    "refined_spacing_hz": 54253.26526187564,
+    "refined_steps": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "refined_covered": 30
+  },
+  "prediction": {
+    "GBT": {
+      "target": {
+        "tests": 12,
+        "rank_one": 12,
+        "top_two": 12,
+        "median_contrast_db": 2.6053129550790204
+      },
+      "reference": {
+        "tests": 12,
+        "rank_one": 12,
+        "top_two": 12,
+        "median_contrast_db": 2.7088216234491256
+      }
+    },
+    "ATA": {
+      "target": {
+        "tests": 24,
+        "rank_one": 0,
+        "top_two": 1,
+        "median_contrast_db": -0.013162497172246306
+      },
+      "reference": {
+        "tests": 24,
+        "rank_one": 0,
+        "top_two": 1,
+        "median_contrast_db": 0.038244965037294645
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "candidate_id": "GBT-61027-blc26-0047-C26-b16-f250880",
+  "window_id": "C26-b16-f250880",
+  "scan": "0047",
+  "anchor_mhz": 7266.387850008874,
+  "rate_hz_s": 0.2,
+  "duration_s": 73.01444403199993,
+  "score": 6.38077321029034,
+  "reference_lines": 0,
+  "fixed_ON_covered": 2,
+  "fixed_ON_above": 0,
+  "fixed_ON_max": 2.7067837656403206,
+  "fixed_OFF_covered": 3,
+  "fixed_OFF_above": 0,
+  "fixed_OFF_max": 2.5274593946816024,
+  "drift_ON_covered": 2,
+  "drift_ON_above": 0,
+  "drift_ON_max": 3.143457474586594,
+  "drift_OFF_covered": 3,
+  "drift_OFF_above": 0,
+  "drift_OFF_max": 2.5379238004761175,
+  "eligible": true
+}

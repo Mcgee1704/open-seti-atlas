@@ -1,0 +1,32 @@
+{
+  "previous_0": {
+    "positions": 81,
+    "positions_with_two_or_more": 43,
+    "shared_start_and_length": 6,
+    "anchor_repeats": []
+  },
+  "previous_1": {
+    "positions": 81,
+    "positions_with_two_or_more": 41,
+    "shared_start_and_length": 4,
+    "anchor_repeats": []
+  },
+  "second_0": {
+    "positions": 81,
+    "positions_with_two_or_more": 43,
+    "shared_start_and_length": 4,
+    "anchor_repeats": [
+      {
+        "start_row": 9,
+        "length": 5,
+        "count": 2
+      }
+    ]
+  },
+  "second_1": {
+    "positions": 81,
+    "positions_with_two_or_more": 42,
+    "shared_start_and_length": 2,
+    "anchor_repeats": []
+  }
+}

@@ -44,4 +44,6 @@ Publish a dated follow-up through an issue or pull request with the ID, data dig
 
 **[20 December 2026 · Seventh strip](followups/2026-12-20/README.md)** tests 35 reserved ATA visits. The planned comparison did not confirm the rising track. An exploratory median difference warrants a new observing date. [Measurements](followups/2026-12-20/events.csv) · [Interpretation](followups/2026-12-20/interpretation.json)
 
+**[22 December 2026 · Eighth strip complete](followups/2026-12-22/README.md)** adds the last six blocks and two reserved ATA comparisons. Four lines predicted from a spacing of about 54.253 kHz also appear in every Green Bank reference scan. [Predictions](followups/2026-12-22/prediction.csv) · [Measurements](followups/2026-12-22/events.csv) · [Interpretation](followups/2026-12-22/interpretation.json)
+
 **[21 December 2026 · Eighth strip](followups/2026-12-21/README.md)** tests two fixed profiles at 35 reserved ATA visits each. Neither showed more top-four visits in the target beam. The July 30 session does not cover these frequencies. [Measurements](followups/2026-12-21/events.csv) · [Interpretation](followups/2026-12-21/interpretation.json)

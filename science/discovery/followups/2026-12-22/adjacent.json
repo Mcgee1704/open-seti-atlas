@@ -1,0 +1,18 @@
+{
+  "ON": {
+    "truncated": 3,
+    "original_missing": 1,
+    "now_complete": 2,
+    "still_missing": 0,
+    "peak": 2.1833572346721564,
+    "crossings": []
+  },
+  "OFF": {
+    "truncated": 7,
+    "original_missing": 3,
+    "now_complete": 7,
+    "still_missing": 0,
+    "peak": 2.627375895565038,
+    "crossings": []
+  }
+}
