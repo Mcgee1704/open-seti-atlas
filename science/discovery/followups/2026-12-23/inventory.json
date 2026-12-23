@@ -1,0 +1,406 @@
+{
+  "date": "2026-12-23",
+  "instrument": "GBT blc26",
+  "target": "3I/ATLAS",
+  "observation_date": "2025-12-18",
+  "input_revision": "812c741d88ad96f41850a8fcff9d27c55182c02a",
+  "threshold": 5.359151704977687,
+  "scans": [
+    "0045",
+    "0046",
+    "0047",
+    "0048",
+    "0049",
+    "0050"
+  ],
+  "drift_hz_s": [
+    -2,
+    2,
+    0.05
+  ],
+  "duration_rows": [
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    16
+  ],
+  "sources": "sources.json",
+  "previous_windows": 16384,
+  "total_windows": 18016,
+  "coverage": {
+    ".": {
+      "blocks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        52
+      ],
+      "offsets": [
+        264192,
+        265216,
+        266240,
+        267264,
+        268288,
+        269312,
+        270336,
+        271360,
+        272384,
+        273408,
+        274432,
+        275456,
+        276480,
+        277504,
+        278528,
+        279552,
+        280576,
+        281600,
+        282624,
+        283648,
+        284672,
+        285696,
+        286720,
+        287744,
+        288768,
+        289792,
+        290816,
+        291840,
+        292864,
+        293888,
+        294912,
+        295936
+      ],
+      "windows": 1632,
+      "rows": 9792,
+      "center_mhz_range": [
+        7160.794258117676,
+        7313.226699829102
+      ],
+      "origin_bandwidth_hz": 4669189.453125,
+      "crossings": {
+        "ON": 390,
+        "OFF": 420
+      },
+      "lead": {
+        "candidate_id": "GBT-61027-blc26-0045-C26-b52-f274432",
+        "window_id": "C26-b52-f274432",
+        "scan": "0045",
+        "anchor_mhz": 7160.853442023428,
+        "rate_hz_s": -0.85,
+        "duration_s": 48.676296021333286,
+        "score": 6.4107129610398745,
+        "reference_lines": 0,
+        "fixed_ON_covered": 2,
+        "fixed_ON_above": 0,
+        "fixed_ON_max": 2.3757249109928473,
+        "fixed_OFF_covered": 3,
+        "fixed_OFF_above": 0,
+        "fixed_OFF_max": 2.4683298137457736,
+        "drift_ON_covered": 2,
+        "drift_ON_above": 0,
+        "drift_ON_max": 2.4148334230762556,
+        "drift_OFF_covered": 3,
+        "drift_OFF_above": 0,
+        "drift_OFF_max": 2.6728542555227164,
+        "eligible": true
+      },
+      "repeat_ids": [
+        "GBT-61027-blc26-0045-C26-b14-f272384",
+        "GBT-61027-blc26-0047-C26-b14-f272384",
+        "GBT-61027-blc26-0045-C26-b14-f290816",
+        "GBT-61027-blc26-0047-C26-b14-f290816"
+      ],
+      "adjacent_tests": {
+        "ON": {
+          "truncated": 54,
+          "original_missing": 30,
+          "now_complete": 50,
+          "still_missing": 3,
+          "peak": 3.4623910603150656,
+          "crossings": []
+        },
+        "OFF": {
+          "truncated": 68,
+          "original_missing": 36,
+          "now_complete": 64,
+          "still_missing": 2,
+          "peak": 3.2174554044006176,
+          "crossings": []
+        }
+      },
+      "instrument_check": {
+        "candidate_id": "GBT-61027-blc26-0045-C26-b52-f274432",
+        "fixed_refit_minus_grid_score": -3.697846295835916e-08,
+        "other_tests": 300,
+        "above": 0,
+        "peak": {
+          "scan": "0050",
+          "block": 35,
+          "frequency_mhz": 7210.658129523428,
+          "original": false,
+          "role": "OFF",
+          "above": false,
+          "score": 4.242758988182595,
+          "start_row": 36,
+          "adjustment_bin": 2,
+          "valid_trials": 210
+        }
+      },
+      "inputs": "samples.json",
+      "missing": "coverage.json",
+      "ata_mask_context": {
+        "source": "https://arxiv.org/pdf/2512.18142",
+        "table": 4,
+        "range_mhz": [
+          7300,
+          7307
+        ],
+        "window_centers": 64,
+        "exceeding_rows": 28,
+        "applied": false
+      }
+    }
+  },
+  "global_comparison": "global-pairs.json",
+  "antenna_check": "ata-checks.json",
+  "historical_seti_at_home": {
+    "url": "https://setiathome.berkeley.edu/nebula/",
+    "status": "Nebula is offline",
+    "ingested": 0
+  },
+  "next_search": {
+    "blocks": [
+      50,
+      51,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "fine_offsets": [
+      264192,
+      265216,
+      266240,
+      267264,
+      268288,
+      269312,
+      270336,
+      271360,
+      272384,
+      273408,
+      274432,
+      275456,
+      276480,
+      277504,
+      278528,
+      279552,
+      280576,
+      281600,
+      282624,
+      283648,
+      284672,
+      285696,
+      286720,
+      287744,
+      288768,
+      289792,
+      290816,
+      291840,
+      292864,
+      293888,
+      294912,
+      295936
+    ],
+    "scans": [
+      "0045",
+      "0046",
+      "0047",
+      "0048",
+      "0049",
+      "0050"
+    ],
+    "drift_hz_s": [
+      -2,
+      2,
+      0.05
+    ],
+    "source": "sources.json",
+    "strip": "ninth",
+    "missing_per_scan": {
+      "0045": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "0046": [
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "0047": [
+        51,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "0048": [
+        51,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "0049": [
+        50,
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "0050": [
+        51,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    },
+    "unscored_cache": {
+      "0045": [
+        50,
+        51,
+        53
+      ],
+      "0046": [
+        50,
+        51,
+        53
+      ],
+      "0047": [
+        50,
+        53,
+        54
+      ],
+      "0048": [
+        50,
+        53
+      ],
+      "0049": [],
+      "0050": [
+        50
+      ]
+    },
+    "prior_diagnostics": {
+      "block_14_offsets": [
+        271878,
+        291296,
+        310714,
+        330132
+      ],
+      "block_47_offset": 264192,
+      "scan_for_block_47": "0045",
+      "status": "Targeted checks only. Flag overlapping future slices as previously inspected. No primary exclusions."
+    }
+  },
+  "previous_inspection": "overlap.json",
+  "recorder_controls": "retune.json",
+  "archive_tunings": "tunings.json",
+  "earlier_timing_test": "timing.json"
+}

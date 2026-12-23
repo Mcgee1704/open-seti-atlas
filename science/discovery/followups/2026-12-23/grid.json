@@ -1,0 +1,29 @@
+{
+  "candidate_id": "GBT-61027-blc26-0049-C26-b45-f165888",
+  "original": {
+    "positions": 81,
+    "difference": 0.48190314424952607,
+    "rank": 1,
+    "fixed": 2,
+    "grid": 3,
+    "best_offset": 0
+  },
+  "filled": {
+    "positions": 961,
+    "difference": 0.48190314424952607,
+    "rank": 1,
+    "fixed": 2,
+    "grid": 39,
+    "best_offset": 0
+  },
+  "no_adjustment": {
+    "positions": 961,
+    "difference": 0.2814999758678587,
+    "rank": 42,
+    "fixed": 1,
+    "grid": 128,
+    "best_offset": 155
+  },
+  "assignments": 128,
+  "exploratory": true
+}

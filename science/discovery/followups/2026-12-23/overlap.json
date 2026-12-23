@@ -1,0 +1,306 @@
+{
+  "matches": [
+    {
+      "scan": "0045",
+      "window": "C26-b14-f270336",
+      "previous_offset": 271878,
+      "shared_channels": 259
+    },
+    {
+      "scan": "0045",
+      "window": "C26-b14-f271360",
+      "previous_offset": 271878,
+      "shared_channels": 1283
+    },
+    {
+      "scan": "0045",
+      "window": "C26-b14-f272384",
+      "previous_offset": 271878,
+      "shared_channels": 1295
+    },
+    {
+      "scan": "0045",
+      "window": "C26-b14-f273408",
+      "previous_offset": 271878,
+      "shared_channels": 271
+    },
+    {
+      "scan": "0045",
+      "window": "C26-b14-f289792",
+      "previous_offset": 291296,
+      "shared_channels": 297
+    },
+    {
+      "scan": "0045",
+      "window": "C26-b14-f290816",
+      "previous_offset": 291296,
+      "shared_channels": 1321
+    },
+    {
+      "scan": "0045",
+      "window": "C26-b14-f291840",
+      "previous_offset": 291296,
+      "shared_channels": 1257
+    },
+    {
+      "scan": "0045",
+      "window": "C26-b14-f292864",
+      "previous_offset": 291296,
+      "shared_channels": 233
+    },
+    {
+      "scan": "0046",
+      "window": "C26-b14-f270336",
+      "previous_offset": 271878,
+      "shared_channels": 259
+    },
+    {
+      "scan": "0046",
+      "window": "C26-b14-f271360",
+      "previous_offset": 271878,
+      "shared_channels": 1283
+    },
+    {
+      "scan": "0046",
+      "window": "C26-b14-f272384",
+      "previous_offset": 271878,
+      "shared_channels": 1295
+    },
+    {
+      "scan": "0046",
+      "window": "C26-b14-f273408",
+      "previous_offset": 271878,
+      "shared_channels": 271
+    },
+    {
+      "scan": "0046",
+      "window": "C26-b14-f289792",
+      "previous_offset": 291296,
+      "shared_channels": 297
+    },
+    {
+      "scan": "0046",
+      "window": "C26-b14-f290816",
+      "previous_offset": 291296,
+      "shared_channels": 1321
+    },
+    {
+      "scan": "0046",
+      "window": "C26-b14-f291840",
+      "previous_offset": 291296,
+      "shared_channels": 1257
+    },
+    {
+      "scan": "0046",
+      "window": "C26-b14-f292864",
+      "previous_offset": 291296,
+      "shared_channels": 233
+    },
+    {
+      "scan": "0047",
+      "window": "C26-b14-f270336",
+      "previous_offset": 271878,
+      "shared_channels": 259
+    },
+    {
+      "scan": "0047",
+      "window": "C26-b14-f271360",
+      "previous_offset": 271878,
+      "shared_channels": 1283
+    },
+    {
+      "scan": "0047",
+      "window": "C26-b14-f272384",
+      "previous_offset": 271878,
+      "shared_channels": 1295
+    },
+    {
+      "scan": "0047",
+      "window": "C26-b14-f273408",
+      "previous_offset": 271878,
+      "shared_channels": 271
+    },
+    {
+      "scan": "0047",
+      "window": "C26-b14-f289792",
+      "previous_offset": 291296,
+      "shared_channels": 297
+    },
+    {
+      "scan": "0047",
+      "window": "C26-b14-f290816",
+      "previous_offset": 291296,
+      "shared_channels": 1321
+    },
+    {
+      "scan": "0047",
+      "window": "C26-b14-f291840",
+      "previous_offset": 291296,
+      "shared_channels": 1257
+    },
+    {
+      "scan": "0047",
+      "window": "C26-b14-f292864",
+      "previous_offset": 291296,
+      "shared_channels": 233
+    },
+    {
+      "scan": "0048",
+      "window": "C26-b14-f270336",
+      "previous_offset": 271878,
+      "shared_channels": 259
+    },
+    {
+      "scan": "0048",
+      "window": "C26-b14-f271360",
+      "previous_offset": 271878,
+      "shared_channels": 1283
+    },
+    {
+      "scan": "0048",
+      "window": "C26-b14-f272384",
+      "previous_offset": 271878,
+      "shared_channels": 1295
+    },
+    {
+      "scan": "0048",
+      "window": "C26-b14-f273408",
+      "previous_offset": 271878,
+      "shared_channels": 271
+    },
+    {
+      "scan": "0048",
+      "window": "C26-b14-f289792",
+      "previous_offset": 291296,
+      "shared_channels": 297
+    },
+    {
+      "scan": "0048",
+      "window": "C26-b14-f290816",
+      "previous_offset": 291296,
+      "shared_channels": 1321
+    },
+    {
+      "scan": "0048",
+      "window": "C26-b14-f291840",
+      "previous_offset": 291296,
+      "shared_channels": 1257
+    },
+    {
+      "scan": "0048",
+      "window": "C26-b14-f292864",
+      "previous_offset": 291296,
+      "shared_channels": 233
+    },
+    {
+      "scan": "0049",
+      "window": "C26-b14-f270336",
+      "previous_offset": 271878,
+      "shared_channels": 259
+    },
+    {
+      "scan": "0049",
+      "window": "C26-b14-f271360",
+      "previous_offset": 271878,
+      "shared_channels": 1283
+    },
+    {
+      "scan": "0049",
+      "window": "C26-b14-f272384",
+      "previous_offset": 271878,
+      "shared_channels": 1295
+    },
+    {
+      "scan": "0049",
+      "window": "C26-b14-f273408",
+      "previous_offset": 271878,
+      "shared_channels": 271
+    },
+    {
+      "scan": "0049",
+      "window": "C26-b14-f289792",
+      "previous_offset": 291296,
+      "shared_channels": 297
+    },
+    {
+      "scan": "0049",
+      "window": "C26-b14-f290816",
+      "previous_offset": 291296,
+      "shared_channels": 1321
+    },
+    {
+      "scan": "0049",
+      "window": "C26-b14-f291840",
+      "previous_offset": 291296,
+      "shared_channels": 1257
+    },
+    {
+      "scan": "0049",
+      "window": "C26-b14-f292864",
+      "previous_offset": 291296,
+      "shared_channels": 233
+    },
+    {
+      "scan": "0050",
+      "window": "C26-b14-f270336",
+      "previous_offset": 271878,
+      "shared_channels": 259
+    },
+    {
+      "scan": "0050",
+      "window": "C26-b14-f271360",
+      "previous_offset": 271878,
+      "shared_channels": 1283
+    },
+    {
+      "scan": "0050",
+      "window": "C26-b14-f272384",
+      "previous_offset": 271878,
+      "shared_channels": 1295
+    },
+    {
+      "scan": "0050",
+      "window": "C26-b14-f273408",
+      "previous_offset": 271878,
+      "shared_channels": 271
+    },
+    {
+      "scan": "0050",
+      "window": "C26-b14-f289792",
+      "previous_offset": 291296,
+      "shared_channels": 297
+    },
+    {
+      "scan": "0050",
+      "window": "C26-b14-f290816",
+      "previous_offset": 291296,
+      "shared_channels": 1321
+    },
+    {
+      "scan": "0050",
+      "window": "C26-b14-f291840",
+      "previous_offset": 291296,
+      "shared_channels": 1257
+    },
+    {
+      "scan": "0050",
+      "window": "C26-b14-f292864",
+      "previous_offset": 291296,
+      "shared_channels": 233
+    },
+    {
+      "scan": "0045",
+      "window": "C26-b47-f264192",
+      "previous_offset": 264192,
+      "shared_channels": 1801
+    },
+    {
+      "scan": "0045",
+      "window": "C26-b47-f265216",
+      "previous_offset": 264192,
+      "shared_channels": 777
+    }
+  ],
+  "unique_windows": 10,
+  "excluded": 0
+}

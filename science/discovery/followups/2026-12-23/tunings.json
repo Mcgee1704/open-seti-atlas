@@ -1,0 +1,87 @@
+{
+  "index": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/",
+  "files": [
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_17226_DIAG_3I_ATLAS_0013.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_17543_DIAG_3I_ATLAS_OFF_0014.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_17861_DIAG_3I_ATLAS_0015.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_18179_DIAG_3I_ATLAS_OFF_0016.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_18497_DIAG_3I_ATLAS_0017.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_18814_DIAG_3I_ATLAS_OFF_0018.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_21817_DIAG_3I_ATLAS_0029.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22134_DIAG_3I_ATLAS_OFF_0030.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22452_DIAG_3I_ATLAS_0031.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_22769_DIAG_3I_ATLAS_OFF_0032.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_23086_DIAG_3I_ATLAS_0033.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_23403_DIAG_3I_ATLAS_OFF_0034.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_26882_DIAG_3I_ATLAS_0045.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_27200_DIAG_3I_ATLAS_OFF_0046.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_27519_DIAG_3I_ATLAS_0047.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_27839_DIAG_3I_ATLAS_OFF_0048.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_28158_DIAG_3I_ATLAS_0049.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_28476_DIAG_3I_ATLAS_OFF_0050.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_31308_DIAG_3I_ATLAS_0061.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_31626_DIAG_3I_ATLAS_OFF_0062.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_31945_DIAG_3I_ATLAS_0063.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_32266_DIAG_3I_ATLAS_OFF_0064.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_32588_DIAG_3I_ATLAS_0065.rawspec.0000.h5",
+    "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_32906_DIAG_3I_ATLAS_OFF_0066.rawspec.0000.h5"
+  ],
+  "representatives": [
+    {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_17226_DIAG_3I_ATLAS_0013.rawspec.0000.h5",
+      "first_mhz": 1126.46484375,
+      "last_mhz": 938.9648465439677,
+      "step_mhz": -2.7939677238464355e-06,
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "tstart": 61027.199375,
+      "size": 10163569662,
+      "etag": "\"69442e51-25dcbc3fe\""
+    },
+    {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_21817_DIAG_3I_ATLAS_0029.rawspec.0000.h5",
+      "first_mhz": 2026.46484375,
+      "last_mhz": 1838.9648465439677,
+      "step_mhz": -2.7939677238464355e-06,
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "tstart": 61027.25251157407,
+      "size": 10215263299,
+      "etag": "\"6944370f-260e08c43\""
+    },
+    {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_26882_DIAG_3I_ATLAS_0045.rawspec.0000.h5",
+      "first_mhz": 7313.96484375,
+      "last_mhz": 7126.464846543968,
+      "step_mhz": -2.7939677238464355e-06,
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "tstart": 61027.31113425926,
+      "size": 10156022031,
+      "etag": "\"69443f00-25d58990f\""
+    },
+    {
+      "url": "https://bldata.berkeley.edu/ATLAS/GB_ATLAS/blc26_guppi_61027_31308_DIAG_3I_ATLAS_0061.rawspec.0000.h5",
+      "first_mhz": 11251.46484375,
+      "last_mhz": 11063.964846543968,
+      "step_mhz": -2.7939677238464355e-06,
+      "shape": [
+        49,
+        1,
+        67108864
+      ],
+      "tstart": 61027.36236111111,
+      "size": 10242960254,
+      "etag": "\"69444720-262872b7e\""
+    }
+  ]
+}

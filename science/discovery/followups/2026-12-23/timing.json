@@ -1,0 +1,33 @@
+{
+  "candidate_id": "GBT-61027-blc26-0047-C26-b62-f246784",
+  "baseline": {
+    "mask": "baseline",
+    "target": 2,
+    "reversed": 0,
+    "difference": 2,
+    "rank": 18,
+    "swaps": 32,
+    "target_visits": "fil_60864_19477_64484130_JPLH_ATLAS_0001,fil_60864_27150_64952453_JPLH_ATLAS_0001"
+  },
+  "exact": {
+    "mask": "omit_start_9",
+    "target": 0,
+    "reversed": 1,
+    "difference": -1,
+    "rank": 65,
+    "swaps": 128,
+    "target_visits": ""
+  },
+  "all_overlap": {
+    "mask": "omit_all_overlap_9_to_13",
+    "target": 1,
+    "reversed": 0,
+    "difference": 1,
+    "rank": 29,
+    "swaps": 64,
+    "target_visits": "fil_60864_32417_65273925_JPLH_ATLAS_0001"
+  },
+  "other_start_masks": 14,
+  "other_masks_with_no_larger_difference": 0,
+  "prospective": false
+}

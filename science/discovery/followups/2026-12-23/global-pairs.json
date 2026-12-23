@@ -1,0 +1,1947 @@
+{
+  "windows": 18016,
+  "threshold_hz": 2.7939677238464355,
+  "max_rate_difference_hz_s": 0.1,
+  "comparisons_per_mode": {
+    "OFFON-new": 3546360,
+    "OFFON-prior": 17419360,
+    "ONON-new": 1150079,
+    "ONON-prior": 5958532,
+    "OFFOFF-new": 1212617,
+    "OFFOFF-prior": 5656976
+  },
+  "matches": [
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27034.113425143034,
+        "score": 13.89049986786553,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27412.958795326165,
+        "score": 10.562024116516113,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27034.113425143034,
+        "score": 13.89049986786553,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27412.958795326165,
+        "score": 10.562024116516113,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.298102732748,
+        "sec": 27137.55055418837,
+        "score": 12.122275876474971,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27400.78972132083,
+        "score": 5.8047215875842255,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.298102732748,
+        "sec": 27137.55055418837,
+        "score": 12.122275876474971,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27400.78972132083,
+        "score": 5.8047215875842255,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27143.635091191034,
+        "score": 12.141624052890815,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27400.78972132083,
+        "score": 5.84767759759721,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27143.635091191034,
+        "score": 12.141624052890815,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27400.78972132083,
+        "score": 5.84767759759721,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27137.55055418837,
+        "score": 6.125340540250377,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27774.550554106412,
+        "score": 8.654477819746608,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27137.55055418837,
+        "score": 6.125340540250377,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27774.550554106412,
+        "score": 8.654477819746608,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.298102732748,
+        "sec": 27137.55055418837,
+        "score": 12.122275876474971,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27774.550554106412,
+        "score": 7.7677729299112785,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.298102732748,
+        "sec": 27137.55055418837,
+        "score": 12.122275876474971,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27774.550554106412,
+        "score": 7.7677729299112785,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27143.635091191034,
+        "score": 12.141624052890815,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.1895962022245,
+        "sec": 27774.550554106412,
+        "score": 7.935084371999843,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27143.635091191034,
+        "score": 12.141624052890815,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.1895962022245,
+        "sec": 27774.550554106412,
+        "score": 7.935084371999843,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f290816",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.135344333947,
+        "sec": 27143.635091191034,
+        "score": 6.731690829207631,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f290816",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.135345730931,
+        "sec": 27750.212406095747,
+        "score": 6.240696343639953,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": 1.3969838619232178,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f290816",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.135344333947,
+        "sec": 27143.635091191034,
+        "score": 6.731690829207631,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f290816",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.135345730931,
+        "sec": 27750.212406095747,
+        "score": 6.240696343639953,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": 1.3969838619232178,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27034.113425143034,
+        "score": 13.89049986786553,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27887.67629601109,
+        "score": 11.531712293624878,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27034.113425143034,
+        "score": 13.89049986786553,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27887.67629601109,
+        "score": 11.531712293624878,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27137.55055418837,
+        "score": 6.125340540250377,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": -0.05,
+        "mhz": 7272.352356746278,
+        "sec": 28112.804165109756,
+        "score": 7.455304538124156,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.0456991478567943,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27137.55055418837,
+        "score": 6.125340540250377,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": -0.05,
+        "mhz": 7272.352356746278,
+        "sec": 28112.804165109756,
+        "score": 7.455304538124156,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.0456991478567943,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.298102732748,
+        "sec": 27137.55055418837,
+        "score": 12.122275876474971,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28124.97323911509,
+        "score": 5.438543489545939,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.298102732748,
+        "sec": 27137.55055418837,
+        "score": 12.122275876474971,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28124.97323911509,
+        "score": 5.438543489545939,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27143.635091191034,
+        "score": 12.141624052890815,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189597599208,
+        "sec": 28088.46601709909,
+        "score": 6.315800189971924,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -1.3969838619232178,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27143.635091191034,
+        "score": 12.141624052890815,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189597599208,
+        "sec": 28088.46601709909,
+        "score": 6.315800189971924,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -1.3969838619232178,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f290816",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.135344333947,
+        "sec": 27143.635091191034,
+        "score": 6.731690829207631,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f290816",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.05,
+        "mhz": 7272.135344194132,
+        "sec": 28124.97323911509,
+        "score": 6.1576450711275195,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -0.1398148015141487,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f290816",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.135344333947,
+        "sec": 27143.635091191034,
+        "score": 6.731690829207631,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f290816",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.05,
+        "mhz": 7272.135344194132,
+        "sec": 28124.97323911509,
+        "score": 6.1576450711275195,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -0.1398148015141487,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.298102732748,
+        "sec": 27137.55055418837,
+        "score": 12.122275876474971,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28231.014443783337,
+        "score": 5.386109662696037,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.298102732748,
+        "sec": 27137.55055418837,
+        "score": 12.122275876474971,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28231.014443783337,
+        "score": 5.386109662696037,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f252928",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.243857849389,
+        "sec": 27143.635091191034,
+        "score": 9.104129425670719,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f252928",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.243855055422,
+        "sec": 28231.014443783337,
+        "score": 6.476604759235998,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f252928",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.243857849389,
+        "sec": 27143.635091191034,
+        "score": 9.104129425670719,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f252928",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.243855055422,
+        "sec": 28231.014443783337,
+        "score": 6.476604759235998,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27034.113425143034,
+        "score": 13.89049986786553,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003258120269,
+        "sec": 28567.2680549478,
+        "score": 8.390747520463286,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 1.3969838619232178,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27034.113425143034,
+        "score": 13.89049986786553,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003258120269,
+        "sec": 28567.2680549478,
+        "score": 8.390747520463286,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 1.3969838619232178,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27137.55055418837,
+        "score": 6.125340540250377,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.05,
+        "mhz": 7272.3523583479355,
+        "sec": 28755.888702030465,
+        "score": 7.106394536304315,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": -0.444041688751895,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0045",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27137.55055418837,
+        "score": 6.125340540250377,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.05,
+        "mhz": 7272.3523583479355,
+        "sec": 28755.888702030465,
+        "score": 7.106394536304315,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": -0.444041688751895,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27400.78972132083,
+        "score": 5.8047215875842255,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27774.550554106412,
+        "score": 7.7677729299112785,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27400.78972132083,
+        "score": 5.8047215875842255,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27774.550554106412,
+        "score": 7.7677729299112785,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27400.78972132083,
+        "score": 5.84767759759721,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.1895962022245,
+        "sec": 27774.550554106412,
+        "score": 7.935084371999843,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27400.78972132083,
+        "score": 5.84767759759721,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.1895962022245,
+        "sec": 27774.550554106412,
+        "score": 7.935084371999843,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -2.7939677238464355,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27412.958795326165,
+        "score": 10.562024116516113,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27887.67629601109,
+        "score": 11.531712293624878,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27412.958795326165,
+        "score": 10.562024116516113,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27887.67629601109,
+        "score": 11.531712293624878,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27400.78972132083,
+        "score": 5.8047215875842255,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28124.97323911509,
+        "score": 5.438543489545939,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27400.78972132083,
+        "score": 5.8047215875842255,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28124.97323911509,
+        "score": 5.438543489545939,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27400.78972132083,
+        "score": 5.84767759759721,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189597599208,
+        "sec": 28088.46601709909,
+        "score": 6.315800189971924,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -1.3969838619232178,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189598996192,
+        "sec": 27400.78972132083,
+        "score": 5.84767759759721,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189597599208,
+        "sec": 28088.46601709909,
+        "score": 6.315800189971924,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -1.3969838619232178,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27400.78972132083,
+        "score": 5.8047215875842255,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28231.014443783337,
+        "score": 5.386109662696037,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27400.78972132083,
+        "score": 5.8047215875842255,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28231.014443783337,
+        "score": 5.386109662696037,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27412.958795326165,
+        "score": 10.562024116516113,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003258120269,
+        "sec": 28567.2680549478,
+        "score": 8.390747520463286,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 1.3969838619232178,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0046",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27412.958795326165,
+        "score": 10.562024116516113,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003258120269,
+        "sec": 28567.2680549478,
+        "score": 8.390747520463286,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 1.3969838619232178,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27774.550554106412,
+        "score": 8.654477819746608,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": -0.05,
+        "mhz": 7272.352356746278,
+        "sec": 28112.804165109756,
+        "score": 7.455304538124156,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.0456991478567943,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27774.550554106412,
+        "score": 8.654477819746608,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": -0.05,
+        "mhz": 7272.352356746278,
+        "sec": 28112.804165109756,
+        "score": 7.455304538124156,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": -2.0456991478567943,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27774.550554106412,
+        "score": 7.7677729299112785,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28124.97323911509,
+        "score": 5.438543489545939,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27774.550554106412,
+        "score": 7.7677729299112785,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28124.97323911509,
+        "score": 5.438543489545939,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.1895962022245,
+        "sec": 27774.550554106412,
+        "score": 7.935084371999843,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189597599208,
+        "sec": 28088.46601709909,
+        "score": 6.315800189971924,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": 1.3969838619232178,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f272384",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.1895962022245,
+        "sec": 27774.550554106412,
+        "score": 7.935084371999843,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f272384",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.189597599208,
+        "sec": 28088.46601709909,
+        "score": 6.315800189971924,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": 1.3969838619232178,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f290816",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.135345730931,
+        "sec": 27750.212406095747,
+        "score": 6.240696343639953,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f290816",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.05,
+        "mhz": 7272.135344194132,
+        "sec": 28124.97323911509,
+        "score": 6.1576450711275195,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -1.5367986634373665,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f290816",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.135345730931,
+        "sec": 27750.212406095747,
+        "score": 6.240696343639953,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "second": {
+        "window": "C26-b14-f290816",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.05,
+        "mhz": 7272.135344194132,
+        "sec": 28124.97323911509,
+        "score": 6.1576450711275195,
+        "file": "2026-12-23/events.csv",
+        "today": true
+      },
+      "delta_hz": -1.5367986634373665,
+      "across_windows": false,
+      "involves_new": true
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b20-f48128",
+        "scan": "0047",
+        "role": "ON",
+        "rate": -0.75,
+        "mhz": 7255.237402905513,
+        "sec": 27579.845370021078,
+        "score": 5.437499438289476,
+        "file": "2026-12-14/next/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f48128",
+        "scan": "0049",
+        "role": "ON",
+        "rate": -0.7,
+        "mhz": 7255.237402922345,
+        "sec": 28322.282498823337,
+        "score": 5.441694527679546,
+        "file": "2026-12-14/next/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.016832018445711583,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7255.002640653402,
+        "sec": 27555.507222010412,
+        "score": 10.523858855823795,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7255.002640653402,
+        "sec": 28322.282498823337,
+        "score": 8.46042294478605,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7255.002640653402,
+        "sec": 27555.507222010412,
+        "score": 10.523858855823795,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7255.002640653402,
+        "sec": 28322.282498823337,
+        "score": 8.46042294478605,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27774.550554106412,
+        "score": 7.7677729299112785,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28231.014443783337,
+        "score": 5.386109662696037,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 27774.550554106412,
+        "score": 7.7677729299112785,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28231.014443783337,
+        "score": 5.386109662696037,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27774.550554106412,
+        "score": 8.654477819746608,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.05,
+        "mhz": 7272.3523583479355,
+        "sec": 28755.888702030465,
+        "score": 7.106394536304315,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": -0.444041688751895,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0047",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.352358791977,
+        "sec": 27774.550554106412,
+        "score": 8.654477819746608,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.05,
+        "mhz": 7272.3523583479355,
+        "sec": 28755.888702030465,
+        "score": 7.106394536304315,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": -0.444041688751895,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b25-f256000",
+        "scan": "0047",
+        "role": "ON",
+        "rate": -0.05,
+        "mhz": 7240.0063649472395,
+        "sec": 27731.958795087747,
+        "score": 5.8860207372155,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b25-f256000",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7240.006322041154,
+        "sec": 28634.197961977134,
+        "score": 5.634767404264489,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 2.205872762252149,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28124.97323911509,
+        "score": 5.438543489545939,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28231.014443783337,
+        "score": 5.386109662696037,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f233472",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28124.97323911509,
+        "score": 5.438543489545939,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f233472",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.29809993878,
+        "sec": 28231.014443783337,
+        "score": 5.386109662696037,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": 0.0,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27887.67629601109,
+        "score": 11.531712293624878,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003258120269,
+        "sec": 28567.2680549478,
+        "score": 8.390747520463286,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 1.3969838619232178,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b20-f132096",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003256723285,
+        "sec": 27887.67629601109,
+        "score": 11.531712293624878,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b20-f132096",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.0,
+        "mhz": 7255.003258120269,
+        "sec": 28567.2680549478,
+        "score": 8.390747520463286,
+        "file": "2026-12-16/events.csv",
+        "today": false
+      },
+      "delta_hz": 1.3969838619232178,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f214016",
+        "scan": "0048",
+        "role": "OFF",
+        "rate": -0.05,
+        "mhz": 7272.352356746278,
+        "sec": 28112.804165109756,
+        "score": 7.455304538124156,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f214016",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": 0.05,
+        "mhz": 7272.3523583479355,
+        "sec": 28755.888702030465,
+        "score": 7.106394536304315,
+        "file": "2026-12-20/events.csv",
+        "today": false
+      },
+      "delta_hz": 1.6016574591048993,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "midpoint",
+      "first": {
+        "window": "C26-b14-f252928",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.243855055422,
+        "sec": 28231.014443783337,
+        "score": 6.476604759235998,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f252928",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": -0.1,
+        "mhz": 7272.243853987261,
+        "sec": 28482.084536910465,
+        "score": 5.465963185189914,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -1.0681605999707244,
+      "across_windows": false,
+      "involves_new": false
+    },
+    {
+      "mode": "linear",
+      "first": {
+        "window": "C26-b14-f252928",
+        "scan": "0049",
+        "role": "ON",
+        "rate": 0.0,
+        "mhz": 7272.243855055422,
+        "sec": 28231.014443783337,
+        "score": 6.476604759235998,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "second": {
+        "window": "C26-b14-f252928",
+        "scan": "0050",
+        "role": "OFF",
+        "rate": -0.1,
+        "mhz": 7272.243853987261,
+        "sec": 28482.084536910465,
+        "score": 5.465963185189914,
+        "file": "2026-12-21/events.csv",
+        "today": false
+      },
+      "delta_hz": -1.0681605999707244,
+      "across_windows": false,
+      "involves_new": false
+    }
+  ]
+}

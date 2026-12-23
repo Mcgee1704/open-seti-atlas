@@ -1,0 +1,158 @@
+{
+  "0045": {
+    "whole_scan": {
+      "scan": "0045",
+      "rate_hz_s": -0.85,
+      "peak": 6.410712924061412,
+      "start": 2,
+      "adjust": 0,
+      "selected_time": 6.410712924061412
+    },
+    "same_time": {
+      "scan": "0045",
+      "rate_hz_s": -0.85,
+      "peak": 6.410712924061412,
+      "start": 2,
+      "adjust": 0,
+      "selected_time": 6.410712924061412
+    },
+    "same_time_inner": {
+      "scan": "0045",
+      "rate_hz_s": -0.85,
+      "peak": 6.410712924061412,
+      "start": 2,
+      "adjust": 0,
+      "selected_time": 6.410712924061412
+    }
+  },
+  "0046": {
+    "whole_scan": {
+      "scan": "0046",
+      "rate_hz_s": 2.65,
+      "peak": 3.3369841180289437,
+      "start": 11,
+      "adjust": -2,
+      "selected_time": -0.37444692657865564
+    },
+    "same_time": {
+      "scan": "0046",
+      "rate_hz_s": 0.85,
+      "peak": 2.8158878339250046,
+      "start": 31,
+      "adjust": 1,
+      "selected_time": 1.3820990322779798
+    },
+    "same_time_inner": {
+      "scan": "0046",
+      "rate_hz_s": 0.85,
+      "peak": 2.8158878339250046,
+      "start": 31,
+      "adjust": 1,
+      "selected_time": 1.3820990322779798
+    }
+  },
+  "0047": {
+    "whole_scan": {
+      "scan": "0047",
+      "rate_hz_s": -2.15,
+      "peak": 3.3537540570233215,
+      "start": 14,
+      "adjust": 2,
+      "selected_time": -0.13635588055043982
+    },
+    "same_time": {
+      "scan": "0047",
+      "rate_hz_s": -0.7,
+      "peak": 2.3870148855190085,
+      "start": 2,
+      "adjust": 2,
+      "selected_time": 2.3870148855190085
+    },
+    "same_time_inner": {
+      "scan": "0047",
+      "rate_hz_s": -0.7,
+      "peak": 2.3870148855190085,
+      "start": 2,
+      "adjust": 2,
+      "selected_time": 2.3870148855190085
+    }
+  },
+  "0048": {
+    "whole_scan": {
+      "scan": "0048",
+      "rate_hz_s": 1.95,
+      "peak": 3.7768406901399434,
+      "start": 21,
+      "adjust": 1,
+      "selected_time": 0.18781059372897285
+    },
+    "same_time": {
+      "scan": "0048",
+      "rate_hz_s": 3.2,
+      "peak": 2.5814567901735623,
+      "start": 2,
+      "adjust": 2,
+      "selected_time": 2.5814567901735623
+    },
+    "same_time_inner": {
+      "scan": "0048",
+      "rate_hz_s": -0.15,
+      "peak": 2.2447525374061343,
+      "start": 41,
+      "adjust": 2,
+      "selected_time": 1.7217092198027273
+    }
+  },
+  "0049": {
+    "whole_scan": {
+      "scan": "0049",
+      "rate_hz_s": -2.4,
+      "peak": 3.348452653665794,
+      "start": 13,
+      "adjust": -1,
+      "selected_time": 0.7222622337001127
+    },
+    "same_time": {
+      "scan": "0049",
+      "rate_hz_s": 0.15,
+      "peak": 2.476430596018841,
+      "start": 28,
+      "adjust": 2,
+      "selected_time": 1.607436156554223
+    },
+    "same_time_inner": {
+      "scan": "0049",
+      "rate_hz_s": 0.15,
+      "peak": 2.476430596018841,
+      "start": 28,
+      "adjust": 2,
+      "selected_time": 1.607436156554223
+    }
+  },
+  "0050": {
+    "whole_scan": {
+      "scan": "0050",
+      "rate_hz_s": 0.4,
+      "peak": 3.2497915568300053,
+      "start": 10,
+      "adjust": -2,
+      "selected_time": 2.194571710065979
+    },
+    "same_time": {
+      "scan": "0050",
+      "rate_hz_s": -3.35,
+      "peak": 2.198361105039921,
+      "start": 2,
+      "adjust": -1,
+      "selected_time": 2.198361105039921
+    },
+    "same_time_inner": {
+      "scan": "0050",
+      "rate_hz_s": 0.4,
+      "peak": 3.2497915568300053,
+      "start": 10,
+      "adjust": -2,
+      "selected_time": 2.194571710065979
+    }
+  }
+}

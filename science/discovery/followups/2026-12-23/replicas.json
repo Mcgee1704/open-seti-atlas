@@ -1,0 +1,178 @@
+[
+  {
+    "candidate_id": "GBT-61027-blc26-0047-C26-b4-f295936",
+    "other_tests": 300,
+    "above": 0,
+    "peak": {
+      "scan": "0050",
+      "block": 43,
+      "frequency_mhz": 7187.160612566718,
+      "original": false,
+      "role": "OFF",
+      "above": false,
+      "score": 3.917762110623893,
+      "start_row": 25,
+      "adjustment_bin": 0,
+      "valid_trials": 170
+    },
+    "fixed_refit_minus_grid_score": 5.3465477378722426e-08,
+    "grid_reconstruction_error": 1.7763568394002505e-15,
+    "relative_bin": 296234.1605517578,
+    "anchor_mhz": 7301.418425066718,
+    "reference_lines": 0
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0047-C26-b7-f281600",
+    "other_tests": 300,
+    "above": 0,
+    "peak": {
+      "scan": "0045",
+      "block": 2,
+      "frequency_mhz": 7307.319657142674,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 3.7313746648980897,
+      "start_row": 10,
+      "adjustment_bin": 0,
+      "valid_trials": 190
+    },
+    "fixed_refit_minus_grid_score": 1.0063319066944132e-08,
+    "grid_reconstruction_error": 5.329070518200751e-15,
+    "relative_bin": 281252.9295234375,
+    "anchor_mhz": 7292.671219642674,
+    "reference_lines": 0
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b14-f271360",
+    "other_tests": 300,
+    "above": 0,
+    "peak": {
+      "scan": "0048",
+      "block": 3,
+      "frequency_mhz": 7304.416162371978,
+      "original": false,
+      "role": "OFF",
+      "above": false,
+      "score": 3.7919064521078343,
+      "start_row": 28,
+      "adjustment_bin": -2,
+      "valid_trials": 210
+    },
+    "fixed_refit_minus_grid_score": -3.974892948122033e-08,
+    "grid_reconstruction_error": 9.947598300641403e-14,
+    "relative_bin": 271878.18654394534,
+    "anchor_mhz": 7272.189599871978,
+    "reference_lines": 3
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b14-f272384",
+    "other_tests": 300,
+    "above": 0,
+    "peak": {
+      "scan": "0049",
+      "block": 7,
+      "frequency_mhz": 7292.697411496192,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 3.594089763665374,
+      "start_row": 32,
+      "adjustment_bin": 0,
+      "valid_trials": 190
+    },
+    "fixed_refit_minus_grid_score": 0.0,
+    "grid_reconstruction_error": 0.0,
+    "relative_bin": 271878.5,
+    "anchor_mhz": 7272.189598996192,
+    "reference_lines": 3
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b14-f290816",
+    "other_tests": 300,
+    "above": 0,
+    "peak": {
+      "scan": "0049",
+      "block": 24,
+      "frequency_mhz": 7242.838469333947,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 4.053455944645347,
+      "start_row": 3,
+      "adjustment_bin": 2,
+      "valid_trials": 190
+    },
+    "fixed_refit_minus_grid_score": 0.0,
+    "grid_reconstruction_error": 0.0,
+    "relative_bin": 291297.0,
+    "anchor_mhz": 7272.135344333947,
+    "reference_lines": 3
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0047-C26-b14-f272384",
+    "other_tests": 300,
+    "above": 0,
+    "peak": {
+      "scan": "0045",
+      "block": 45,
+      "frequency_mhz": 7181.3692837022245,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 3.676936637304883,
+      "start_row": 18,
+      "adjustment_bin": 2,
+      "valid_trials": 190
+    },
+    "fixed_refit_minus_grid_score": 0.0027078628462442467,
+    "grid_reconstruction_error": 1.7763568394002505e-15,
+    "relative_bin": 271879.5,
+    "anchor_mhz": 7272.1895962022245,
+    "reference_lines": 3
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b16-f268288",
+    "other_tests": 300,
+    "above": 0,
+    "peak": {
+      "scan": "0047",
+      "block": 1,
+      "frequency_mhz": 7310.286837713084,
+      "original": false,
+      "role": "ON",
+      "above": false,
+      "score": 4.05153523376919,
+      "start_row": 18,
+      "adjustment_bin": 1,
+      "valid_trials": 210
+    },
+    "fixed_refit_minus_grid_score": 1.7426033060985446e-08,
+    "grid_reconstruction_error": 6.217248937900877e-15,
+    "relative_bin": 267833.6369202474,
+    "anchor_mhz": 7266.341525213084,
+    "reference_lines": 0
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b52-f274432",
+    "other_tests": 300,
+    "above": 0,
+    "peak": {
+      "scan": "0050",
+      "block": 35,
+      "frequency_mhz": 7210.658129523428,
+      "original": false,
+      "role": "OFF",
+      "above": false,
+      "score": 4.242758988182595,
+      "start_row": 36,
+      "adjustment_bin": 2,
+      "valid_trials": 210
+    },
+    "fixed_refit_minus_grid_score": -3.697846295835916e-08,
+    "grid_reconstruction_error": 3.019806626980426e-14,
+    "relative_bin": 274753.25502864586,
+    "anchor_mhz": 7160.853442023428,
+    "reference_lines": 0
+  }
+]
