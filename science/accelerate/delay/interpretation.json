@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "date": "2026-12-26",
+  "scope": "GBT blc23, scans 13-16, block 1, channels 1 and 2",
+  "classification": "exploratory_diagnostic",
+  "evidence_of_extraterrestrial_origin": false,
+  "pairs": 240,
+  "filtered_first_crossings": 3,
+  "filtered_control_crossings": 3,
+  "control_fraction": 0.0125,
+  "strong_injections_recovered": 240,
+  "suspect_pairs": 0,
+  "acceptance": "passed_for_background_measurement",
+  "automatic_promotion": false,
+  "limitations": ["Only two sequential pointing pairs", "Control also trains predictor", "Weak signals remain unvalidated", "Receiver mismatch and interference can mimic repetition"],
+  "next": ["Use independent control visits", "Check adjacent channels and receiver artifacts", "Verify pointing association before physical interpretation"]
+}

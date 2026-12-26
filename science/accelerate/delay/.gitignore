@@ -1,0 +1,11 @@
+build/
+frames/
+*.dat
+*.raw
+*.npy
+*.npz
+*.so
+*.bin
+*.times
+private.json
+edge

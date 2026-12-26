@@ -1,0 +1,30 @@
+[
+  {
+    "on": 0.55,
+    "off": 0.55,
+    "injected": false,
+    "n": 512,
+    "flags": 0
+  },
+  {
+    "on": 0.55,
+    "off": 0.55,
+    "injected": true,
+    "n": 512,
+    "flags": 0
+  },
+  {
+    "on": 0.55,
+    "off": 0,
+    "injected": false,
+    "n": 512,
+    "flags": 512
+  },
+  {
+    "on": 0.55,
+    "off": 0.45,
+    "injected": false,
+    "n": 512,
+    "flags": 0
+  }
+]

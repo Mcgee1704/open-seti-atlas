@@ -1,0 +1,222 @@
+{
+  "methods": [
+    "raw",
+    "filtered"
+  ],
+  "cuts": [
+    4.878868579556805,
+    4.873900135412369
+  ],
+  "rows": [
+    {
+      "kind": "white",
+      "depth": 0.0,
+      "n": 1024,
+      "alerts": [
+        13,
+        13
+      ],
+      "reference_flags": [
+        0,
+        0
+      ],
+      "exact": [
+        0,
+        0
+      ],
+      "exact_flagged": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "matched",
+      "depth": 0.0,
+      "n": 1024,
+      "alerts": [
+        1024,
+        9
+      ],
+      "reference_flags": [
+        1024,
+        0
+      ],
+      "exact": [
+        0,
+        0
+      ],
+      "exact_flagged": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "mismatch",
+      "depth": 0.0,
+      "n": 1024,
+      "alerts": [
+        1024,
+        1024
+      ],
+      "reference_flags": [
+        0,
+        0
+      ],
+      "exact": [
+        0,
+        0
+      ],
+      "exact_flagged": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "periodic",
+      "depth": 0.0,
+      "n": 128,
+      "alerts": [
+        128,
+        128
+      ],
+      "reference_flags": [
+        128,
+        128
+      ],
+      "exact": [
+        0,
+        0
+      ],
+      "exact_flagged": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "differential",
+      "depth": 0.35,
+      "n": 128,
+      "alerts": [
+        128,
+        50
+      ],
+      "reference_flags": [
+        128,
+        0
+      ],
+      "exact": [
+        0,
+        50
+      ],
+      "exact_flagged": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "differential",
+      "depth": 0.55,
+      "n": 128,
+      "alerts": [
+        128,
+        128
+      ],
+      "reference_flags": [
+        128,
+        0
+      ],
+      "exact": [
+        0,
+        128
+      ],
+      "exact_flagged": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "differential",
+      "depth": 0.8,
+      "n": 128,
+      "alerts": [
+        128,
+        128
+      ],
+      "reference_flags": [
+        79,
+        0
+      ],
+      "exact": [
+        49,
+        128
+      ],
+      "exact_flagged": [
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "common",
+      "depth": 0.35,
+      "n": 128,
+      "alerts": [
+        128,
+        97
+      ],
+      "reference_flags": [
+        128,
+        64
+      ],
+      "exact": [
+        0,
+        96
+      ],
+      "exact_flagged": [
+        0,
+        64
+      ]
+    },
+    {
+      "kind": "common",
+      "depth": 0.55,
+      "n": 128,
+      "alerts": [
+        128,
+        128
+      ],
+      "reference_flags": [
+        128,
+        128
+      ],
+      "exact": [
+        0,
+        128
+      ],
+      "exact_flagged": [
+        0,
+        128
+      ]
+    },
+    {
+      "kind": "common",
+      "depth": 0.8,
+      "n": 128,
+      "alerts": [
+        128,
+        128
+      ],
+      "reference_flags": [
+        128,
+        128
+      ],
+      "exact": [
+        43,
+        128
+      ],
+      "exact_flagged": [
+        43,
+        128
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "scan": 13,
+    "n": 120,
+    "suspect": 0,
+    "recovered": 120,
+    "on_raw": 1,
+    "on_filtered": 2,
+    "off_raw": 3,
+    "off_filtered": 2
+  },
+  {
+    "scan": 15,
+    "n": 120,
+    "suspect": 0,
+    "recovered": 120,
+    "on_raw": 0,
+    "on_filtered": 1,
+    "off_raw": 1,
+    "off_filtered": 1
+  },
+  {
+    "scan": null,
+    "n": 240,
+    "suspect": 0,
+    "recovered": 240,
+    "on_raw": 1,
+    "on_filtered": 3,
+    "off_raw": 4,
+    "off_filtered": 3
+  }
+]

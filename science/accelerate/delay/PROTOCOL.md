@@ -1,0 +1,5 @@
+# Real voltage acceptance test
+
+Use GBT blc23 scans 13/14 and 15/16 as two consecutive pointing pairs, block 1, adjacent zero-based channels 1 and 2. Compare 60 disjoint 8192-sample frames per pair and channel, each with 16 preceding samples. Skip block 0 (incomplete packet count). Pointing labels are provisional, not proof of target identity. Keep both control pointings separate.
+
+Verify every score from both worker methods on the first frame of each pair and channel, both raw and filtered, both pointings, against independent PC FFTW arrays. Require maximum absolute error below 1e-8 and identical absolute peak positions for each observable. Keep numerical verification separate from scientific acceptance. Use the existing synthetic filtered cutoff 4.873900135412369 with no refitting. Require at most 2% control triggers overall, no suspect pairs, and at least 90% exact recovery of the previous differential injection (seed 411, depth .55, lag 3072) on real backgrounds. Evaluate each pair separately. Do not promote automatic candidates or enable scheduled detection if any gate fails. This small pilot cannot establish a survey false alarm rate.
