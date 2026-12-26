@@ -44,6 +44,8 @@ Publish a dated follow-up through an issue or pull request with the ID, data dig
 
 **[20 December 2026 · Seventh strip](followups/2026-12-20/README.md)** tests 35 reserved ATA visits. The planned comparison did not confirm the rising track. An exploratory median difference warrants a new observing date. [Measurements](followups/2026-12-20/events.csv) · [Interpretation](followups/2026-12-20/interpretation.json)
 
+**[26 December 2026 · Strip 9 complete](followups/2026-12-26/README.md)** compares 507 target crossings with 509 reference crossings across all 64 blocks and checks two short tracks at the Allen Telescope Array. [Measurements](followups/2026-12-26/events.csv) · [Assessment](followups/2026-12-26/interpretation.json)
+
 **[23 December 2026 · Ninth strip](followups/2026-12-23/README.md)** tests short drifts, checks four receiver settings and revisits the frequency and timing sensitivity of two previous candidates. [Measurements](followups/2026-12-23/events.csv) · [Interpretation](followups/2026-12-23/interpretation.json)
 
 **[22 December 2026 · Eighth strip complete](followups/2026-12-22/README.md)** adds the last six blocks and two reserved ATA comparisons. Four lines predicted from a spacing of about 54.253 kHz also appear in every Green Bank reference scan. [Predictions](followups/2026-12-22/prediction.csv) · [Measurements](followups/2026-12-22/events.csv) · [Interpretation](followups/2026-12-22/interpretation.json)

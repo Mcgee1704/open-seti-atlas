@@ -1,0 +1,649 @@
+{
+  "analysis_date": "2026-12-26",
+  "observation_date": "2025-12-18",
+  "target": "3I/ATLAS",
+  "source_revision": "8a233f27b3d2b4fe22636218d82b466a3cded667",
+  "manifest_sha256": "9e4c9da2d4a9b1686536ae4951c8874af86195724ef4256a7cb436ec0ec3491c",
+  "sources": [
+    "sources.json",
+    "samples.json",
+    "https://arxiv.org/pdf/2512.18142",
+    "https://seti.berkeley.edu/atlas/"
+  ],
+  "coverage": {
+    "windows": 416,
+    "rows": 2496,
+    "center_mhz_range": [
+      7128.567695617676,
+      7166.742324829102
+    ],
+    "origin_bandwidth_hz": 1190185.546875
+  },
+  "rates": {
+    "blocks": [
+      50,
+      51,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "windows": 416,
+    "counts": {
+      "0045": 40,
+      "0046": 31,
+      "0047": 39,
+      "0048": 33,
+      "0049": 38,
+      "0050": 25
+    },
+    "on": 117,
+    "off": 89,
+    "n_per_role": 1248,
+    "delta": 0.022435897435897436,
+    "delta_block_interval_95": [
+      0.009615384615384614,
+      0.03685897435897435
+    ],
+    "pair_differences": [
+      9,
+      6,
+      13
+    ],
+    "at_least_of_20": 1,
+    "at_least_of_8": 1
+  },
+  "selected": {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b54-f289792",
+    "window_id": "C26-b54-f289792",
+    "scan": "0045",
+    "anchor_mhz": 7154.952928405629,
+    "rate_hz_s": 0.4,
+    "duration_s": 18.253611007999982,
+    "score": 6.157193016208166,
+    "reference_lines": 0,
+    "fixed_ON_covered": 2,
+    "fixed_ON_above": 0,
+    "fixed_ON_max": 2.2777928329889083,
+    "fixed_OFF_covered": 3,
+    "fixed_OFF_above": 0,
+    "fixed_OFF_max": 3.000606884982494,
+    "drift_ON_covered": 2,
+    "drift_ON_above": 0,
+    "drift_ON_max": 2.893977617220843,
+    "drift_OFF_covered": 3,
+    "drift_OFF_above": 0,
+    "drift_OFF_max": 2.9782289932324315,
+    "eligible": true
+  },
+  "frequency_bin_hz": 2.7939677238464355,
+  "slope_step_hz_s": 0.05,
+  "uncertainty": "Selected grid fits, no independent parameter errors. The block interval describes variation within one observing date.",
+  "origin": "unresolved",
+  "independently_confirmed": false,
+  "novelty": "Additional frequency coverage. No new astronomical source established.",
+  "modulation": "undetermined",
+  "ata": {
+    ".": {
+      "candidate_id": "GBT-61027-blc26-0045-C26-b54-f289792",
+      "paired_scans": 6,
+      "rank": 8,
+      "reverse": 43,
+      "top4": 1
+    },
+    "previous": {
+      "candidate_id": "GBT-61027-blc26-0045-C26-b52-f274432",
+      "paired_scans": 35,
+      "rank": 12,
+      "reverse": 19,
+      "top4": 2
+    },
+    "second": {
+      "candidate_id": "GBT-61027-blc26-0045-C26-b54-f289792",
+      "paired_scans": 35,
+      "rank": 67,
+      "reverse": 74,
+      "top4": 2
+    }
+  },
+  "catalogue": {
+    "windows": 18432,
+    "crossings": 9364,
+    "matches": 69,
+    "involves_new": 0,
+    "comparisons_per_mode_involving_new": 1589205,
+    "tolerance_variants": 81,
+    "range_matches": [
+      24,
+      83
+    ]
+  },
+  "execution": {
+    "batch": "opencl",
+    "batch_sum_s": 4.659203212999273,
+    "reference_checks": 78,
+    "fallbacks": 0,
+    "pair_wall_s": 2.672,
+    "pair_sections": [
+      "2026-12-14",
+      "2026-12-14/extension",
+      "2026-12-14/next",
+      "2026-12-14/next/remainder",
+      "2026-12-14/third",
+      "2026-12-14/third/remainder",
+      "2026-12-15",
+      "2026-12-15/fourth",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21",
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-26"
+    ],
+    "ranked_per_model": 416
+  },
+  "supplement": {
+    "classic": {
+      "seconds": 54.657732720999775,
+      "spectra": 2496,
+      "groups": 416,
+      "fits": 149760,
+      "distinct_track_trials": 8323400280,
+      "unavailable_edge_trials": 163059624
+    },
+    "weak_power": {
+      "windows": 416,
+      "cutoff": 3.5504697383066306,
+      "flags": 0,
+      "seconds": 7.511219705000258
+    },
+    "fixed_off": {
+      "original_marks": 0,
+      "persistent_off_to_review": 0,
+      "removed": 0,
+      "seconds": 0.03675311699998929
+    },
+    "voltage": {
+      "channel": 4,
+      "status": "pending",
+      "new_channels": 0,
+      "reason": "OpenCL allocation failure before validation",
+      "required": 80,
+      "cached": 80
+    }
+  },
+  "resume": "inventory.json",
+  "strip_9": {
+    "2026-12-23": {
+      "on": 390,
+      "off": 420,
+      "per_role": 4896,
+      "delta_pp": -0.6127450980392157,
+      "block_interval_pp": [
+        -1.797385620915033,
+        0.5923202614379085
+      ],
+      "pairs": [
+        1,
+        -25,
+        -6
+      ],
+      "at_least_of_20": 19,
+      "at_least_of_8": 7
+    },
+    "2026-12-26": {
+      "on": 117,
+      "off": 89,
+      "per_role": 1248,
+      "delta_pp": 2.2435897435897436,
+      "block_interval_pp": [
+        0.9615384615384615,
+        3.6057692307692313
+      ],
+      "pairs": [
+        9,
+        6,
+        13
+      ],
+      "at_least_of_20": 1,
+      "at_least_of_8": 1
+    },
+    "strip_9": {
+      "on": 507,
+      "off": 509,
+      "per_role": 6144,
+      "delta_pp": -0.032552083333333336,
+      "block_interval_pp": [
+        -1.0579427083333335,
+        0.9928385416666667
+      ],
+      "pairs": [
+        10,
+        -19,
+        7
+      ],
+      "at_least_of_20": 11,
+      "at_least_of_8": 5
+    },
+    "center_range_mhz": [
+      7128.567695617676,
+      7313.226699829102
+    ],
+    "inner_width_mhz": 5.859375
+  },
+  "recorder_controls": [
+    {
+      "candidate_id": "GBT-61027-blc26-0045-C26-b52-f274432",
+      "source_score": 6.410712924061412,
+      "other_tests": 378,
+      "crossings": 0,
+      "highest_other": {
+        "candidate_id": "GBT-61027-blc26-0045-C26-b52-f274432",
+        "scan": "0050",
+        "role": "OFF",
+        "block": 35,
+        "original": false,
+        "frequency_mhz": 7210.658129523428,
+        "above": false,
+        "score": 4.242758988182595,
+        "start_row": 36,
+        "adjustment_bin": 2,
+        "valid_trials": 210
+      }
+    },
+    {
+      "candidate_id": "GBT-61027-blc26-0045-C26-b54-f289792",
+      "source_score": 6.157193028610804,
+      "other_tests": 378,
+      "crossings": 0,
+      "highest_other": {
+        "candidate_id": "GBT-61027-blc26-0045-C26-b54-f289792",
+        "scan": "0047",
+        "role": "ON",
+        "block": 47,
+        "original": false,
+        "frequency_mhz": 7175.460740905629,
+        "above": false,
+        "score": 4.110576185474264,
+        "start_row": 23,
+        "adjustment_bin": 1,
+        "valid_trials": 235
+      }
+    }
+  ],
+  "independent_tests": {
+    "previous": {
+      "candidate": "GBT-61027-blc26-0045-C26-b52-f274432",
+      "visits": 35,
+      "removed": "fil_60864_32417_65273925_JPLH_ATLAS_0001",
+      "anchor": {
+        "target": 2,
+        "reversed": 3,
+        "contrast": -1,
+        "median_difference": -0.08215867144605893,
+        "target_wins": 15,
+        "peak": 3.905413271801708,
+        "trimmed_peak": 3.0695604605380082
+      },
+      "ranks_including_ties": {
+        "target": 47,
+        "reversed": 22,
+        "contrast": 60,
+        "median_difference": 59,
+        "target_wins": 67,
+        "peak": 12,
+        "trimmed_peak": 59
+      }
+    },
+    "pilot": {
+      "candidate": "GBT-61027-blc26-0045-C26-b54-f289792",
+      "visits": 6,
+      "removed": "fil_60864_27555_64977172_JPLH_ATLAS_0001",
+      "anchor": {
+        "target": 1,
+        "reversed": 0,
+        "contrast": 1,
+        "median_difference": -0.43515710743864033,
+        "target_wins": 2,
+        "peak": 3.357324342833947,
+        "trimmed_peak": 2.4170514140350647
+      },
+      "ranks_including_ties": {
+        "target": 24,
+        "reversed": 81,
+        "contrast": 21,
+        "median_difference": 78,
+        "target_wins": 73,
+        "peak": 8,
+        "trimmed_peak": 70
+      }
+    },
+    "second": {
+      "candidate": "GBT-61027-blc26-0045-C26-b54-f289792",
+      "visits": 35,
+      "removed": "fil_60864_32012_65249206_JPLH_ATLAS_0001",
+      "anchor": {
+        "target": 2,
+        "reversed": 1,
+        "contrast": 1,
+        "median_difference": -0.06751542772092467,
+        "target_wins": 15,
+        "peak": 3.0545905718633253,
+        "trimmed_peak": 2.9779261935103594
+      },
+      "ranks_including_ties": {
+        "target": 45,
+        "reversed": 64,
+        "contrast": 28,
+        "median_difference": 46,
+        "target_wins": 64,
+        "peak": 67,
+        "trimmed_peak": 70
+      }
+    }
+  },
+  "followup_rule_sha256": "af8971775838d41511a536a0a3cff17b7b27ee513876a6ac74ed7f69807eddc1",
+  "additional_time_s": {
+    "power_review": 0.03675311699998929,
+    "voltage_review": null
+  },
+  "assessment": {
+    "measurement": "All 64 planned blocks were measured. The local target count excess disappears across the complete strip.",
+    "alternative_explanations": [
+      "noise peaks after selection",
+      "intermittent interference",
+      "instrument response"
+    ],
+    "origin": "No independent confirmation. The available data cannot identify a transmitter.",
+    "novelty": "416 new windows per scan complete a pre-existing frequency plan. Analysis dates are not new observations.",
+    "scope": "The 35 ATA visits were reused at different frequencies. They are counted once per candidate, not as 70 independent visits.",
+    "next": "Acquire a separate epoch with matched OFF scans, shifted recorder tuning and a frequency rule fixed in advance. Continue strip 10.",
+    "controls_pending": [
+      "Separate observation date",
+      "blc23 channel 4 and its intermediate drift grid"
+    ]
+  },
+  "research_lab": {
+    "history": {
+      "ata_followed": 23,
+      "ata_nominal_top4": 51,
+      "ata_pairs": 803,
+      "ata_repeated_beam_checks": 78,
+      "ata_reverse_top4": 39,
+      "ata_scans": 41,
+      "marked": 9364,
+      "observations": 110592,
+      "off_library": 4629,
+      "on_off_pairs": 45,
+      "same_frequency_pairs": 77
+    },
+    "trial": [
+      {
+        "by_shape": {
+          "burst": [
+            0,
+            8
+          ],
+          "curve": [
+            0,
+            8
+          ],
+          "linear": [
+            3,
+            8
+          ],
+          "pulsed": [
+            3,
+            8
+          ],
+          "step": [
+            2,
+            8
+          ],
+          "tone": [
+            6,
+            8
+          ]
+        },
+        "by_strength": {
+          "0.6": [
+            0,
+            12
+          ],
+          "1.0": [
+            2,
+            12
+          ],
+          "1.5": [
+            5,
+            12
+          ],
+          "2.25": [
+            7,
+            12
+          ]
+        },
+        "control_marks": 3,
+        "correct": 14,
+        "name": "Straight",
+        "trials": 48
+      },
+      {
+        "by_shape": {
+          "burst": [
+            0,
+            8
+          ],
+          "curve": [
+            0,
+            8
+          ],
+          "linear": [
+            3,
+            8
+          ],
+          "pulsed": [
+            3,
+            8
+          ],
+          "step": [
+            2,
+            8
+          ],
+          "tone": [
+            6,
+            8
+          ]
+        },
+        "by_strength": {
+          "0.6": [
+            0,
+            12
+          ],
+          "1.0": [
+            2,
+            12
+          ],
+          "1.5": [
+            5,
+            12
+          ],
+          "2.25": [
+            7,
+            12
+          ]
+        },
+        "control_marks": 8,
+        "correct": 14,
+        "gain": 0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "more_controls": 5,
+        "name": "Pooled",
+        "trials": 48
+      },
+      {
+        "by_shape": {
+          "burst": [
+            2,
+            8
+          ],
+          "curve": [
+            5,
+            8
+          ],
+          "linear": [
+            3,
+            8
+          ],
+          "pulsed": [
+            3,
+            8
+          ],
+          "step": [
+            6,
+            8
+          ],
+          "tone": [
+            6,
+            8
+          ]
+        },
+        "by_strength": {
+          "0.6": [
+            1,
+            12
+          ],
+          "1.0": [
+            5,
+            12
+          ],
+          "1.5": [
+            7,
+            12
+          ],
+          "2.25": [
+            12,
+            12
+          ]
+        },
+        "control_marks": 11,
+        "correct": 25,
+        "gain": 11,
+        "gain_ci": [
+          0.14583333333333334,
+          0.3125
+        ],
+        "more_controls": 3,
+        "name": "Separate shapes",
+        "trials": 48
+      },
+      {
+        "by_shape": {
+          "burst": [
+            2,
+            8
+          ],
+          "curve": [
+            5,
+            8
+          ],
+          "linear": [
+            3,
+            8
+          ],
+          "pulsed": [
+            3,
+            8
+          ],
+          "step": [
+            6,
+            8
+          ],
+          "tone": [
+            6,
+            8
+          ]
+        },
+        "by_strength": {
+          "0.6": [
+            1,
+            12
+          ],
+          "1.0": [
+            5,
+            12
+          ],
+          "1.5": [
+            7,
+            12
+          ],
+          "2.25": [
+            12,
+            12
+          ]
+        },
+        "control_marks": 11,
+        "correct": 25,
+        "gain": 0,
+        "gain_ci": [
+          0.0,
+          0.0
+        ],
+        "more_controls": 0,
+        "name": "Generated",
+        "trials": 48,
+        "variants": 26
+      }
+    ],
+    "risk": {
+      "brier": 0.17062712719784653,
+      "constant_brier": 0.17051802227976454,
+      "groups": 18432,
+      "heldout_off": 815,
+      "off_near_on": 45,
+      "off_positive": 4231,
+      "test": 3744,
+      "train": 14688
+    },
+    "shadow": {
+      "additional_only": 67,
+      "extra_windows": 72,
+      "new_off": 33,
+      "new_on": 34,
+      "primary_kept": 206,
+      "windows": 2496
+    },
+    "patterns": {
+      "additional_only": 300,
+      "extra_windows": 333,
+      "new_off": 145,
+      "new_on": 155,
+      "primary_kept": 206,
+      "windows": 2496
+    },
+    "review": {
+      "distinct_additions": 353,
+      "generated_only": 53,
+      "overlap": 14
+    },
+    "splits": {
+      "calibration": 48,
+      "development": 112,
+      "evaluation": 48
+    },
+    "scope": "Snapshot after the six-visit pilot and the earlier candidate holdout, before the second 35-visit extension. No variant was promoted."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "candidate": "GBT-61027-blc26-0045-C26-b54-f289792",
+  "selection_included": true,
+  "score": 6.157193016208166,
+  "without_peak": 4.6104962346854075,
+  "groups": {
+    "ON": {
+      "crossings": 117,
+      "score_at_least": 1,
+      "without_peak_at_least": 64,
+      "same_length": 11,
+      "same_length_score_at_least": 1,
+      "same_length_without_peak_at_least": 1
+    },
+    "OFF": {
+      "crossings": 89,
+      "score_at_least": 0,
+      "without_peak_at_least": 50,
+      "same_length": 7,
+      "same_length_score_at_least": 0,
+      "same_length_without_peak_at_least": 0
+    }
+  }
+}

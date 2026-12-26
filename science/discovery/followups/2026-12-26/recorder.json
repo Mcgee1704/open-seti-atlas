@@ -1,0 +1,40 @@
+[
+  {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b52-f274432",
+    "source_score": 6.410712924061412,
+    "other_tests": 378,
+    "crossings": 0,
+    "highest_other": {
+      "candidate_id": "GBT-61027-blc26-0045-C26-b52-f274432",
+      "scan": "0050",
+      "role": "OFF",
+      "block": 35,
+      "original": false,
+      "frequency_mhz": 7210.658129523428,
+      "above": false,
+      "score": 4.242758988182595,
+      "start_row": 36,
+      "adjustment_bin": 2,
+      "valid_trials": 210
+    }
+  },
+  {
+    "candidate_id": "GBT-61027-blc26-0045-C26-b54-f289792",
+    "source_score": 6.157193028610804,
+    "other_tests": 378,
+    "crossings": 0,
+    "highest_other": {
+      "candidate_id": "GBT-61027-blc26-0045-C26-b54-f289792",
+      "scan": "0047",
+      "role": "ON",
+      "block": 47,
+      "original": false,
+      "frequency_mhz": 7175.460740905629,
+      "above": false,
+      "score": 4.110576185474264,
+      "start_row": 23,
+      "adjustment_bin": 1,
+      "valid_trials": 235
+    }
+  }
+]

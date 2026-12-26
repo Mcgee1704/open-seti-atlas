@@ -1,0 +1,55 @@
+{
+  "pilots": [
+    {
+      "candidate_id": "GBT-61027-blc26-0045-C26-b54-f289792",
+      "anchor_mhz": 7154.952928405629,
+      "rate_hz_s": 0.4,
+      "top_four": [
+        1,
+        0
+      ],
+      "count_difference_rank": 21,
+      "removed": "fil_60864_27555_64977172_JPLH_ATLAS_0001",
+      "rank_without_strongest": 70
+    }
+  ],
+  "held_out_scans": [
+    "fil_60864_18267_64410278_JPLH_ATLAS_0001",
+    "fil_60864_18670_64434875_JPLH_ATLAS_0001",
+    "fil_60864_19074_64459533_JPLH_ATLAS_0001",
+    "fil_60864_19477_64484130_JPLH_ATLAS_0001",
+    "fil_60864_19881_64508789_JPLH_ATLAS_0001",
+    "fil_60864_20284_64533386_JPLH_ATLAS_0001",
+    "fil_60864_20688_64558044_JPLH_ATLAS_0001",
+    "fil_60864_21494_64607238_JPLH_ATLAS_0001",
+    "fil_60864_21898_64631896_JPLH_ATLAS_0001",
+    "fil_60864_22302_64656555_JPLH_ATLAS_0001",
+    "fil_60864_22705_64681152_JPLH_ATLAS_0001",
+    "fil_60864_23109_64705810_JPLH_ATLAS_0001",
+    "fil_60864_23513_64730468_JPLH_ATLAS_0001",
+    "fil_60864_23917_64755126_JPLH_ATLAS_0001",
+    "fil_60864_24724_64804382_JPLH_ATLAS_0001",
+    "fil_60864_25129_64829101_JPLH_ATLAS_0001",
+    "fil_60864_25533_64853759_JPLH_ATLAS_0001",
+    "fil_60864_25937_64878417_JPLH_ATLAS_0001",
+    "fil_60864_26342_64903137_JPLH_ATLAS_0001",
+    "fil_60864_26746_64927795_JPLH_ATLAS_0001",
+    "fil_60864_27150_64952453_JPLH_ATLAS_0001",
+    "fil_60864_27960_65001892_JPLH_ATLAS_0001",
+    "fil_60864_28365_65026611_JPLH_ATLAS_0001",
+    "fil_60864_28770_65051330_JPLH_ATLAS_0001",
+    "fil_60864_29174_65075988_JPLH_ATLAS_0001",
+    "fil_60864_29579_65100708_JPLH_ATLAS_0001",
+    "fil_60864_29985_65125488_JPLH_ATLAS_0001",
+    "fil_60864_30390_65150207_JPLH_ATLAS_0001",
+    "fil_60864_31200_65199645_JPLH_ATLAS_0001",
+    "fil_60864_31606_65224426_JPLH_ATLAS_0001",
+    "fil_60864_32012_65249206_JPLH_ATLAS_0001",
+    "fil_60864_32417_65273925_JPLH_ATLAS_0001",
+    "fil_60864_32822_65298645_JPLH_ATLAS_0001",
+    "fil_60864_33228_65323425_JPLH_ATLAS_0001",
+    "fil_60864_33635_65348266_JPLH_ATLAS_0001"
+  ],
+  "primary": "Rank the difference in top-four visit counts across 81 positions using the 35 reserved visits alone.",
+  "secondary": "Separately report median difference, paired wins, peak rank and deletion of the highest target visit."
+}

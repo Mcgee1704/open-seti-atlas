@@ -1,0 +1,16 @@
+{
+  "ON": {
+    "n": 117,
+    "all_positive": 99,
+    "above_without_peak": [],
+    "largest_error": 1.6697754290362354e-13
+  },
+  "OFF": {
+    "n": 89,
+    "all_positive": 72,
+    "above_without_peak": [
+      "GBT-61027-blc26-0048-C26-b62-f283648"
+    ],
+    "largest_error": 1.2789769243681803e-13
+  }
+}
